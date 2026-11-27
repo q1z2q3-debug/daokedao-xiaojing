@@ -1,0 +1,2825 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>润泽说 道可道之孝经 · 全本离线版 v0.1.5</title>
+<meta name="author" content="润泽">
+<style>
+
+:root{--paper:#F7F4EE;--paper2:#FCFAF6;--ink:#25211D;--ink2:#3B352F;
+  --ochre:#994433;--brown:#7C6D5C;--line:#DCD5C8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#F7F4EE;color:#25211D;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;
+  font-size:17px;line-height:1.95;letter-spacing:.01em}
+a{color:#994433;text-decoration:none;border-bottom:1px solid rgba(153,68,51,.28)}
+a:hover{border-bottom-color:#994433}
+.bar{background:#FCFAF6;border-bottom:1px solid #DCD5C8;padding:9px 16px;
+  font-family:"Noto Sans SC","PingFang SC",sans-serif;font-size:12px;letter-spacing:.1em;
+  color:#7C6D5C;display:flex;justify-content:space-between;align-items:baseline;
+  gap:12px;flex-wrap:wrap;row-gap:4px}
+.wrap{max-width:780px;margin:0 auto;padding:34px 22px 64px}
+h1.title{font-size:40px;line-height:1.4;margin:0 0 10px;font-weight:600;letter-spacing:.1em}
+h1.ch,h2.ch{font-size:30px;letter-spacing:.16em;margin:6px 0 6px;font-weight:600}
+h2{font-size:23px;margin:44px 0 8px;letter-spacing:.14em;font-weight:600}
+h2 small{font-size:12px;color:#7C6D5C;letter-spacing:.1em;margin-left:10px;font-weight:400}
+h3{font-size:15px;letter-spacing:.08em;color:#994433;margin:26px 0 6px;
+  padding-bottom:4px;border-bottom:1px solid #DCD5C8}
+p{margin:0 0 1.05em;text-align:justify}
+blockquote{margin:1.1em 0;padding:14px 18px;background:#FCFAF6;
+  border-left:3px solid #DCD5C8;color:#3B352F}
+blockquote p{margin:0 0 .7em}
+blockquote p:last-child{margin-bottom:0}
+.mk{display:inline-block;font-size:11px;line-height:1.6;letter-spacing:.08em;
+  padding:0 5px;margin-right:6px;border:1px solid #DCD5C8;border-radius:2px;
+  vertical-align:2px;font-family:"Noto Sans SC","PingFang SC",sans-serif}
+.mk.k{color:#994433;border-color:#D8B9AD;background:#FBF1EC}
+.mk.z{color:#7C6D5C;border-color:#DCD5C8;background:#FCFAF6}
+.mk.y{color:#25211D;border-color:#BDB4A6;background:#F5F1E8}
+.mk.yong{color:#3B352F;border-color:#C9BFAF;background:#F1ECE2}
+.figbox{margin:26px 0 8px;padding:14px;background:#FCFAF6;border:1px solid #DCD5C8}
+.figbox svg,.fig{width:100%;height:auto;max-width:720px;display:block;margin:0 auto}
+.figlink{display:block;text-decoration:none;color:inherit}
+.figcap a{color:#7C6D5C;text-decoration:none;border-bottom:1px solid #DCD5C8}
+.figcap{font-size:12px;color:#7C6D5C;text-align:center;margin-top:8px;letter-spacing:.06em}
+.lead{font-size:13.5px;color:#7C6D5C;margin:0 0 16px;letter-spacing:.03em}
+.list{border-top:1px solid #DCD5C8}
+.item{padding:16px 0 14px;border-bottom:1px solid #E7E0D4}
+.item .no{font-size:11.5px;letter-spacing:.22em;color:#994433;
+  font-family:"Noto Sans SC",sans-serif;margin-bottom:5px}
+.item .t{font-size:19px;letter-spacing:.03em;margin:0 0 4px}
+.item .s{font-size:13px;color:#5C5348;margin:0 0 6px}
+.item .k{font-size:12.5px;color:#7C6D5C}
+.rows{border-top:1px solid #DCD5C8;margin-top:6px}
+.row{display:grid;grid-template-columns:132px 1fr;gap:14px;padding:13px 0;
+  border-bottom:1px solid #E7E0D4}
+.row .kk{font-size:12.5px;color:#994433;letter-spacing:.12em;
+  font-family:"Noto Sans SC",sans-serif}
+.row .vv{font-size:15px}
+.series-grid{display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1px;margin-top:8px;border-top:1px solid #DCD5C8;border-left:1px solid #E7E0D4}
+.series-grid a{display:block;padding:11px 12px;font-size:14px;border:0;
+  border-right:1px solid #E7E0D4;border-bottom:1px solid #E7E0D4;background:#FCFAF6}
+.series-grid a small{display:block;font-size:11px;color:#8E8071;letter-spacing:.08em;margin-top:2px}
+.btn{display:inline-block;border:1px solid #994433;color:#994433;padding:6px 16px;
+  font-size:13px;letter-spacing:.12em;margin-top:10px}
+.pn{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;
+  margin:48px 0 0;padding:16px 0;border-top:1px solid #DCD5C8;
+  font-size:13px;letter-spacing:.06em}
+.pn a{border:0}
+.pn .mid{text-align:center;color:#7C6D5C}
+.pn .right{text-align:right}
+.xu-sep{text-align:center;color:#7C6D5C;letter-spacing:.4em;margin:44px 0 40px;font-size:15px}
+.foot{margin-top:36px;padding-top:14px;border-top:1px solid #DCD5C8;
+  font-size:12px;color:#7C6D5C;line-height:2}
+.foot a{margin-right:12px}
+aside.footnotes,section.footnotes{font-size:13px;color:#3B352F;border-top:1px solid #DCD5C8;margin-top:40px;padding-top:6px}
+aside.footnotes li p,section.footnotes li p{margin:.4em 0}
+aside.footnotes hr,section.footnotes hr{display:none}
+aside.footnotes ol,section.footnotes ol{padding-left:1.6em}
+sup.fn a{font-size:11px;color:#994433;text-decoration:none;padding:0 1px}
+a,code,td,th{overflow-wrap:anywhere;word-break:break-word}
+ol,ul{padding-left:1.3em}
+table.t{width:100%;border-collapse:collapse;margin:16px 0;table-layout:fixed;
+  font-size:14px;border-top:1px solid #DCD5C8}
+table.t th,table.t td{border-bottom:1px solid #E7E0D4;padding:9px 8px;text-align:left;
+  vertical-align:top;word-break:break-word}
+table.t th{color:#994433;font-weight:600;letter-spacing:.08em;background:#FCFAF6}
+@media (max-width:640px){
+  .bar{padding:8px 12px;font-size:10.5px;letter-spacing:.05em;gap:8px}
+  .bname{display:none}
+  .wrap{padding:24px 16px 52px}
+  h1.title{font-size:27px;letter-spacing:.05em}
+  h1.ch,h2.ch{font-size:23px;letter-spacing:.08em}
+  h2{font-size:19px;margin:34px 0 6px;letter-spacing:.06em}
+  .row{grid-template-columns:1fr;gap:4px}
+  .bar{font-size:11.5px;letter-spacing:.04em}
+  .pn{grid-template-columns:1fr 1fr;row-gap:8px}
+  .pn .mid{display:none}
+  table.t{font-size:12.5px}
+  .series-grid{grid-template-columns:1fr 1fr}
+  .figbox{padding:8px 0 4px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .figbox svg{width:620px;max-width:none;margin:0 4px}
+  .figcap{font-size:11.5px;padding:0 8px}
+}
+
+.cover{position:relative;margin-bottom:44px;padding:78px 46px 56px;min-height:560px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;
+  border:1px solid var(--line);background:radial-gradient(130% 90% at 50% 0%,#FCFAF6 0%,#F7F4EE 62%,#F1EADB 100%);}
+.cover::before{content:"";position:absolute;inset:13px;border:1px solid #E0D6C4;pointer-events:none;}
+.cover::after{content:"";position:absolute;inset:18px;border:1px solid #EFE7D8;pointer-events:none;}
+.cover .series{font-size:11.5px;letter-spacing:.52em;color:var(--brown);text-align:center;}
+.cover .stage{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;margin-top:30px;}
+.cover .gatha{writing-mode:vertical-rl;font-size:14px;line-height:2.5;letter-spacing:.2em;color:#6E6153;}
+.cover .gatha.l{justify-self:start;text-align:left;}
+.cover .gatha.r{justify-self:end;text-align:left;}
+.cover .center{text-align:center;}
+.cover h1{writing-mode:vertical-rl;font-size:54px;font-weight:700;letter-spacing:.2em;line-height:1.35;
+  margin:0 auto;color:var(--ink);}
+.cover .sub{margin-top:18px;font-size:13px;color:var(--brown);letter-spacing:.14em;}
+.cover .tag{display:inline-block;margin-top:12px;padding:2px 10px;font-size:11.5px;letter-spacing:.4em;
+  color:var(--ochre);border:1px solid #D8B9AE;}
+.cover .seal{width:46px;height:46px;margin:22px auto 0;background:var(--ochre);color:#FCFAF6;
+  display:grid;place-items:center;font-size:17px;letter-spacing:0;box-shadow:0 0 0 3px #F7F4EE,0 0 0 4px #E2D5C0;}
+.cover .meta{margin-top:30px;padding-top:16px;border-top:1px solid #E6DECF;
+  font-size:11.5px;color:#9C8E7C;letter-spacing:.16em;text-align:center;}
+.cover .meta span:not(:last-child)::after{content:"　·　";color:#C4B9A8;}
+
+.frontis{position:relative;margin:0 0 46px;padding:72px 40px 56px;border:1px solid var(--line);
+  background:var(--paper2);text-align:center;}
+.frontis .fseries{font-size:11.5px;letter-spacing:.5em;color:var(--brown);}
+.frontis .ftitle{font-size:34px;font-weight:700;letter-spacing:.28em;margin:26px 0 10px;color:var(--ink);}
+.frontis .fsub{font-size:13.5px;color:var(--brown);letter-spacing:.16em;}
+.frontis .frule{width:46px;height:1px;background:#C8B79F;margin:30px auto 26px;}
+.frontis .fname{font-size:15px;letter-spacing:.4em;color:var(--ink);}
+.frontis .fmeta{margin-top:26px;font-size:12px;line-height:2.35;color:#8E8071;letter-spacing:.1em;}
+.frontis .fseal{width:34px;height:34px;margin:30px auto 0;background:none;border:1px solid var(--ochre);
+  color:var(--ochre);display:grid;place-items:center;font-size:13px;letter-spacing:.02em;}
+
+figure.fig{margin:34px 0 38px;padding:0;}
+figure.fig img,figure.fig svg{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--paper2);}
+figure.fig figcaption{margin-top:11px;font-size:12.5px;line-height:1.9;color:var(--brown);text-align:center;letter-spacing:.06em;}
+figure.fig figcaption span{color:#9C8E7C;}
+@media (max-width:640px){
+  .cover{padding:46px 18px 36px;min-height:auto;}
+  .cover .stage{grid-template-columns:1fr;gap:14px;}
+  .cover .gatha{display:none;}
+  .cover h1{writing-mode:horizontal-tb;font-size:30px;letter-spacing:.26em;}
+  .cover .meta{font-size:10.5px;letter-spacing:.08em;margin-top:26px;}
+  .cover .meta span{display:block;line-height:2.1;}
+  .cover .meta span:not(:last-child)::after{content:"";}
+  .frontis{padding:52px 20px 44px;}
+  .frontis .ftitle{font-size:24px;letter-spacing:.18em;}
+}
+table{border-collapse:collapse;margin:18px 0;font-size:14.5px;line-height:1.8;width:100%}
+table th,table td{padding:8px 16px 8px 0;text-align:left;vertical-align:top;border-bottom:1px solid #E7E0D4}
+table th{color:#994433;font-weight:600;letter-spacing:.06em}
+figure.fig{margin:26px 0 8px;padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure.fig svg{width:100%;height:auto;display:block}
+figure.fig figcaption{font-size:12.5px;color:#7C6D5C;letter-spacing:.08em;margin-top:8px;text-align:center}
+figure.fig figcaption a{color:#994433;text-decoration:none;border-bottom:1px solid #DCD5C8}
+@media (max-width:640px){figure.fig figcaption{font-size:11.5px;padding:0 8px}
+figure.fig svg{width:620px;max-width:none;margin:0 4px}}
+
+.toc{max-width:780px;margin:0 auto;padding:40px 22px 24px;border-bottom:2px solid #DCD5C8}
+.toc .sub{color:#7C6D5C;font-size:13px;letter-spacing:.08em}
+.toc ul{list-style:none;padding:0;margin:0;columns:2;column-gap:28px}
+.toc li{font-size:14px;line-height:2;color:#7C6D5C}
+.chap{border-bottom:1px solid #E6E0D4;padding-top:8px}
+.foot{max-width:780px;margin:0 auto;padding:24px 22px 60px;color:#7C6D5C;font-size:12px}
+body{overflow-x:hidden}html{overflow-x:hidden}
+.wrap{max-width:780px;margin:0 auto}
+</style>
+</head>
+<body>
+<nav class="toc"><h1 class="title">润泽说 道可道之孝经</h1>
+<p class="sub">全本离线版　v0.1.5　十八章一百七十九字本　经文一千七百九十九字</p>
+<ul>
+<li>第一章　<a href="#xj001">开宗明义</a></li>
+<li>第二章　<a href="#xj002">天子</a></li>
+<li>第三章　<a href="#xj003">诸侯</a></li>
+<li>第四章　<a href="#xj004">卿大夫</a></li>
+<li>第五章　<a href="#xj005">士</a></li>
+<li>第六章　<a href="#xj006">庶人</a></li>
+<li>第七章　<a href="#xj007">三才</a></li>
+<li>第八章　<a href="#xj008">孝治</a></li>
+<li>第九章　<a href="#xj009">圣治</a></li>
+<li>第十章　<a href="#xj010">纪孝行</a></li>
+<li>第十一章　<a href="#xj011">五刑</a></li>
+<li>第十二章　<a href="#xj012">广要道</a></li>
+<li>第十三章　<a href="#xj013">广至德</a></li>
+<li>第十四章　<a href="#xj014">广扬名</a></li>
+<li>第十五章　<a href="#xj015">谏诤</a></li>
+<li>第十六章　<a href="#xj016">感应</a></li>
+<li>第十七章　<a href="#xj017">事君</a></li>
+<li>第十八章　<a href="#xj018">丧亲</a></li>
+</ul></nav>
+<section class="chap" id="xj001"><div class="wrap"><h1 id="第一章-开宗明义">第一章　开宗明义</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>一部书的第一章，通常是它最想说的话。可《孝经》的第一章偏偏不像在讲孝：孔子先抛出一个大词——“先王有至德要道，以顺天下，民用和睦，上下无怨”，然后问曾子“汝知之乎”。</p>
+<p>这一问是有讲究的。曾子是谁？是孔门里以孝著称的那一个。《论语》记他“吾日三省吾身”，第一省是“为人谋而不忠乎”，第二省是“与朋友交而不信乎”，第三省才是“传不习乎”——他不把孝挂在嘴上。可世人给他的标签就是孝。孔子拿这个问题问他，等于问一个状元“你知道什么叫读书吗”。</p>
+<p>曾子的反应是“避席”——起身离席，不敢坐答，“参不敏，何足以知之”。这一让，把这个问题抬到了他不敢僭越的高度。孔子于是说：“复坐，吾语汝。”让他坐回来，然后给出全书第一句判语：</p>
+<p><strong>“夫孝，德之本也，教之所由生也。”</strong></p>
+<p>此章答什么：答“孝在诸德之中，位于何处”。此章立什么：立“本”。此章留给后人什么：留下“始”与“终”的两端——始于事亲，终于立身——这两端之间怎么走，全书十七章都在走它。</p>
+<p>顺带说一句：<strong>此章之名“开宗明义”，不是原书所有，是后人加的章题。</strong>
+汉代人读经，章题多为标目之用。《孝经》十八章的章题，大体是唐以前经师所定，非孔子自题。读时须知：章题是路标，不是原文。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】仲尼居，曾子侍。子曰：“先王有至德要道，以顺天下，民用和睦，上下无怨。汝知之乎？”</p>
+<p>【经】曾子避席曰：“参不敏，何足以知之？”</p>
+<p>【经】子曰：“夫孝，德之本也，教之所由生也。复坐，吾语汝。身体发肤，受之父母，不敢毁伤，孝之始也。立身行道，扬名于后世，以显父母，孝之终也。夫孝，始于事亲，中于事君，终于立身。《大雅》云：‘无念尔祖，聿修厥德。’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>居</strong>　坐。不是“居处”之居，是燕居、安坐。孔子在家，弟子陪坐，这是孔门日常的一景，不是朝堂问对。</p>
+<p><strong>侍</strong>　陪坐于侧。古礼，弟子侍师，坐于侧而不正对，有问则起。</p>
+<p><strong>避席</strong>　起身离席。这是古礼中最重的一让：不敢与师并坐而答。曾子此让，让的不是客气，是承认此问之大，自己接不住。</p>
+<p><strong>敏</strong>　聪敏、捷悟。“参不敏”，是自谦之辞，也是实话：这个问题不该由他自己答。</p>
+<p><strong>至德要道</strong>　至德，德之极；要道，道之约。四个字合起来是“最根本的德、最简要的路”。注意这个说法：它承诺的是一条<strong>约</strong>的路，不是繁的礼。全书十八章不足两千字，正合此诺。</p>
+<p><strong>本</strong>　树根。这个字是全书的地基。本对末而言：有本才有末，末不能离本。孝为德之本，是说诸德皆从此根生出，不是说孝之外别无他德。</p>
+<p><strong>教之所由生</strong>　教，教化；由，从；生，生出。教化不是从规矩开始，是从这个根上开始。此句与上句是一体两面：<strong>孝是德的根，也是教的源。</strong></p>
+<p><strong>复坐</strong>　让他坐回去。两个字极妙：孔子不许弟子长跪听讲。他要讲的是一件可以在日常里说清的事，不需要人跪着听。</p>
+<p><strong>身体发肤</strong>　身、体、发、肤，四者并举，是把自己这个肉身从头到脚数了一遍。古人以“发”为父母所生之余气所结，故剪发亦为大事（见《礼记·曲礼》“身体发肤”之教与冠礼）。</p>
+<p><strong>毁伤</strong>　毁，坏；伤，损。此二字不含“自戕”一端，但含“妄自耗损”一端。汉唐注家多就刑戮、斗殴言之；今日读，须并及劳损、纵欲、自弃。</p>
+<p><strong>立身</strong>　立，植立不倚。立身不是“成名”，是把自己立住——有所守，有所不为。</p>
+<p><strong>行道</strong>　行其所学之正道。立身在内，行道在外，二者是一件事的两面。</p>
+<p><strong>显</strong>　显扬，使父母之名因己而显。注意次序：不是“我要出名”，是“以显父母”——名的用处，在归。</p>
+<p><strong>始／终</strong>　始，起点；终，收束。全书的结构就架在这两个字上：始在事亲，终在立身。中间那一段“中于事君”，是这两端之间的一段路，不是第三个终点。</p>
+<p><strong>无念尔祖，聿修厥德</strong>　《诗经·大雅·文王》句。无念，岂不念；聿，述、循。全句是：怎能不念你的祖先，只须修你的德。断章取义地用在此处：祖先不可追，可追的只有自己的德。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子安坐，曾子陪坐在侧。</p>
+<p>孔子说：“从前圣王有一种至高的德、一条要约的道，凭它来顺治天下，百姓因此和睦，上下之间没有怨尤。你知道吗？”</p>
+<p>曾子起身离席，答：“参不聪敏，哪里够得上知道这个。”</p>
+<p>孔子说：“孝，是德的根本，是教化生出的地方。你坐回来，我告诉你。身体、四肢、头发、皮肤，都是从父母那里受来的，不敢毁坏损伤，这是孝的起点。把自己立住、行其所当行，使名声显于后世，从而显扬父母，这是孝的收束。孝，起于奉事父母，中间经过奉事君主，收在把自己立住。《大雅》说：‘怎能不念你的祖先，只须修你的德。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章立三事。</p>
+<p><strong>第一，立本。</strong>
+“德之本也”一句，把孝从“诸多德行之一”提为“诸德所从出”。这一提，是《孝经》全书立论的支点，也是它最容易被推坏的地方：本不可离末，若把“本”读成“唯一”，则诸德皆废，只剩一个孝字压在头上——那就不是《孝经》的本意，而是后世“以孝为教”的走形。</p>
+<p><strong>第二，立两端。</strong>
+“始”与“终”：始在事亲，终在立身。这两端立得极稳，因为它把孝的重心从“对父母做了什么”，挪到了“自己成了什么”。一个人若只在父母跟前恭顺，出门则败德败行，按此章说，他的孝<strong>没有走完</strong>——“立身行道”这一半还空着。</p>
+<p><strong>第三，立中段。</strong>
+“中于事君”。这一句常被指为“把孝引向忠君”的证据。须看清：孔子说的是一个从“家”走到“国”的次序，不是说孝的归宿在君。终在立身，不在事君。事君只是中间必经的一段路——人总要在一个更大的秩序里做事，这一段路上守不守得住，才是考验。</p>
+<p>三事合看，此章的骨架是：<strong>有根（本）、有起（始）、有路（中）、有归（终）。</strong>
+一部讲孝的书，先讲的是一个人怎么把自己走完。</p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“至德，孝也；要道，孝道也。”又：“孝为百行之首，故为德之本。”玄宗以孝注孝，径以“至德要道”指孝本身。此注简明，然稍有循环之嫌：问的是“至德要道”，答的却是“孝”，等于先假定答案。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“本，根也。言孝为众德之根本。”郑君重“本”字，以根为喻，与下文“教之所由生”相贯。</p>
+<p><strong>【疏】邢昺</strong>：“云’夫孝，德之本也’者，此依郑注也。……言孝行既立，则众德由之而生，故为德之本。”邢疏把“本”落到“孝行既立”，是一转：从“德性”转到“践行”。这一转要紧——孝不是一种抽象的品格，是一件一件做出来的事。</p>
+<p><strong>【疏】朱熹《孝经刊误》</strong>：“此一章，盖一经之大体也。”朱子把《孝经》分为经一章、传十四章，以此章为“经”，以下十七章为“传”（其中一章朱子删去，另分合数处）。他的理由来自文中痕迹：此章有“子曰”，而后文多无主名，且文势若释经。朱子此法，后人或从或否，然其判断有据，本书采其“此章为全书纲领”之说，不采其“删经”之举。</p>
+<p><strong>【按】</strong>
+三家注有一处共同的滑移：都把“德之本”解为“百行之首”。<strong>“本”与“首”不同。</strong>
+首是排第一，本是所从出。排第一，则孝之外尚有第二第三，只是位次在后；所从出，则诸德皆自此生根。前者是排序，后者是生成。《孝经》说的是后者。这一字之差，决定了读法：若作“首”读，孝成了一项要考核的指标；若作“本”读，孝成了做一切事的前提。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“不敢毁伤”不是“保命哲学”。</strong>
+此语若读成“身体是我的，我要好好保养”，则与上文“受之父母”正相反。它不是叫人护着自己，是叫人记得自己不完全属于自己。这一层分寸必须守住：<strong>护身是因为身有来处，不是因为身是私产。</strong></p>
+<p><strong>其二，“扬名于后世”不是“求出名”。</strong>
+此语最易走偏。唐玄宗注：“扬名后世，谓立德行善，名显于后世。”其关键在“立德行善”四字：名是行的影子，不是行的目的。若倒过来，先求名再补行，则此句成了功名的口实。<strong>分寸在“以显父母”四个字上：名的用处归父母，不归自己。</strong></p>
+<p><strong>其三，“终于立身”不是“终于成功”。</strong>
+立身与成事不同。成事要看时命，立身只问守不守。此章把终点定在立身，是把评价权从外面收回自己手里——这一点，恰是后世“以孝求名”的做法所违背的。</p>
+<p><strong>其四，“中于事君”要限定时代。</strong>
+此章说“事君”，是战国以前士人必经的一段。今天无君，此句不能照搬；可它说的那件事——人总要在一个大于家庭的秩序里做事，且在此中不失其所守——仍然是问题。<strong>搬的是结构，不是名目。</strong></p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>孝是“我从哪里来”与“我往哪里去”之间的一条线。</strong></p>
+<p>“身体发肤，受之父母”，是来处；“立身行道，以显父母”，是去处。来处是给定的，去处是自己走出来的；两者之间，就是一个人。孝之所以为“本”，不在它是一条道德命令，而在它是<strong>唯一把这两端接起来的德</strong>：别的德都只在上半段或下半段起作用，唯孝同时管着来处与去处。</p>
+<p>由此可与他家之说相接。《礼记·祭义》说：“身也者，父母之遗体也。”——身是父母的“遗”下来的那部分，此语比“受之父母”更狠，直接把“我”说成“他们的延续”。可《孝经》没有走到这么绝对：它仍说“立身”，仍说“行道”，仍给“我”留了走出来的余地。<strong>《孝经》的分寸感，恰恰在这两个说法之间：我不是父母的复制品，我是他们的延续；延续不是重复，是接着走。</strong></p>
+<p>若以三才之说相参：此章的“受之父母”是地，“立身行道”是人，“以显父母”则通于天——一个人的行事，能反照回给他来处的那一层。三才不是三块，是一条回路。孝经第一章，画的就是这条回路。</p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天的“毁伤”，边界在哪？</strong></p>
+<p>古人的毁伤，指刑戮、斗殴、自残，界限清楚。今天模糊得多：熬夜算不算？过劳算不算？长期焦虑、抑郁、把自己耗空算不算？</p>
+<p>按此章，答案不在“伤得多重”，在“谁的东西”。<strong>若你把身体当作自己的私产，怎么用都是自由；若你记得身体有来处，则“不敢”二字就有了内容——不是不敢碰，是不敢糟蹋。</strong>
+这一条对今天的意义，比对古代大：古代毁伤多是外力，今天毁伤多是自为。</p>
+<p><strong>问：不能“扬名”，孝是不是就走不完了？</strong></p>
+<p>此章的“终”，条件是“立身行道”。立身不假外求，行道亦不必显达。故“扬名于后世”是这一条走到极处的结果，不是必经的门槛。一个普通人，一辈子没名，而立身不苟、行事不亏，按此章，他的孝是走完的。<strong>把“扬名”当门槛，是后世科举与旌表制度加的意思，不是此章的意思。</strong></p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《论语·学而》</strong>：“孝弟也者，其为仁之本与！”——同一“本”字，同一喻根。可注意：彼处说“为仁之本”，此处说“德之本”。仁是德之一，德是总名。范围一窄一宽，可见《孝经》把话说得更满。</p>
+<p><strong>《礼记·祭义》</strong>：“身也者，父母之遗体也。行父母之遗体，敢不敬乎？”——此语为“不敢毁伤”作了最直的解：身既为遗体，则一举一动皆在代父母行事。</p>
+<p><strong>《孟子·离娄上》</strong>：“事，孰为大？事亲为大；守，孰为大？守身为大。”——孟子把“事亲”与“守身”并举为大，正与此章“始事亲、终立身”同构。可见“孝”在两书里都不是单向的奉养。</p>
+<p><strong>《诗经·大雅·文王》</strong>：“无念尔祖，聿修厥德。”——原诗是周人追述文王，诫后人修德以承祖。此章引之，取“承”不取“祭”：承祖之道，在修己之德，不在牲牢之盛。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，作者。</strong>
+旧说孔子自作，或曾子作，或曾子门人记。宋司马光《孝经指解》、朱熹《刊误》皆疑非孔子亲笔。清姚际恒《古今伪书考》径指为汉人伪作。近代多定为战国晚期至汉初儒者所作，托名孔子与曾子。本书不主张定案，然须说明：<strong>此章的“子曰”，是一个文本内部的说话人标记，不足以证其为孔子实录。</strong></p>
+<p><strong>二，文体之疑。</strong>
+此章“仲尼居，曾子侍”，与《礼记》诸篇的开头同式（如《礼记·檀弓》“孔子闲居”）。此种写法是战国儒家常用的“拟对话”体，未必是现场记录。</p>
+<p><strong>三，“至德要道”所指。</strong>
+唐玄宗以孝当之；亦有注家以为“至德”指德之极至，“要道”指道之简约，二者分指，孝为其目。本书取后说：先王所具者是一种“至德”与一条“要道”，孝是这条道在人身上的落实。</p>
+<p><strong>四，异文。</strong>
+今文“德之本也”，古文同。今文“教之所由生也”，古文作“教之所由生也”，无异。今文“以显父母”，古文一作“以显父母”，一作“以显于世”（《古文孝经》某些传本），存此备考。</p>
+<p><strong>五，引诗。</strong>
+“无念尔祖，聿修厥德”，《毛诗》在《大雅·文王》篇。然《孝经》引诗与《毛诗》次序、字句多有出入，汉人引经本不拘家法，此处断章取义，不必回校原诗。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜一棵树</strong></p>
+<p>你身上的一切，是从爸爸妈妈那里来的，像一棵树从根上长出来。</p>
+<p>所以你不能随便糟蹋自己：熬夜、打架、把自己弄伤——不是“我自己愿意就行”，是这棵树还有根在下面。</p>
+<p>但树也不能只长根。它还要往上长，长成自己的样子。长好了，根才有光彩。</p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>“身体发肤，不敢毁伤”——这句话是不是在说，我的身体其实不是我的？</p>
+<p><strong>答：</strong>不是。它说的是：你的身体不完全属于你。属于你的部分，你可以处置；不完全属于你的部分，你只有“不敢”两个字。这两件事可以同时成立：你的身体是你的，也是你父母的延续。正因为两者都真，你才既不能随便糟蹋，也不必为谁而活。<strong>《孝经》的难点不在“服从”，在“同时”。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="52" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">本 · 始 · 终</text>
+  <text x="380" y="74" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">开宗明义章第一</text>
+
+  <path d="M74,110 L 74,186" stroke="#994433" stroke-width="1.6" fill="none"/>
+  <text x="90" y="128" font-size="13" letter-spacing="2" fill="#25211D">夫孝，德之本也</text>
+  <text x="90" y="154" font-size="13" letter-spacing="2" fill="#25211D">教之所由生也</text>
+  <text x="90" y="180" font-size="9.5" letter-spacing="1" fill="#3C6E71">《孝经 · 开宗明义章》</text>
+
+  <!-- 三级台阶 -->
+  <rect x="85" y="318" width="130" height="64" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="150" y="344" text-anchor="middle" font-size="17" letter-spacing="3" fill="#25211D">事 亲</text>
+  <text x="150" y="368" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">始</text>
+
+  <rect x="315" y="253" width="130" height="64" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="380" y="279" text-anchor="middle" font-size="17" letter-spacing="3" fill="#25211D">事 君</text>
+  <text x="380" y="303" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">中</text>
+
+  <rect x="545" y="188" width="130" height="64" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="610" y="214" text-anchor="middle" font-size="17" letter-spacing="3" fill="#25211D">立 身</text>
+  <text x="610" y="238" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">终</text>
+
+  <!-- 步进箭头 -->
+  <path d="M219,344 L 305,296" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M299,290 L 313,297 L 302,303" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M449,279 L 535,231" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M529,225 L 543,232 L 532,238" stroke="#25211D" stroke-width="0.9" fill="none"/>
+
+  <!-- 根 -->
+  <path d="M150,382 L 150,445" stroke="#994433" stroke-width="1.2" fill="none"/>
+  <path d="M150,445 L 112,464" stroke="#994433" stroke-width="0.9" fill="none"/>
+  <path d="M150,445 L 188,464" stroke="#994433" stroke-width="0.9" fill="none"/>
+  <path d="M150,445 L 150,460" stroke="#994433" stroke-width="0.9" fill="none"/>
+  <text x="150" y="487" text-anchor="middle" font-size="15" letter-spacing="4" fill="#994433" font-weight="700">德　之　本</text>
+
+  <!-- 教之所由生：自孝行向外 -->
+  <path d="M222,368 Q 340,436 600,414" stroke="#3C6E71" stroke-width="0.9" fill="none" stroke-dasharray="5 5"/>
+  <path d="M590,407 L 604,413 L 592,421" stroke="#3C6E71" stroke-width="0.9" fill="none"/>
+  <text x="664" y="404" text-anchor="end" font-size="14" letter-spacing="3" fill="#3C6E71">教 之 所 由 生</text>
+  <text x="664" y="446" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#7C6D5C">孝行既立，教化自此而出</text>
+
+  <!-- 底断语 -->
+  <path d="M60,502 L 700,502" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="520" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">本不立则教无所出　身不立则亲无所显</text>
+</svg>
+<figcaption>图一｜本 · 始 · 终：一条从根到人的回路　</figcaption></figure></div></section>
+<section class="chap" id="xj002"><div class="wrap"><h1 id="第二章-天子">第二章　天子</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>第一章把“孝”提成了“德之本”，那是给全书打地基。地基打完了，第二章立刻落到具体位置上：天子。</p>
+<p>这里有一个读者容易滑过去的地方——<strong>此章讲“天子之孝”，却几乎没讲天子为父母做了什么。</strong>
+没有说天子该如何奉养父母，没有说该怎样晨昏定省，通篇是两句话：“爱亲者，不敢恶于人；敬亲者，不敢慢于人。”然后是“爱敬尽于事亲，而德教加于百姓，刑于四海”。</p>
+<p>也就是说，此章讲的是：<strong>一个在家里把爱敬做到极处的人，出门之后会怎样。</strong>
+它给天子之孝定的内容，不是“多做”，是“不敢”。</p>
+<p>此章答什么：答“位置最高的人，孝该怎样落地”。此章立什么：立“减法”——最高位的孝，先从自己身上减去两件东西：恶人与慢人。此章留给后人什么：留下一个至今没人做完的题——<strong>权力越大，越不敢轻慢人，这件事为什么总是做不到？</strong></p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“爱亲者，不敢恶于人；敬亲者，不敢慢于人。爱敬尽于事亲，而德教加于百姓，刑于四海，盖天子之孝也。《甫刑》云：‘一人有庆，兆民赖之。’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>爱亲</strong>　爱其亲。此“亲”是父母，非“亲族”。爱是一个有对象的动作，先落在具体的人身上。</p>
+<p><strong>恶</strong>　读
+wù，憎恶、厌弃。不是“做坏事”，是心里那一点嫌弃。“不敢恶于人”，是不敢在心里把人分成可厌与可亲两堆。</p>
+<p><strong>慢</strong>　轻慢、怠慢。指态度上的不郑重：敷衍、漫不经心、视人如无物。此字比“恶”更细：恶是恨，慢是<strong>不把人当回事</strong>。世上伤人多从“慢”来，少从“恶”来。</p>
+<p><strong>不敢</strong>　这两个字是全章的眼。不敢不是不能，是不肯；不是没力量，是有力量而按住。<strong>古人用“不敢”说德，是因为德常表现为“能而不为”。</strong></p>
+<p><strong>尽</strong>　竭尽，做到极处。“爱敬尽于事亲”，是说在家里已经做满，没有余额可留。</p>
+<p><strong>德教</strong>　以德为教。注意是“德教”不是“教令”：教是从德上化出去，不是从令上压下去。</p>
+<p><strong>加</strong>　施加、加上。有自上而下之意，但不是“压”。</p>
+<p><strong>百姓</strong>　古义为“百官族姓”，即贵族与百官之家；后世才泛指民众。此章用古义更稳：德教先加于有官职者，再由他们及于民。</p>
+<p><strong>刑</strong>　通“型”，法式、示范。作“刑法”解则全句不通——“刑法于四海”不成话。此处是“为四海之典型”，即把自己做成天下可照样的样子。</p>
+<p><strong>四海</strong>　古人以天下四面皆海，四海即天下极远处。</p>
+<p><strong>甫刑</strong>　《尚书》篇名，今本作《吕刑》。甫、吕一声之转，吕侯亦称甫侯。此篇记周穆王命吕侯作刑之事。</p>
+<p><strong>一人有庆，兆民赖之</strong>　一人，指天子；庆，善、福；赖，依赖、受益。此句是《吕刑》原文（今本作“一人有庆，兆民赖之，其宁惟永”）。引它，是把“天子一人之德”与“万民之福”直接挂钩——这也是全章最重的一句，因为它把天子的私德变成了公共事件。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“爱自己父母的人，不敢憎恶别人；敬自己父母的人，不敢轻慢别人。把爱敬在事亲上做到极处，于是德教施加于百官之家，自己成为天下的法式——这就是天子的孝。《甫刑》说：‘天子一人有善，万民都受其益。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章三转。</p>
+<p><strong>一转：从“爱亲”转到“不敢恶于人”。</strong>
+这是一个很奇怪的推论。爱自己的父母，为什么能推出不憎恶别人？逻辑上并不成立——爱一个人，完全可能因此恨另一个人（“我妈只有一个，你们都别碰”）。所以此句不是逻辑推演，是一个<strong>经验判断</strong>：真正把爱做到极处的人，心里没有余裕去恨。恨需要力气，而力气已经用尽在爱里。</p>
+<p><strong>二转：从“事亲”转到“加于百姓”。</strong>
+这里有个次序不可倒：先“尽于事亲”，才“加于百姓”。若倒过来——先在百姓身上做功，再回家尽孝——则“德教”成了政绩，不是德。<strong>此章把家定为德的练习场，把国定为德的显影处。</strong></p>
+<p><strong>三转：从“加于百姓”转到“刑于四海”。</strong>
+刑（型）是法式。天子之孝的最后一步，不是管住了天下，是自己成了天下可以照着做的那一个。此句把“治”改写成了“范”。</p>
+<p>三转合看，此章的骨架是：<strong>爱敬在亲处练满，在人处受检，在天下处成范。</strong>
+一路都是“由内而外”，没有一步是“由外而内”。</p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“爱亲者，不敢恶于人；敬亲者，不敢慢于人——言爱敬之道，其事亲也尽，则德教加于百姓，刑于四海。”玄宗把“不敢”直接系于“爱敬之道”，以为爱敬既立，则恶慢自无。此说顺，但略过了“不敢”的用力处：<strong>不是自然没有，是按住不许。</strong></p>
+<p><strong>【注】郑玄（辑本）</strong>：“恶于人，谓憎恶于他人也；慢于人，谓轻侮于他人也。”郑君以“轻侮”解“慢”，比“怠慢”重一层，更近实情：轻慢到极处，就是侮。</p>
+<p><strong>【疏】邢昺</strong>：“此明天子之孝也。……言天子爱亲，则不敢恶于他人；敬亲，则不敢慢于他人。”邢疏点明此章的体例：全章是“天子之孝”一目的解释，非泛论。</p>
+<p><strong>【按】</strong>
+三家注都没有把“不敢”读成“自我约束”，而读成“自然不为”。这一读法，把此章的锋刃磨掉了。<strong>若“不敢”是自然不为，则天子之孝无需修习；若“不敢”是按住，则天子之孝是日日要做的功课。</strong>
+我取后者：全章的重心在“敢”字上——他有力量恶人、有资格慢人，而他不。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“爱亲”不能成为“恶人”的许可证。</strong>
+后世最常见的走形，是把“我孝顺”当作道德资本，转而对外人刻薄：“我连我妈都伺候得了，你们算什么。”此章正好相反：越爱亲，越不敢恶于人。<strong>孝在此章里不是特权，是禁令。</strong></p>
+<p><strong>其二，“德教加于百姓”不是“以孝教民”。</strong>
+此句的主语是天子自己：他的德化出去，百姓受其教。若读成“天子立法，令百姓尽孝”，则“教”变成了“令”，与“德教”二字不合。</p>
+<p><strong>其三，“刑于四海”不是“一统天下”。</strong>
+刑为型，是示范。此句说的是“天下有此一范”，不是“天下归此一人”。</p>
+<p><strong>其四，此章只管天子，不可推及常人。</strong>
+常人之孝，第一章已说尽（事亲、立身）；此章是给“位置最高的人”追加的一层约束。<strong>若把“德教加于百姓”拿来要求一个普通人，则成了道德绑架。</strong>
+读《孝经》要守这一条：每一章的约束对象，是它自己说的那个位置。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>最高的位置，要用最低的姿态守住。</strong></p>
+<p>“不敢恶于人”“不敢慢于人”，两个“不敢”都不是对上的服从，是对下的收敛。这与通常的政治想象正好相反：通常想象里，位高者可以对下任意；此章说，位高者对下最须按住。为什么？因为<strong>高位者的一点点“慢”，落到下面就是很大的伤害。</strong>
+天子不必恶人，只要对某人不经意，此人一生就可能被毁掉。所以此章给天子的第一条孝，是“不敢”——不是不准他做事，是不准他随意。</p>
+<p>若与三才相参：亲为地（所受之处），人为人（所接之处），四海为天（所被之处）。此章讲的是同一份爱敬，从地走到人、走到天，一路不许打折。<strong>打折处，就是“慢”。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天没有天子，这一章还给谁读？</strong></p>
+<p>给所有“位置高一点”的人读：父母对孩子、老师对学生、管理者对下属、有名者对众人。此章给这类人的第一条，不是“你要多爱”，而是“你不许轻慢”。这一条今天格外要紧：<strong>现代社会的伤害，很少来自“恶”，多来自“慢”</strong>——不回应、不看见、不当回事。</p>
+<p><strong>问：“我对我妈这么好，所以我对外人凶一点，也算孝子吧？”</strong></p>
+<p>按此章，不算。此章的推论方向是单向的：爱亲 →
+不敢恶于人。反过来推不成立。<strong>孝在此章里不积累功德，只检验成色。</strong>
+一个人在家里做得再满，出门就慢人，那他“尽于事亲”的那一份，正好被门外的这一份抹掉。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《论语·颜渊》</strong>：“出门如见大宾，使民如承大祭。”——“如见大宾”即“不敢慢于人”，“如承大祭”即“不敢恶于人”的郑重面。两书用的是同一副分寸。</p>
+<p><strong>《礼记·表记》</strong>：“君子不失足于人，不失色于人，不失口于人。”——不失足、不失色、不失口，是“不敢慢”的三种具体形态：脚步、脸色、言语。此章的原则，到《表记》才落成动作。</p>
+<p><strong>《孟子·离娄上》</strong>：“人人亲其亲、长其长，而天下平。”——孟子把“天下平”的条件放在每一家的“亲其亲”上，与此章“爱敬尽于事亲而德教加于百姓”同构：<strong>天下的秩序，是从家里长出来的，不是从上头压下去的。</strong></p>
+<p><strong>《尚书·吕刑》</strong>：“一人有庆，兆民赖之，其宁惟永。”——原文语境是刑狱：一人之善，可使万民得安。此章引之，把“刑”书里的句子挪来证“德”，是用其“一人系天下”之意。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“刑于四海”与“形于四海”。</strong>
+今文作“刑”，古文一系作“形”。作“形”则义为“显现”，作“刑”则义为“法式”。两说皆可通，而“刑”字更古，且与《诗经》“刑于寡妻”（《大雅·思齐》）同用。本书从今文作“刑”，注为“型”。</p>
+<p><strong>二，“百姓”两义。</strong>
+古义为百官族姓，今义为民众。此章若用今义，则“德教加于百姓”成了直接教化全民，与“天子不亲教”的古制不合。本书取古义，然亦注明今义可通。</p>
+<p><strong>三，“甫刑”称名。</strong>
+《尚书》今本作《吕刑》，“甫”为吕之别称，说见孙星衍《尚书今古文注疏》。此章引文与今本《吕刑》小异（今本多“其宁惟永”四字），汉人引书常节引，不为异文。</p>
+<p><strong>四，此章是否专为天子。</strong>
+有注家以为“爱亲者不敢恶于人”是通义，天子特举其极者。本书取“专为天子”说：全书五章分位，各有其目，若通义，则五章不必分。</p>
+<p><strong>五，作者的用意。</strong>
+此章把天子之孝写得几乎没有“孝”的具体内容，只余两条禁令与一条示范。这或者正是作者用心：<strong>对最高位者，讲孝不可讲奉献（他已无所不有），只能讲节制。</strong>
+此说无确证，存之。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜家里练的本事</strong></p>
+<p>你在家里学会怎么对人好，这套本事不是只用在家里。</p>
+<p>你在家对爷爷奶奶轻声说话，出门对同学也不会大喊大叫。</p>
+<p>反过来，一个人在家很会照顾人，出门却看不起别人，那他家里的那份好，是练给自己看的。</p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>为什么“对父母好的人”里，也有对外人很刻薄的？</p>
+<p><strong>答：</strong>因为“对父母好”可以是一种本领，不必是一种德。本领用来换东西：换安心、换名声、换“我是个好人”的自我确认；德不用来换，它只是不许你轻慢人。此章给的检验法很朴素：<strong>看他在没有人要求他的时候，怎么对待一个对他没用的人。</strong>
+那才是“不敢慢”的真假。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="52" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">爱 敬 之 门</text>
+  <text x="380" y="74" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">天子章第二　·　位愈高，愈不敢慢</text>
+
+  <path d="M74,132 L 74,190" stroke="#994433" stroke-width="1.6" fill="none"/>
+  <text x="90" y="150" font-size="12.5" letter-spacing="2" fill="#25211D">爱亲者，不敢恶于人</text>
+  <text x="90" y="176" font-size="12.5" letter-spacing="2" fill="#25211D">敬亲者，不敢慢于人</text>
+
+  <!-- 三站 -->
+  <circle cx="130" cy="305" r="36" fill="#F2EBDD" stroke="#994433" stroke-width="1"/>
+  <text x="130" y="311" text-anchor="middle" font-size="16" letter-spacing="2" fill="#994433" font-weight="700">亲</text>
+
+  <circle cx="400" cy="305" r="36" fill="none" stroke="#3C6E71" stroke-width="1"/>
+  <text x="400" y="311" text-anchor="middle" font-size="16" letter-spacing="4" fill="#3C6E71">人</text>
+
+  <circle cx="662" cy="305" r="36" fill="none" stroke="#7C6D5C" stroke-width="1"/>
+  <text x="662" y="311" text-anchor="middle" font-size="12.5" letter-spacing="2" fill="#7C6D5C">四海</text>
+
+  <path d="M168,305 L 360,305" stroke="#DCD5C8" stroke-width="1" fill="none"/>
+  <path d="M440,305 L 622,305" stroke="#DCD5C8" stroke-width="1" fill="none"/>
+
+  <!-- 两门 -->
+  <path d="M268,270 L 268,342" stroke="#C0492E" stroke-width="1.4" fill="none"/>
+  <path d="M292,270 L 292,342" stroke="#C0492E" stroke-width="1.4" fill="none"/>
+  <path d="M258,270 L 302,270" stroke="#C0492E" stroke-width="0.8" fill="none"/>
+  <text x="280" y="252" text-anchor="middle" font-size="11" letter-spacing="1" fill="#C0492E">不敢恶于人</text>
+
+  <path d="M508,270 L 508,342" stroke="#C0492E" stroke-width="1.4" fill="none"/>
+  <path d="M532,270 L 532,342" stroke="#C0492E" stroke-width="1.4" fill="none"/>
+  <path d="M498,270 L 542,270" stroke="#C0492E" stroke-width="0.8" fill="none"/>
+  <text x="520" y="252" text-anchor="middle" font-size="11" letter-spacing="1" fill="#C0492E">不敢慢于人</text>
+
+  <!-- 三位之施 -->
+  <text x="130" y="366" text-anchor="middle" font-size="10" letter-spacing="1" fill="#7C6D5C">爱敬尽于事亲</text>
+  <text x="400" y="366" text-anchor="middle" font-size="10" letter-spacing="1" fill="#3C6E71">德教加于百姓</text>
+  <text x="662" y="366" text-anchor="middle" font-size="10" letter-spacing="1" fill="#7C6D5C">刑（型）于四海</text>
+
+  <text x="380" y="420" text-anchor="middle" font-size="10" letter-spacing="1" fill="#7C6D5C">入世先过两道门：一不许恶，二不许慢</text>
+
+  <path d="M60,486 L 700,486" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="512" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">爱在亲处练满　敬在人处受检</text>
+</svg>
+<figcaption>图二｜爱敬之门：亲 → 人 → 四海，两道不许　</figcaption></figure></div></section>
+<section class="chap" id="xj003"><div class="wrap"><h1 id="第三章-诸侯">第三章　诸侯</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>第二章讲天子，讲的是“不敢”——对上位者的两重禁令。第三章讲诸侯，换了喻：<strong>容器。</strong></p>
+<p>“在上不骄，高而不危；制节谨度，满而不溢。”四个字一组对句，读起来像格言，其实是同一件事的两种说法：位置高，要防倾；东西满，要防溢。倾与溢，都不是从外面来的灾，是从里面出来的——<strong>位置本身带着倾覆的可能，装满本身带着溢出的可能。</strong></p>
+<p>此章答什么：答“守成者如何不失”。此章立什么：立“度”——一个容器知道自己能装多少，就是度。此章留给后人什么：“富贵不离其身，然后能保其社稷”——这句话今天读来近乎守财，可它问的其实是：<strong>你所守的那件事，与你所拥有的那些东西，是不是一回事？</strong></p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】“在上不骄，高而不危；制节谨度，满而不溢。高而不危，所以长守贵也；满而不溢，所以长守富也。富贵不离其身，然后能保其社稷，而和其民人，盖诸侯之孝也。《诗》云：‘战战兢兢，如临深渊，如履薄冰。’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>在上</strong>　居于上位。诸侯在一国之上，在天下则在下——此章不管天下，只管一国之内他在上。</p>
+<p><strong>骄</strong>　本义为马壮，引申为倨傲。骄的本质不是自大，是<strong>忘了自己的位置是借来的</strong>。</p>
+<p><strong>危</strong>　倾危。高而危，不是说高处危险（物理的高不会倾），是说“高”这个处境自带倾覆之势，如堆物越高越易倒。</p>
+<p><strong>制节</strong>　制，裁制；节，节制。用度上有所裁抑，不使放纵。</p>
+<p><strong>谨度</strong>　谨，慎守；度，法度、量度。两字连读，是“守着自己那一格刻度”。</p>
+<p><strong>溢</strong>　满而流出。注意“满”与“溢”之别：满是到位，溢是过头。此章不许的是溢，不是满——<strong>它不要求你少装，它要求你装满而不漏。</strong></p>
+<p><strong>长守贵／长守富</strong>　长，久；守，持而不失。贵与富在此章不是道德贬义，是诸侯的两项现实所有。</p>
+<p><strong>社稷</strong>　土神与谷神，诸侯所祭，故以代国家。此二字把“守”的对象从己身转到了国。</p>
+<p><strong>民人</strong>　民与人。古书“民”多指庶民，“人”可指有职者，合言即一国之人。</p>
+<p><strong>战战兢兢</strong>　戒惧之貌。不是害怕，是<strong>不敢松懈</strong>。此语今多用于贬，原义是褒：临事而知惧，是德。</p>
+<p><strong>如临深渊，如履薄冰</strong>　《诗经·小雅·小旻》句。临渊恐坠，履冰恐陷。两喻都不是“危险将至”，是“脚下不可靠”——位置本身不稳。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>“居于上位而不骄纵，位置虽高却不致倾危；裁制用度、谨守刻度，虽然装满却不溢出。高而不危，所以能长久守住尊贵；满而不溢，所以能长久守住富足。富贵不离开他这个人，然后才能保住他的社稷、和睦他的人民——这就是诸侯的孝。《诗》说：‘戒惧小心，像走近深渊，像踩在薄冰上。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章三层，层层递进。</p>
+<p><strong>第一层，两个比喻定调。</strong>
+“高而不危”是空间喻：越高越要防倒。“满而不溢”是容器喻：越满越要防漏。两喻合起来说一件事——<strong>一切“上”与“满”，都在自己身上藏着反转的可能。</strong></p>
+<p><strong>第二层，把“守”提到目的。</strong>
+“所以长守贵也”“所以长守富也”。此章不讳言贵与富，也不用“德”来否定它们，它只说：想久守，就得按这两条办。这是一种极冷静的说法：<strong>不是道德劝善，是利害陈说。</strong>
+古书常这样讲理——把德讲成“能长久”的技术。</p>
+<p><strong>第三层，把“守”的对象换掉。</strong>
+“富贵不离其身，然后能保其社稷。”此句一转，从守富贵转到保社稷。意思很深：诸侯之所以能保一国，恰恰因为他不把富贵从自己身上挪走（不私藏于外、不散于奢）。<strong>一个把家底都搬空的人，守不住国。</strong>
+此句的现代读法，近于“现金流不断，才谈得上事业”。</p>
+<p>三层合看，此章的骨架是：<strong>高要有度，满要有刻，守要有本。</strong>
+本篇讲“孝”，却一个“孝”字未出——这正是《孝经》五孝章的写法：把孝写成“这一位置上的人怎样才站得住”，而不写成“你该怎样对父母好”。</p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“诸侯，五等之君也。”又：“高而不危，满而不溢，言当制节谨度，以长守其富贵也。”玄宗把“制节谨度”作为“高而不危、满而不溢”的手段，读法甚正。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“诸侯为王者之后及列国之君。”郑君重“五等”之实：公侯伯子男，各有其国，各有其礼，故“制节”不是泛言节俭，是按礼制所许的等级来用。</p>
+<p><strong>【疏】邢昺</strong>：“言诸侯之孝，在于不骄、制节。”邢疏把此章两条括为“不骄”与“制节”，简明。</p>
+<p><strong>【按】</strong>
+三家注把“制节谨度”都解作“节俭”。此解窄了。<strong>“节”是裁制，“度”是刻度</strong>，不只是省钱。诸侯之“度”包括：兵车之数、宫室之制、器用之等、赋敛之限。超出刻度，就是“溢”；溢不必是奢，多占一格也是溢。<strong>用“节俭”解此句，把制度问题读成了品德问题</strong>——品德可以劝，制度必须守。此章的分量，在后者。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“满而不溢”不是“不要满”。</strong>
+此章并不主张守着半罐水过日子。它说“满而不溢”——满是可以的，溢是不许的。<strong>这一条极重要</strong>：后世把此章读成“安分守己、不可冒尖”，是把“不溢”读成了“不满”，把一个容器的刻度读成了一把压人的尺。</p>
+<p><strong>其二，“长守富贵”不是“贪恋财货”。</strong>
+此章的“守”，对象是“所有”，目的是“保社稷”。守财若与保国相违，此章立刻不许（“富贵不离其身”的条件是“能保其社稷”）。<strong>守不是目的，守是条件。</strong></p>
+<p><strong>其三，“战战兢兢”不是怯懦。</strong>
+此语今天多作贬义，原义是“临事而知惧”。知惧者才不轻率；不轻率者才守得住。<strong>把“战战兢兢”读成“胆小”，是把德读成了病。</strong></p>
+<p><strong>其四，此章只约束“在上者”。</strong>
+诸侯之孝，对下无涉。若把“制节谨度”拿去要求一个拮据之家，是错置——<strong>此章要求的是有余者不许过界，不是不足者不许求生。</strong></p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>位置是一个容器，人是里面的水；水位超过刻度，器就保不住水。</strong></p>
+<p>这个喻极朴素，却解释了一个老问题：为什么“高处”总是出事？不是因为高处险，是因为<strong>在高处的人容易忘记自己还在一个容器里</strong>。他把“我在上”误读成“我没有边界”，于是骄；把“我有”误读成“我可以更多”，于是溢。骄与溢，都是边界感的丧失。</p>
+<p>《荀子·宥坐》记孔子观鲁桓公庙，见一器，“虚则欹，中则正，满则覆”。孔子喟然而叹，子路问“有满而不覆者乎”，孔子答：“非也。……能宽而不伐，贵而不骄，富而不溢者，唯至德乎。”——<strong>此章的三个词，荀子也用了三个，几乎逐字相合。</strong>
+可见“欹器”之喻，是战国儒者共有的常识：<strong>器之能容，在其正；人之能守，在其度。</strong></p>
+<p>若与三才相参：位为天（在上），财为民（所养），度为地（所限）。三者不齐，则倾。诸侯章画的，是一个装着水、刻着度、放在高处而不倒的器。</p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天没有诸侯，“高而不危”给谁看？</strong></p>
+<p>给所有“一方之主”：一县之长、一厂之长、一家之长、一个项目的负责人。凡在某一范围内“说了算”的人，都在此章之内。此章给他们的第一条，不是“你要谦”，而是“<strong>你要知道你那口器有多大</strong>”。</p>
+<p><strong>问：企业做大了，是不是就要“制节谨度”？</strong></p>
+<p>是，但此章的“度”不是“少做”，是“不超过自家的刻度”。规模、现金流、声誉，各有一口器；三者之中任何一口先满而溢，其余的都会被冲垮。<strong>“满而不溢”在企业语言里，就是“增长不许超过承压能力”。</strong></p>
+<p><strong>问：“富贵不离其身”是不是太看重钱了？</strong></p>
+<p>此章的逻辑是：富贵是守国的本钱，本钱散尽，国也守不住。今天可以换成另一种说法：<strong>你手上必须始终握着那件让你能继续做事的东西</strong>——现金、信任、健康，任缺一项，事业立刻失守。此章不许的是“把本钱挪去摆场面”。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《周易·谦卦·彖》</strong>：“谦，亨。天道下济而光明，地道卑而上行。天道亏盈而益谦，地道变盈而流谦……谦尊而光，卑而不可逾。”——“亏盈益谦”四字，是此章“满而不溢”的宇宙论版本：天道自己会让满的亏一点。</p>
+<p><strong>《尚书·大禹谟》</strong>：“满招损，谦受益，时乃天道。”——八字直承此章，且明言其为“天道”。</p>
+<p><strong>《老子》第九章</strong>：“持而盈之，不如其已；揣而锐之，不可长保；金玉满堂，莫之能守；富贵而骄，自遗其咎。”——老子比此章更彻底：他主张不要满。此章主张满而不溢。<strong>两说的差别，正是儒道分野之一例：儒家守度，道家守虚。</strong></p>
+<p><strong>《荀子·宥坐》</strong>：“孔子观于鲁桓公之庙，有欹器焉……虚则欹，中则正，满则覆。”——此喻与此章互证，见“义理”节。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“高而不危”与“高而不包”。</strong>
+今文作“危”，古文一系有作“包”者（“包”通“苞”，丛生、包裹，义不可通）。清儒多以为“包”为“危”之形讹。本书从今文。</p>
+<p><strong>二，“制节谨度”的断句。</strong>
+一说“制节”为一事（裁制用度），“谨度”为一事（谨守法度）；一说四字一贯，谓“制节而谨度”。两说义近，本书取前者，因其与上句“在上不骄”对仗更整。</p>
+<p><strong>三，引诗出处。</strong>
+“战战兢兢，如临深渊，如履薄冰”，《毛诗》在《小雅·小旻》末章。原文作“战战兢兢，如临深渊，如履薄冰”，与此章同。无异文。</p>
+<p><strong>四，“富贵不离其身”的旧解。</strong>
+唐玄宗注：“富贵不离其身，谓不奢不俭，常得其中。”以“不离”为“不失其中”，稍曲。本书取直解：富贵仍在其身，不散于外。</p>
+<p><strong>五，此章与《荀子》的关系。</strong>
+三词相合，疑同出一源（战国儒者论“持满”之教）。然孰先孰后，无据可断，存之。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜一杯水</strong></p>
+<p>妈妈给你倒了一杯水，倒到杯口，你一端起来就洒了。</p>
+<p>不是水不好，是太满了。</p>
+<p>所以有一句话叫“满而不溢”：可以倒满，但不要倒到外面去。</p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>“满而不溢”——是不是说人不要做到最好，留一点余地？</p>
+<p><strong>答：</strong>不是。它说的是：<strong>要把容器搞清楚，再把水倒到刻度上。</strong>
+留余地不是目的，知道刻度才是。一个人不知道自己能承多少，做八分也溢；知道刻度的人，做十分也不溢。此章问的从来不是“该多该少”，是“你知不知道自己的量”。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">满 而 不 溢</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">诸侯章第三　·　位是器，人是水，度是刻</text>
+
+  <!-- 大器 -->
+  <path d="M90,212 L 320,212 L 290,424 L 120,424 Z" fill="none" stroke="#25211D" stroke-width="1.1"/>
+  <path d="M102.5,300 L 307.5,300 L 290,424 L 120,424 Z" fill="#DCE7E4" stroke="none"/>
+  <path d="M102.5,300 q 6.4,-3.2 12.8,0 q 6.4,3.2 12.8,0 q 6.4,-3.2 12.8,0 q 6.4,3.2 12.8,0 q 6.4,-3.2 12.8,0 q 6.4,3.2 12.8,0 q 6.4,-3.2 12.8,0 q 6.4,3.2 12.8,0" fill="none" stroke="#3C6E71" stroke-width="0.8"/>
+
+  <!-- 刻度 -->
+  <path d="M95.5,252 L 107,252" stroke="#B98A2E" stroke-width="1"/>
+  <path d="M99,278 L 110.5,278" stroke="#B98A2E" stroke-width="1"/>
+  <path d="M102.5,304 L 114,304" stroke="#B98A2E" stroke-width="1"/>
+  <path d="M106,330 L 117.5,330" stroke="#B98A2E" stroke-width="1"/>
+  <text x="116" y="249" font-size="10.5" letter-spacing="1" fill="#B98A2E">度</text>
+  <text x="120" y="334" font-size="10.5" letter-spacing="1" fill="#B98A2E">节</text>
+
+  <!-- 溢线 -->
+  <path d="M58,214 L 350,214" stroke="#C0492E" stroke-width="0.7" stroke-dasharray="4 4" fill="none"/>
+  <text x="356" y="210" font-size="10.5" letter-spacing="2" fill="#C0492E">溢</text>
+
+  <text x="312" y="196" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#7C6D5C">满 · 不 · 溢</text>
+  <text x="205" y="456" text-anchor="middle" font-size="10" letter-spacing="1" fill="#7C6D5C">高而不危，非不高也，知上有倾势也</text>
+
+  <!-- 宥坐之器三态 -->
+  <text x="560" y="196" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#7C6D5C">宥 坐 之 器　《荀子·宥坐》</text>
+
+  <g transform="translate(452,282) rotate(-14)">
+    <path d="M-38,-26 L 38,-26 L 30,32 L -30,32 Z" fill="none" stroke="#25211D" stroke-width="0.9"/>
+    <path d="M-33,14 L 33,14 L 30,32 L -30,32 Z" fill="#DCE7E4" stroke="none"/>
+  </g>
+  <g transform="translate(575,282)">
+    <path d="M-38,-26 L 38,-26 L 30,32 L -30,32 Z" fill="none" stroke="#3C6E71" stroke-width="1"/>
+    <path d="M-33,-6 L 33,-6 L 30,32 L -30,32 Z" fill="#DCE7E4" stroke="none"/>
+  </g>
+  <g transform="translate(692,286) rotate(158)">
+    <path d="M-38,-26 L 38,-26 L 30,32 L -30,32 Z" fill="none" stroke="#C0492E" stroke-width="0.9"/>
+    <path d="M-33,-20 L 33,-20 L 30,-2 L -30,-2 Z" fill="#DCE7E4" stroke="none"/>
+  </g>
+
+  <text x="452" y="352" text-anchor="middle" font-size="10" letter-spacing="1" fill="#7C6D5C">虚则欹</text>
+  <text x="575" y="352" text-anchor="middle" font-size="10" letter-spacing="1" fill="#3C6E71">中则正</text>
+  <text x="692" y="362" text-anchor="middle" font-size="10" letter-spacing="1" fill="#C0492E">满则覆</text>
+
+  <path d="M60,486 L 700,486" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="512" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">器有量　则水可满　位有度　则贵可长</text>
+</svg>
+<figcaption>图三｜满而不溢：器、刻度与欹器三态　</figcaption></figure></div></section>
+<section class="chap" id="xj004"><div class="wrap"><h1 id="第四章-卿大夫">第四章　卿大夫</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>第二章讲天子，给了两条禁令：不敢恶于人、不敢慢于人。第三章讲诸侯，给了一只容器：满而不溢。第四章讲卿大夫，给的是三件“不敢”——不敢服、不敢言、不敢行。</p>
+<p>三章连看，是一条很清楚的线：<strong>位愈下，约束愈具体。</strong>
+天子的约束是心（不许恶、不许慢），诸侯的约束是量（不许溢），卿大夫的约束是身（穿什么、说什么、做什么）。到这一层，“孝”已经细到衣服和嘴上了。</p>
+<p>此章答什么：答“一个在中层的位置上，凭什么守得住自己的家”。此章立什么：立“内化”——把外面的法度，变成身上的不敢。此章留给后人什么：留下一个今天每个职场人都在面对的题——<strong>你说的话，能不能在任何场合都拿得出来？</strong></p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】“非先王之法服不敢服，非先王之法言不敢道，非先王之德行不敢行。是故非法不言，非道不行；口无择言，身无择行；言满天下无口过，行满天下无怨恶：三者备矣，然后能守其宗庙。盖卿大夫之孝也。《诗》云：‘夙夜匪懈，以事一人。’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>法服</strong>　先王所制之服，各有等差。不是“好看的衣服”，是<strong>标明你在哪一格的衣服</strong>：冕、弁、冠、带、履，各有其制。卿大夫非其制不服。</p>
+<p><strong>法言</strong>　合于法度之言。不是“漂亮话”，是<strong>经得起制度检验的话</strong>。</p>
+<p><strong>德行</strong>　德之所行。一本作“德义”，义亦可通：合于德义之事才做。</p>
+<p><strong>不敢</strong>　三处皆用“不敢”，与前两章的“不敢”同字。此字是全书的口径：不是不能，是能而按住。</p>
+<p><strong>非法不言，非道不行</strong>　上两句是“不敢”，这两句是“不为”。<strong>“不敢”讲分寸，“不为”讲断然。</strong></p>
+<p><strong>口无择言</strong>　择，拣择。注家两解：一谓所言皆善，无可拣择；一谓不必拣择而言自当。本书取前说：<strong>不是“不用挑话”，是“话本身挑不出毛病”。</strong></p>
+<p><strong>身无择行</strong>　同上，行无可拣。</p>
+<p><strong>口过</strong>　言语上的过失。<strong>怨恶</strong>　人所怨、所恶。</p>
+<p><strong>三者备</strong>　服、言、行三件都做到。</p>
+<p><strong>宗庙</strong>　卿大夫之祖庙，代其家、其族。守宗庙，即守住这一族的延续与祭祀。</p>
+<p><strong>夙夜匪懈</strong>　早晚不懈。匪，不。<strong>一人</strong>　指君。此句出《诗经·大雅·烝民》。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>“不是先王定的法服，不敢穿；不是先王定的法言，不敢说；不是先王所行的德行，不敢做。所以不合法的话不说，不合法的事不做；嘴里的话没有可挑拣的，身上的行没有可挑拣的；言语遍于天下而没有口过，行事遍于天下而没有怨恶：这三件都做到了，然后才能守住自己的宗庙。这就是卿大夫的孝。《诗》说：‘早晚不懈，以事奉那一个人。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章讲的是“<strong>内化</strong>”。</p>
+<p>三件“不敢”，原本都是外面的东西：服是礼制，言是法度，行是先王的成例。可此章不说“遵守”，说“不敢”——<strong>外面的规矩，到这里变成了身上的分寸。</strong>
+一个人不必查礼书才知道该穿什么，因为他已经不敢穿别的；不必背法条才知道该说什么，因为他已经不敢说别的。这就是内化：规范从纸上落进了身体。</p>
+<p>四句推进：</p>
+<ol type="1">
+<li>“非……不敢”——外面有标准。</li>
+<li>“非法不言，非道不行”——标准变成行为。</li>
+<li>“口无择言，身无择行”——行为变成习惯，习惯到不必挑拣。</li>
+<li>“言满天下无口过，行满天下无怨恶”——习惯经得起最大范围的检验。</li>
+</ol>
+<p><strong>第四句是全章的试金石。</strong>
+“满天下”三字极狠：不是说在家里、在本国说得过去，是把你所有说过的话摊到天下人面前，也挑不出口过。这不是谨慎，是<strong>干净</strong>。</p>
+<p>三件备，然后“能守其宗庙”。注意这个次序：不是先守住宗庙再去修身，是修身到了这个程度，宗庙才守得住。<strong>卿大夫的孝，落在“守家”上，而守家的手段是“修身”。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“法服，谓先王所制之服，各有等差。法言，谓先王之法言，可以立法者也。”玄宗以“可以立法”解法言，稍隔：法言是合于法度之言，不必是“可以立法”之言。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“择，谓拣择其言也。”郑君以“择”为拣择，与本书取义同。</p>
+<p><strong>【疏】邢昺</strong>：“言卿大夫自非先王之法服不敢服之，非先王之法言不敢道之，非先王之德行不敢行之。”邢疏逐句顺释，无新意，然保存了唐以前的读法。</p>
+<p><strong>【按】</strong>
+三家注都强调“先王”，此章的关键恰在“先王”二字上。<strong>法服、法言、德行，都不是当世的规矩，是先王留下的成法。</strong>
+为什么？因为当世的规矩可能坏。此章给卿大夫立的，不是“听上面的”，是“听成法的”——<strong>当上面与成法相违时，此章站在成法一边。</strong>
+这一点，与后来的“忠顺”之说大不相同。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“不敢服”不是“不敢打扮”。</strong>
+法服是等差之服，讲的是“你在哪一格穿哪一格的衣”。今天没有冕弁，可这一条没有消失：白大褂、工牌、制服、律师袍，都是“法服”的现代形态。<strong>穿错，不是不好看，是不该。</strong></p>
+<p><strong>其二，“口无择言”不是“见人说人话”。</strong>
+后一种正是“择言”：看场合挑话。此章不许的恰恰是这个——<strong>它要的是同一句话在任何场合都拿得出来。</strong>
+这不是不会说话，是话底干净。</p>
+<p><strong>其三，“言满天下无口过”不是“不许说话”。</strong>
+有人读此句，读成了“少说为妙”。此章说的是“满天下”——话说得极多，却不犯错。<strong>它要的不是沉默，是准确。</strong></p>
+<p><strong>其四，“以事一人”要限定时代。</strong>
+此句出自《烝民》，本赞仲山甫事宣王。移到此章，“一人”指君。今天无君，可“事一人”的那层意思仍在：<strong>一个人总要有一个效忠的对象</strong>——一个机构、一门手艺、一项承诺。效忠不是盲从，是“我认了这一件事，就不三心二意”。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>一个人的位置，是穿在身上、说在嘴上、走在路上的。</strong></p>
+<p>“法服”是可见的位，“法言”是可听的位，“德行”是可行的位。三者合起来，是一个人在世上的全部显形。此章说，这三样都不是自己的，是“先王”的——<strong>位置从来不是私产，是借来的</strong>。既是借来的，就不能拿它来显摆自己的趣味、脾气、聪明。</p>
+<p>由此可解一个今天的困惑：为什么有些人在专业上极强，却让人不放心？因为他把位置当成了自己的舞台：穿什么由自己，说什么由自己，做什么由自己。此章的答案是：<strong>位置有它自己的样子，你只是暂时穿着它。</strong>
+穿得住，才守得住。</p>
+<p>若与三才相参：法服为地（形），法言为人（声），德行为天（行）。三者备，则一个人在这三层上都站得住——<strong>这就是“立身”的具体内容。</strong>
+第一章说“终于立身”，到此章才看见立身是什么样子：不是心气高，是这三样都不亏。</p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天没有“先王之法服”，这一章还有用吗？</strong></p>
+<p>有用，而且更急需。今天的“法服”是职业身份的符号：医生的白袍、法官的法袍、工程师的安全帽、教师的讲台。符号一旦穿上，穿的人就不再只代表自己。<strong>此章问的是：你穿得起这身衣服吗？</strong></p>
+<p><strong>问：“口无择言”——那我在不同场合说不同的话，算不算虚伪？</strong></p>
+<p>分野在“同一句话是否成立”。你在会议室说的与你在大排档说的，只要<strong>不互相拆台</strong>，就不是择言；若一处说“这事必须做”，另一处说“这事没法做”，那就是择言——不是场合不同，是底线不同。<strong>此章的检验法很硬：把你说过的所有话并排放，看能不能同时成立。</strong></p>
+<p><strong>问：此章讲“守其宗庙”，是不是太家族本位？</strong></p>
+<p>以今天的语言改写：<strong>守住你所承接的那一份</strong>——家族、师门、机构、手艺。守的方式不是守成，是“三者备”：穿得住、说得清、做得正。此章的意思，守成靠的不是资历，是成色。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《论语·颜渊》</strong>：“非礼勿视，非礼勿听，非礼勿言，非礼勿动。”——四勿与此章的三不敢同构：都以“非……不……”的句式，把外在的礼变成内在的界限。<strong>区别在于：四勿是自修的功夫，三不敢是守位的纪律。</strong></p>
+<p><strong>《礼记·缁衣》</strong>：“言必虑其所终，行必稽其所敝。”——说话要想它的结局，做事要查它的弊端。此章“无口过、无怨恶”，正是“虑终”“稽敝”的结果。</p>
+<p><strong>《诗经·大雅·烝民》</strong>：“既明且哲，以保其身。夙夜匪懈，以事一人。”——原诗赞仲山甫。此章引后两句，取“勤”不取“哲”：守位靠的不是聪明，是不懈怠。</p>
+<p><strong>《礼记·祭义》</strong>：“事君不忠，非孝也；朋友不信，非孝也。”——此语把“忠”“信”直接纳入孝的范围。与此章“以孝事君则忠”（第五章）相接，可见战国儒家已经把“孝”扩成一张覆盖所有关系的网。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“德行”与“德义”。</strong>
+今文作“德行”，一本作“德义”。作“行”则与下句“非道不行”相贯；作“义”则与“法言”对。两说皆通，本书从今文。</p>
+<p><strong>二，“择”字。</strong>
+一训“拣择”，一训“择”为“斁”（厌败）之借，谓无败言。本书取“拣择”，因郑注如此，且与“无口过”相承。</p>
+<p><strong>三，“一人”所指。</strong>
+郑注以为“天子”，唐注以为“君”。就卿大夫言之，“君”为近是：卿大夫所事者，其国之君。</p>
+<p><strong>四，此章是否“言满天下”。</strong>
+卿大夫之言，何以及于天下？一说此为夸辞，言其言之多；一说指其言论可为天下法。本书取前说：<strong>“满”是范围之极，不必真到天下。</strong></p>
+<p><strong>五，“守其宗庙”的实际含义。</strong>
+卿大夫有采邑、有宗庙，失位则庙毁。故“守宗庙”是“不失其位”的另一种说法。此章把“修身”与“保家”直接挂钩，是理解全书“孝—位—家”结构的关键一环。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜三件衣服</strong></p>
+<p>有一件衣服，穿上就代表一个身份：校服、队服、白大褂。</p>
+<p>穿上它，你说话、做事，就不只是你一个人的事了。</p>
+<p>所以古人有三句话：不是这身份该穿的，不穿；不是这身份该说的，不说；不是这身份该做的，不做。</p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>“口无择言”——是不是要求人说话滴水不漏，太累了？</p>
+<p><strong>答：</strong>不是滴水不漏，是<strong>话底干净</strong>。滴水不漏是技术，话底干净是品格。技术可以练，品格只能靠不占便宜：不夸大、不甩锅、不当面一套背后一套。做到这一条，话自然不必挑拣——<strong>因为没有什么需要藏的。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">三 不 敢</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">卿大夫章第四　·　位是借来的，穿在身上、说在嘴上、走在路上</text>
+
+  <text x="212" y="128" text-anchor="middle" font-size="11" letter-spacing="4" fill="#3C6E71">先 王 之</text>
+
+  <!-- 三行 -->
+  <text x="250" y="196" text-anchor="end" font-size="16" letter-spacing="3" fill="#25211D">法 服</text>
+  <path d="M262,190 L 288,190" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M282,186 L 290,190 L 282,194" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <rect x="300" y="172" width="52" height="36" fill="#F2EBDD" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="326" y="195" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#C0492E">不敢</text>
+  <path d="M360,190 L 404,190" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M398,186 L 406,190 L 398,194" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <text x="420" y="196" font-size="16" letter-spacing="3" fill="#994433">服 之</text>
+
+  <text x="250" y="300" text-anchor="end" font-size="16" letter-spacing="3" fill="#25211D">法 言</text>
+  <path d="M262,294 L 288,294" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M282,290 L 290,294 L 282,298" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <rect x="300" y="276" width="52" height="36" fill="#F2EBDD" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="326" y="299" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#C0492E">不敢</text>
+  <path d="M360,294 L 404,294" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M398,290 L 406,294 L 398,298" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <text x="420" y="300" font-size="16" letter-spacing="3" fill="#994433">道 之</text>
+
+  <text x="250" y="404" text-anchor="end" font-size="16" letter-spacing="3" fill="#25211D">德 行</text>
+  <path d="M262,398 L 288,398" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M282,394 L 290,398 L 282,402" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <rect x="300" y="380" width="52" height="36" fill="#F2EBDD" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="326" y="403" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#C0492E">不敢</text>
+  <path d="M360,398 L 404,398" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M398,394 L 406,398 L 398,402" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <text x="420" y="404" font-size="16" letter-spacing="3" fill="#994433">行 之</text>
+
+  <!-- 右注 -->
+  <path d="M520,140 L 520,440" stroke="#F0E8DA" stroke-width="0.8" fill="none"/>
+  <text x="536" y="196" font-size="10" letter-spacing="1" fill="#7C6D5C">位之形</text>
+  <text x="536" y="300" font-size="10" letter-spacing="1" fill="#7C6D5C">位之声</text>
+  <text x="536" y="404" font-size="10" letter-spacing="1" fill="#7C6D5C">位之行</text>
+
+  <!-- 收 -->
+  <path d="M380,432 L 380,458" stroke="#3C6E71" stroke-width="0.8" fill="none"/>
+  <path d="M376,452 L 380,460 L 384,452" stroke="#3C6E71" stroke-width="0.8" fill="none"/>
+  <text x="380" y="482" text-anchor="middle" font-size="12.5" letter-spacing="3" fill="#3C6E71">三者备矣　然后能守其宗庙</text>
+
+  <path d="M60,498 L 700,498" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="522" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">能而不为，是为不敢</text>
+</svg>
+<figcaption>图四｜三不敢：服、言、行，三样都从“先王”来　</figcaption></figure></div></section>
+<section class="chap" id="xj005"><div class="wrap"><h1 id="第五章-士">第五章　士</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>前四章一路下来，讲的是“位越高越受约束”。到第五章，出现了一个转折：此章第一次把“爱”与“敬”分开，并给它们各配了一个对象。</p>
+<p>“资于事父以事母，而爱同；资于事父以事君，而敬同。故母取其爱，而君取其敬，兼之者父也。”</p>
+<p>这几句是全书最精微的地方。它不说道德有两种，而说<strong>同一份心力，用在不同的地方，取的不是同一样东西</strong>：对母亲，取出的是“爱”；对君上，取出的是“敬”；对父亲，两样都得取。<strong>父亲之所以特殊，不在他更重要，而在他“兼”。</strong></p>
+<p>此章答什么：答“一个人如何在母亲、君上、父亲三处，用同一份心而不失其当”。此章立什么：立“爱敬同源而异用”。此章留给后人什么：留下一句被后代用坏的话——“以孝事君则忠”。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】“资于事父以事母，而爱同；资于事父以事君，而敬同。故母取其爱，而君取其敬，兼之者父也。故以孝事君则忠，以敬事长则顺。忠顺不失，以事其上，然后能保其禄位，而守其祭祀。盖士之孝也。《诗》云：‘夙兴夜寐，无忝尔所生。’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>资</strong>　取也、凭也。资于事父，是“拿事父的那一套做本钱”。此字说明：事母、事君，都不是另起炉灶，是从事父这里支取。</p>
+<p><strong>爱</strong>　心里的亲与惜。<strong>敬</strong>　心里的郑重与不敢慢。二字在古书中常并举，而此章要把它们分开看：爱偏“近”，敬偏“远”。</p>
+<p><strong>同</strong>　不是“一样多”，是“同一个来源”。爱同，谓其爱出于一；敬同，谓其敬出于一。</p>
+<p><strong>取</strong>　取用、择取。母取其爱，谓在母亲这里，用的是那一份爱；君取其敬，谓在君上这里，用的是那一份敬。</p>
+<p><strong>兼</strong>　并、兼有。“兼之者父也”——父亲这里，爱与敬都要用上。<strong>“兼”是此章的关键字：父之所以为父，在他是唯一同时要求你爱与敬的人。</strong></p>
+<p><strong>长</strong>　上官、长辈。此处与“君”并举，指职位在上者。</p>
+<p><strong>顺</strong>　顺从、不逆。注意这个“顺”的条件：它由“敬”生出，敬是“不敢慢”，不是“不敢违”。</p>
+<p><strong>禄位</strong>　俸禄与职位。<strong>祭祀</strong>　士所守的祖先之祭。</p>
+<p><strong>夙兴夜寐</strong>　早起晚睡。<strong>无忝</strong>　忝，辱。“无忝尔所生”，不要让生你的人受辱。此句出《诗经·小雅·小宛》。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>“拿事奉父亲的那份心去事奉母亲，爱是同一个来源；拿事奉父亲的那份心去事奉君上，敬是同一个来源。所以对母亲，取用的是那份爱；对君上，取用的是那份敬；两样都要用上的，是父亲。所以拿事父的孝去事君，就是忠；拿事父的敬去事长上，就是顺。忠与顺都不失，以此来事奉在上的人，然后能保住自己的俸禄职位、守住自己的祭祀。这就是士的孝。《诗》说：‘早起晚睡，不要辱没生你的人。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章分三步，走得极稳。</p>
+<p><strong>第一步，立“同源”。</strong>
+“资于事父”——一切从这里支取。此句先断了“几个道德各自独立”的想法：爱母之爱、敬君之敬、忠顺之忠，都不是新东西，都是同一份心力转了个方向。<strong>这一条极重要，因为它使“移孝作忠”有了根据：不是拿孝去换忠，是同一份东西用在了另一处。</strong></p>
+<p><strong>第二步，立“异用”。</strong>
+同源不等于同用。“母取其爱，君取其敬”——母亲这里不该用敬来对待（对母亲讲“敬”而少了“爱”，就成了客套）；君上那里不该用爱来对待（对君上讲“爱”而少了“敬”，就成了狎昵）。<strong>此章的分寸，全在“取”字上：取哪一样，看对象。</strong></p>
+<p><strong>第三步，立“兼”。</strong>
+“兼之者父也”。父亲是唯一“两样都要”的位置。为什么？因为父既是最近的亲，又是在家中最有权威的那一个——<strong>他同时站在“母亲”和“君上”两个位置上。</strong>
+这一句解释了全书的结构：为什么孝以父为核心？不是因为父比母重要，是因为父这个位置“兼”。</p>
+<p>三步之后，落到“忠顺不失，以保禄位、守祭祀”。此章的“孝”，落点在“守职”上——<strong>士的孝，是把手上的职务守住。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“资，取也。事父以事母，爱同；事父以事君，敬同。母则取爱，君则取敬，父则兼之。”玄宗注简明，然“兼”字未畅：只说兼爱敬，未说何以能兼。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“兼之者父也，言父兼爱敬之道。”郑君以“道”言兼，稍虚。</p>
+<p><strong>【疏】邢昺</strong>：“言孝子之事亲，其爱敬同也。……父兼爱敬，故于事父备行之。”邢疏以“备行”解“兼”，是实解：<strong>对父要两样都做到，不是两样各做一半。</strong></p>
+<p><strong>【按】</strong>
+三家注都顺解“兼”，未点破“兼”的结构意义。我以为此章的“兼”，是全书的一个枢纽：<strong>它说明“父”不是“母”的加强版，而是两种关系叠在一个人身上。</strong>
+看清这一层，才能理解后文“严父配天”（第九章）何以成立——严父之“严”，是君上那一面的敬；配天之“配”，是母亲那一面的亲。<strong>父之为父，是亲与敬在他身上合成一体。</strong>
+这是《孝经》全书最深的一处结构，后世“父为子纲”的说法，把这个“兼”压成了单边的“严”，正是走形之始。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“以孝事君则忠”不是“君父同体”。</strong>
+后世常引此句证明“君主即父”，这是误读。此章明说“君取其敬”——对君只取敬，不取爱。<strong>若君真是父，就该“兼”；此章偏偏不给君这个“兼”。</strong>
+一句“君取其敬”，把君臣与父子划开了。</p>
+<p><strong>其二，“顺”不是“盲从”。</strong>
+此章的“顺”由敬生，敬是“不敢慢”，不是“不敢违”。若君命不义，则第十五章“臣不可以不争于君”立刻生效。<strong>读《孝经》须把五章与十五章连读，否则前五章会被读成驯服术。</strong></p>
+<p><strong>其三，“保禄位”不是“恋官”。</strong>
+此章的禄位与祭祀相连——有禄位才能祭祖，失位则祭绝。故“保禄位”是“守住这一族的香火”，不是“守着乌纱帽”。<strong>分寸在“祭祀”二字上。</strong></p>
+<p><strong>其四，“爱同”“敬同”不可推成“爱敬等量”。</strong>
+同源不等于同量。对母的爱可以极浓，对君的敬可以极严，两不相碍。<strong>此章不许的是“用错”，不是“用少”。</strong></p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>爱与敬是一条根上的两枝；父亲是那根上同时长出两枝的唯一位置。</strong></p>
+<p>这个结构极有用。今天讨论“孝”，常陷在两极：一说孝就是爱（于是成了“只要感情好就行”），一说孝就是敬（于是成了“只要听话就行”）。此章说，两枝都要，而要看你对着谁：</p>
+<ul>
+<li>对母亲，<strong>爱要多，敬不必多</strong>——多敬则疏。</li>
+<li>对君上（今天的上司、机构），<strong>敬要多，爱不必多</strong>——多爱则狎。</li>
+<li>对父亲，<strong>两样都要</strong>——少一样，这个关系就塌一半。</li>
+</ul>
+<p>若与三才相参：爱属地（亲、近、生养），敬属天（序、位、不敢慢），父兼二者，故父是“人”位上那个合成的点。<strong>三才不是三块，是一个人在一个关系里同时占着三层。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天没有“君”，“以孝事君则忠”还给谁读？</strong></p>
+<p>给所有“有上级”的人读，也反过来给所有“当上级”的人读。此章的原话是给士说的：你拿事父的那份心力去事你的职位，就叫忠。<strong>注意它的方向：此章要求的是“事上者”的忠，不是“在上者”的忠。</strong>
+当上级的读此章，要读另一面：你的下属对你只有“敬”，没有“爱”——<strong>别把敬当成爱，别要求人家爱你。</strong></p>
+<p><strong>问：“顺”到什么程度为止？</strong></p>
+<p>到“不义”为止。此章给的“顺”由敬出，敬的对象是“位”，不是“人”。位正，则顺；位不正，则第十五章的话就生效：<strong>“故当不义，则子不可以不争于父，臣不可以不争于君。”</strong>
+所以此章的“顺”，是一条有闸门的顺。</p>
+<p><strong>问：今天“保禄位”是不是太现实？</strong></p>
+<p>此章的禄位与祭祀绑在一起：有职位，才守得住这一族的香火。今天可以换成：<strong>有一份能立住的工作，才谈得上养家、敬祖、把上一代的事接下去。</strong>
+此章不讳言生计，这一点比后世那些“安贫乐道”的说教更老实。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《论语·学而》</strong>：“其为人也孝弟，而好犯上者，鲜矣；不好犯上，而好作乱者，未之有也。”——此语与此章“以孝事君则忠”同调：孝悌之人，不容易犯上。<strong>但《论语》说的是“鲜”（少），此章说的是“则”（就是）——一处留了余地，一处说满了。</strong>
+这个差别，值得留意。</p>
+<p><strong>《礼记·祭义》</strong>：“事君不忠，非孝也。”——把忠直接算进孝，与此章同。可见战国儒家已经把“孝”扩成了覆盖君臣的网。</p>
+<p><strong>《孟子·滕文公下》</strong>：“以顺为正者，妾妇之道也。”——孟子痛斥“以顺为正”。此章的“顺”若被读成“以顺为正”，正落在孟子的批评里。<strong>两书对读，才见此章“顺”字的分量：它是敬的结果，不是唯一的美德。</strong></p>
+<p><strong>《诗经·小雅·小宛》</strong>：“夙兴夜寐，无忝尔所生。”——原诗是告诫，此章引之，把“勤”与“不辱亲”接在一处：<strong>你起早贪黑，不是为了自己，是为了那个生你的人不被辱没。</strong></p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“资”的训释。</strong>
+一训“取”，一训“藉”（凭借）。两说相通。本书取“取”，因与“取爱”“取敬”的“取”相应。</p>
+<p><strong>二，“兼之者父也”的旧解。</strong>
+一说父兼爱敬，一说“兼”指父兼有“母之爱”与“君之敬”两种关系。本书取后说，理由见“注家”按语。</p>
+<p><strong>三，“长”所指。</strong>
+一说指“诸侯”，一说泛指“在上者”。就士的地位言，泛指为是。</p>
+<p><strong>四，引诗出处。</strong>
+“夙兴夜寐，无忝尔所生”，《毛诗》在《小雅·小宛》末章。字句无异。</p>
+<p><strong>五，此章的次序之疑。</strong>
+五孝之序，天子、诸侯、卿大夫、士、庶人。此章居“士”，而士在古代是“有职无土”的一层，故其孝落在“守禄位”上，与卿大夫的“守宗庙”、诸侯的“保社稷”、天子的“刑四海”层层不同。此序不可乱，乱了则五章的分寸全失。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜两样东西</strong></p>
+<p>你对妈妈，多是“喜欢”；对老师，多是“尊敬”。</p>
+<p>这两种不是一回事。喜欢可以搂着脖子说话，尊敬要站直了说话。</p>
+<p>对爸爸，两样都得有：可以亲，也要敬。</p>
+<p>少了一样，这个关系就歪了。</p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>“以孝事君则忠”——是不是说，把对父母的好搬到公司，就该无条件忠诚？</p>
+<p><strong>答：</strong>不是无条件。此章给的只是“同一份心力换个用处”，它没说君上可以不受约束。原文紧接着就是“忠顺不失，以事其上”——<strong>“不失”两个字是双向的：你不失忠，他也不失其正。</strong>
+若他不正，第十五章的“争”立刻接管。所以此句不是忠诚学，是<strong>心力调配学</strong>，它的下半段在第十五章。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">一 源 两 枝</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">士章第五　·　爱敬同出，取用各别</text>
+
+  <!-- 枝 -->
+  <path d="M380,392 L 380,232" stroke="#994433" stroke-width="1" fill="none"/>
+  <path d="M380,300 L 236,300" stroke="#994433" stroke-width="0.9" fill="none"/>
+  <path d="M380,300 L 544,300" stroke="#994433" stroke-width="0.9" fill="none"/>
+  <path d="M376,240 L 380,230 L 384,240" stroke="#994433" stroke-width="0.9" fill="none"/>
+
+  <!-- 三节点 -->
+  <rect x="316" y="150" width="128" height="56" fill="#F2EBDD" stroke="#994433" stroke-width="1"/>
+  <text x="380" y="180" text-anchor="middle" font-size="17" letter-spacing="4" fill="#25211D">父</text>
+  <text x="380" y="222" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#994433">兼 · 爱 敬</text>
+
+  <rect x="104" y="268" width="128" height="56" fill="none" stroke="#3C6E71" stroke-width="0.9"/>
+  <text x="168" y="298" text-anchor="middle" font-size="17" letter-spacing="4" fill="#25211D">母</text>
+  <text x="168" y="340" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#3C6E71">取 其 爱</text>
+
+  <rect x="548" y="268" width="128" height="56" fill="none" stroke="#3C6E71" stroke-width="0.9"/>
+  <text x="612" y="298" text-anchor="middle" font-size="17" letter-spacing="4" fill="#25211D">君</text>
+  <text x="612" y="340" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#3C6E71">取 其 敬</text>
+
+  <!-- 根 -->
+  <circle cx="380" cy="424" r="40" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="380" y="420" text-anchor="middle" font-size="13" letter-spacing="2" fill="#25211D">事父</text>
+  <text x="380" y="438" text-anchor="middle" font-size="13" letter-spacing="2" fill="#25211D">之心</text>
+
+  <text x="380" y="486" text-anchor="middle" font-size="10" letter-spacing="1" fill="#7C6D5C">资于事父以事母，而爱同；资于事父以事君，而敬同</text>
+
+  <path d="M60,504 L 700,504" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="526" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">同一份心力　两样取用　不可错用</text>
+</svg>
+<figcaption>图五｜一源两枝：爱与敬同出，父兼二者　</figcaption></figure></div></section>
+<section class="chap" id="xj006"><div class="wrap"><h1 id="第六章-庶人">第六章　庶人</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>五孝的最后一章，也是全书最短的一章之一：六句，四十余字。</p>
+<p>前四章讲的都是“在上者”：天子、诸侯、卿大夫、士。只有这一章讲最普通的人——没有爵位、没有采邑、没有宗庙，只有一块地、一双手、一对父母。</p>
+<p>此章的写法也变了。前面几章，孝的内容是“不敢恶”“不溢”“不择言”，都是<strong>减法</strong>；这一章是<strong>加法</strong>：“用天之道，分地之利，谨身节用，以养父母。”四件事，一件比一件实。</p>
+<p>最后一句把五章收成一章：“故天子至于庶人，孝无终始，而患不及者，未之有也。”——<strong>孝不分尊卑，只分做没做到。</strong></p>
+<p>此章答什么：答“一个普通人，孝在哪里”。此章立什么：立“过日子”——孝的第一层是会活。此章留给后人什么：留下一个被忽略的问题：<strong>养得起，才算孝吗？养不起的呢？</strong></p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】“用天之道，分地之利，谨身节用，以养父母，此庶人之孝也。故天子至于庶人，孝无终始，而患不及者，未之有也。”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>用天之道</strong>　用，顺而用之；天之道，天时——春生、夏长、秋收、冬藏。不是“听天由命”，是<strong>顺着天时安排活计</strong>。</p>
+<p><strong>分地之利</strong>　分，读
+fèn，辨、别；地之利，地之所宜——高下、燥湿、肥瘠。辨明地宜，才谈得上收成。</p>
+<p><strong>谨身</strong>　谨饬其身：不犯法、不涉险、不招祸。此二字最实：<strong>先别把自己搭进去。</strong></p>
+<p><strong>节用</strong>　省俭用度，不使不足。注意不是“抠”，是“量入为出”。</p>
+<p><strong>养</strong>　供养。此字是此章的落点：孝到庶人这一层，不谈“德之本”，只谈“养”。</p>
+<p><strong>孝无终始</strong>　旧解两说：一谓孝道无有终始，贵贱同一（唐玄宗注）；一谓“终始”指“始于事亲、终于立身”那一套，庶人亦当有之。本书取前说，异说入“存疑”。</p>
+<p><strong>患不及</strong>　患，忧；不及，做不到。全句：忧其做不到的，从来没有。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>“顺用天时，辨明地宜，谨饬自身，节省用度，以此来供养父母——这就是庶人的孝。所以从天子到庶人，孝没有尊卑的分别，忧其做不到的，从来不曾有过。”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章讲“落地”。</p>
+<p><strong>第一，孝是要有物质基础的。</strong>
+前面几章讲“不敢”，都是心上的事；此章一开口就是“天之道”“地之利”——<strong>节令与土地。</strong>
+这不是把孝庸俗化，是把孝放回它必须站立的地面：一个连自己都养不活的人，谈供养父母是空的。《孝经》不回避这一点。</p>
+<p><strong>第二，“谨身”在“节用”之前。</strong>
+次序有讲究：先不闯祸，再谈省钱。<strong>一个人若犯法、涉险、赌债缠身，再省也无用——因为他把自己搭进去了。</strong>
+“谨身”是孝的第一道防线：保住自己，才谈得上养人。这与第一章“身体发肤，不敢毁伤”是一条线的两端。</p>
+<p><strong>第三，此章是全书的“总收”。</strong>
+末句“天子至于庶人”，把五等收成一：孝的形态五等不同，孝的有无一样。<strong>这一句是《孝经》最要紧的平等宣言：位有高下，孝无高下。</strong></p>
+<p><strong>第四，“患不及者，未之有也”——这句是安慰，也是责备。</strong>
+安慰在于：孝不必做大，做到这几件就是。责备在于：若连这几件都做不到，不能怪位卑。<strong>此章把“我条件不够”这个借口，提前堵死了。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“用天之道，谓春生夏长秋收冬藏，顺而用之也。分地之利，谓分别高下燥湿，以宜其种艺也。”玄宗此注极实，把“道”落到农时上，把“利”落到土宜上。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“庶人，谓无爵者也。”郑君以“无爵”定义庶人，界限清楚：五孝之等，以爵为分。</p>
+<p><strong>【疏】邢昺</strong>：“此明庶人之孝也。……言庶人用天时之道，分地宜之利，谨慎其身，节省其用，以供养其父母也。”邢疏顺释，无增。</p>
+<p><strong>【按】</strong>
+玄宗、邢昺都把此章读成“农家之孝”。这一读法有理，但窄了。<strong>“用天之道，分地之利”不只是种田，是一切“顺着时势、看懂所居之处”的生计能力。</strong>
+一个今天在城市里送外卖、跑网约车、开小店的人，同样要“用天之道”（懂得行业周期）、“分地之利”（懂得在哪个片区、哪个平台能有活路）。<strong>此章的骨架是“会活”，形式随时代变。</strong></p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“养”不是孝的全部。</strong>
+此章只讲养，是因为庶人的条件只到这里；不是说养就是全部。第十章“居则致其敬，养则致其乐”六条，对庶人同样有效。<strong>此章是底线，不是上限。</strong></p>
+<p><strong>其二，“谨身”不是“怕事”。</strong>
+谨身的目的是“不使自己成为父母的忧”，不是“不出头、不担事”。<strong>躲事与谨身的分野在于：躲事是为了自己舒服，谨身是为了不让父母担惊。</strong></p>
+<p><strong>其三，“节用”不是“苛待自己”。</strong>
+节用是量入为出。若把“节用”读成“能省就省、连看病也省”，那正好违反了“不敢毁伤”。<strong>此章的分寸：省在不必处，不省在必要处。</strong></p>
+<p><strong>其四，“孝无终始”不可读成“孝无标准”。</strong>
+此句说的是“不因位而异其有无”，不是“怎么做都算”。做得不到“养”，就是不到。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>孝的最后一层，是会过日子。</strong></p>
+<p>这句话听着不高级，可它解开了《孝经》一个长期被忽视的结构：全书从“德之本”起，到“以养父母”落。<strong>本在最上，养在最下；上者讲理，下者讲活。</strong>
+二者不是两件事——一个连日子都过不住的人，其“德之本”必是空的；一个只会过日子而不问其本的人，其“养”也难长久。</p>
+<p>若与三才相参：天之道为天（时），地之利为地（宜），谨身节用为人（力）。三才备，则“养”成。<strong>此章是三才说得最朴素的一处：不玄，就是看天、看地、看自己。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天“养父母”的成本，远高于古代，“患不及”怎么办？</strong></p>
+<p>此章的答案不是“努力就行”，是四件事的次序：<strong>先谨身（不给自己惹祸），再节用（不使窟窿变大），再用天之道（顺着行业周期走），再分地之利（选对地方与平台）。</strong>
+四件做到，“养”是一个结果，不是一个考验。若四件做不到，“患不及”是真的——此章不否认这种处境，它只说：<strong>先别把自己搭进去，这是最低的一条。</strong></p>
+<p><strong>问：养不起，还算孝吗？</strong></p>
+<p>按此章，“养”是内容，不是门槛。此章末句“患不及者，未之有也”，针对的是“做不到”的借口，不是“做不到”的处境。<strong>一个人若因病因贫养不起，而“谨身”守住了、“敬”没有失，他的孝没有断。</strong>
+《孝经》全书没有把孝定成一项财产考核——这一点，后世“厚葬”“大操办”的风气恰恰违背了。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《孟子·梁惠王上》</strong>：“不违农时，谷不可胜食也。”——“不违农时”即“用天之道”。孟子把它讲成王道之始，此章把它讲成庶人之孝：<strong>同一件事，一处是政治，一处是伦理。</strong></p>
+<p><strong>《荀子·天论》</strong>：“强本而节用，则天不能贫。”——“强本”是尽力于本业，“节用”是省用度。八字与此章“分地之利、节用”同旨。荀子说得更硬：<strong>天不能贫，贫是自己造成的。</strong></p>
+<p><strong>《诗经·豳风·七月》</strong>：“三之日于耜，四之日举趾。”——全诗按月份记农事，是“用天之道”的实物样本。读此章，可与《七月》对看：那不是诗，是农书。</p>
+<p><strong>《论语·学而》</strong>：“事父母，能竭其力。”——“竭其力”三字，正合此章：庶人之孝，不在其力之大小，在“竭”。<strong>力有大小，竭无大小。</strong></p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“孝无终始”的异解。</strong>
+唐玄宗注：“孝无终始，言孝道无有终始，贵贱虽殊，其行则一。”另一说以为当作“孝之终始”，指第一章“始于事亲、终于立身”。两说并存，本书取前说，因末句“天子至于庶人”正是“贵贱同一”之义。</p>
+<p><strong>二，“分地之利”的“分”字。</strong>
+一读平声（分别），一读去声（分理、分配）。义皆可通，本书从去声“辨明”之义。</p>
+<p><strong>三，“庶人”的范围。</strong>
+郑注“无爵者”，包括士以下之农、工、商。此章举农事为说，是以多数人之业为代表，非谓庶人皆农。</p>
+<p><strong>四，此章是否“第五章之附”。</strong>
+有注家以为庶人章文字短，疑为后附。然五孝之数，缺一不成；且“天子至于庶人”一句总收前五章，非附益者所能为。本书以此章为五孝之殿。</p>
+<p><strong>五，“养”的标准。</strong>
+古无定制，孟子有“七十者衣帛食肉”之说（《梁惠王上》），是理想之政，非庶人之则。此章只言“养”，不言厚薄，是留有余地。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜一块地</strong></p>
+<p>春天该播种的时候播种，秋天该收的时候收——这就叫“用天之道”。</p>
+<p>山坡上种耐旱的，水边种爱水的——这就叫“分地之利”。</p>
+<p>不惹祸，不乱花钱，把粮食留给爷爷奶奶——这就叫“养父母”。</p>
+<p>孝不复杂，先会过日子。</p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>如果一个人自己都过得紧，还要养父母，是不是只能算“尽力了”，不算“孝”？</p>
+<p><strong>答：</strong>此章的标准不是“给多少”，是“四件事做到没”：顺时、辨地、谨身、节用。四件做到，给得少也是孝；四件做不到，给得多也是拿钱堵窟窿。<strong>《孝经》从头到尾没有把孝定成一项财产考核</strong>——后世“厚葬以表孝心”的风气，恰恰是把它读反了。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">天 · 地 · 人</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">庶人章第六　·　三才备，则养可成</text>
+
+  <!-- 天 -->
+  <text x="150" y="172" text-anchor="end" font-size="15" letter-spacing="3" fill="#25211D">用天之道</text>
+  <text x="150" y="192" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#3C6E71">天</text>
+  <rect x="176" y="152" width="44" height="36" fill="#F2EBDD" stroke="#25211D" stroke-width="0.8"/>
+  <text x="198" y="176" text-anchor="middle" font-size="12" fill="#25211D">春</text>
+  <rect x="228" y="152" width="44" height="36" fill="#F2EBDD" stroke="#25211D" stroke-width="0.8"/>
+  <text x="250" y="176" text-anchor="middle" font-size="12" fill="#25211D">夏</text>
+  <rect x="280" y="152" width="44" height="36" fill="#F2EBDD" stroke="#25211D" stroke-width="0.8"/>
+  <text x="302" y="176" text-anchor="middle" font-size="12" fill="#25211D">秋</text>
+  <rect x="332" y="152" width="44" height="36" fill="#F2EBDD" stroke="#25211D" stroke-width="0.8"/>
+  <text x="354" y="176" text-anchor="middle" font-size="12" fill="#25211D">冬</text>
+
+  <!-- 地 -->
+  <text x="150" y="300" text-anchor="end" font-size="15" letter-spacing="3" fill="#25211D">分地之利</text>
+  <text x="150" y="320" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#3C6E71">地</text>
+  <path d="M176,296 L 264,296" stroke="#B98A2E" stroke-width="1.6" fill="none"/>
+  <path d="M176,312 L 236,312" stroke="#B98A2E" stroke-width="1.6" fill="none"/>
+  <path d="M176,328 L 288,328" stroke="#B98A2E" stroke-width="1.6" fill="none"/>
+  <text x="300" y="300" font-size="9.5" fill="#7C6D5C">高</text>
+  <text x="300" y="316" font-size="9.5" fill="#7C6D5C">下</text>
+  <text x="300" y="332" font-size="9.5" fill="#7C6D5C">燥</text>
+
+  <!-- 人 -->
+  <text x="150" y="430" text-anchor="end" font-size="15" letter-spacing="3" fill="#25211D">谨身节用</text>
+  <text x="150" y="450" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#3C6E71">人</text>
+  <rect x="176" y="408" width="84" height="34" fill="none" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="218" y="430" text-anchor="middle" font-size="12" letter-spacing="2" fill="#C0492E">谨 身</text>
+  <rect x="272" y="408" width="84" height="34" fill="none" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="314" y="430" text-anchor="middle" font-size="12" letter-spacing="2" fill="#C0492E">节 用</text>
+
+  <!-- 汇于养 -->
+  <path d="M384,170 Q 466,228 506,266" stroke="#7C6D5C" stroke-width="0.8" fill="none"/>
+  <path d="M502,262 L 510,270 L 500,272" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <path d="M334,312 L 496,312" stroke="#7C6D5C" stroke-width="0.8" fill="none"/>
+  <path d="M490,308 L 498,312 L 490,316" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <path d="M362,425 Q 462,372 506,342" stroke="#7C6D5C" stroke-width="0.8" fill="none"/>
+  <path d="M500,338 L 510,336 L 504,346" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <rect x="512" y="258" width="176" height="108" fill="#F2EBDD" stroke="#994433" stroke-width="1.1"/>
+  <text x="600" y="300" text-anchor="middle" font-size="18" letter-spacing="4" fill="#25211D">以 养 父 母</text>
+  <text x="600" y="330" text-anchor="middle" font-size="10" letter-spacing="1" fill="#994433">孝之落地处</text>
+
+  <text x="512" y="396" font-size="9.5" letter-spacing="1" fill="#7C6D5C">用，非听天由命；分，非坐等好地</text>
+
+  <path d="M60,470 L 700,470" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="496" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">天子至于庶人　孝无终始　患不及者　未之有也</text>
+</svg>
+<figcaption>图六｜天时·地利·人力：三才合成一个“养”　</figcaption></figure></div></section>
+<section class="chap" id="xj007"><div class="wrap"><h1 id="第七章-三才">第七章　三才</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>前六章讲完五孝，孝还停在“一个人对一个位置”上。第七章起，问题变了。</p>
+<p>此章开头是曾子的一声叹：“甚哉！孝之大也。”——孝大得很啊。这一叹不是赞叹，是惊疑：前六章把孝讲得那么细，细到衣服、嘴、地里收成，可它到底“大”在哪里？</p>
+<p>孔子的回答，把孝抬到了天地之间：“夫孝，天之经也，地之义也，民之行也。”三句话，三个层面：天、地、人。这就是“三才”。</p>
+<p>此章答什么：答“孝凭什么能通天地”。此章立什么：立“三才”——孝不是人间的规矩，是天地间本来就有的秩序，只是落在人身上叫孝。此章留给后人什么：留下一个极易被用坏的话——“其教不肃而成，其政不严而治”。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】曾子曰：“甚哉！孝之大也。”</p>
+<p>【经】子曰：“夫孝，天之经也，地之义也，民之行也。天地之经，而民是则之。则天之明，因地之利，以顺天下。是以其教不肃而成，其政不严而治。先王见教之可以化民也，是故先之以博爱，而民莫遗其亲；陈之于德义，而民兴行；先之以敬让，而民不争；导之以礼乐，而民和睦；示之以好恶，而民知禁。《诗》云：‘赫赫师尹，民具尔瞻。’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>甚哉</strong>　叹词提前，是古汉语的强调式：“大得很啊，孝！”</p>
+<p><strong>经</strong>　常道、不变的纲。天之经，谓天有其常道（日月运行、四时代序）。</p>
+<p><strong>义</strong>　宜。地之义，谓地有其宜（高下燥湿、物性所安）。注意“义”的本义就是“宜”。</p>
+<p><strong>行</strong>　所行、所践。民之行，谓人所当行之路。</p>
+<p><strong>则</strong>　效法。“民是则之”，民以此（天地之常）为法则。</p>
+<p><strong>则天之明</strong>　效法天之昭明（日月照临，无所不烛）。</p>
+<p><strong>因地之利</strong>　依地之宜（与第六章“分地之利”同一“因”字，此章用“因”，更重“顺”）。</p>
+<p><strong>不肃而成</strong>　肃，戒惧、整肃。不需要靠威严整肃，教化自然而成。</p>
+<p><strong>不严而治</strong>　严，峻法。不需要靠严厉，政事自然得治。</p>
+<p><strong>先之</strong>　在上者先做。此章五个“先”字、“陈”“导”“示”，全是同一个句法：<strong>在上者先，在下者从。</strong></p>
+<p><strong>陈之于德义</strong>　陈，陈列、标举。把德义摆在人前。</p>
+<p><strong>兴行</strong>　兴起于行，谓乐于为善。</p>
+<p><strong>敬让</strong>　敬与让。让是敬的外形。</p>
+<p><strong>示之以好恶</strong>　示，明示。好恶（hào
+wù），所喜所恶，即是非的标准。</p>
+<p><strong>赫赫师尹，民具尔瞻</strong>　《诗经·小雅·节南山》句。师尹，太师尹氏；具，俱；尔瞻，看着你。此诗原是讽刺尹氏失职，此章引之，取“在上者被万众所瞻”一义。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>曾子说：“大得很啊，孝！”</p>
+<p>孔子说：“孝，是天的常道，是地的所宜，是民所当行。天地的常道，民以此效法。效法天的昭明，依循地的所宜，以此来顺治天下。所以教化不必靠威严就能成，政事不必靠峻厉就能治。先王看见教化可以化民，所以自己先做到博爱，民就没有遗弃亲人的；把德义摆在人前，民就乐于为善；自己先做到敬让，民就不争；用礼乐引导，民就和睦；把好恶明示，民就知道禁忌。《诗》说：‘赫赫的太师尹氏，万民都在看着你。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章分三段，一段比一段向外推。</p>
+<p><strong>第一段，立三才。</strong>
+“天之经、地之义、民之行”——这三句不是并列的三种东西，是<strong>同一条秩序的三层投影</strong>。天有常道，地有宜居，人有当行。孝之所以“大”，就大在它是这三层的接缝：<strong>它不是人间自造的规矩，是把天地的常道翻译成人能做的事。</strong></p>
+<p><strong>第二段，立“顺”。</strong>
+“则天之明，因地之利，以顺天下。”注意一个字：<strong>顺</strong>。不叫“治天下”，叫“顺天下”。治是自上而下用力，顺是顺着它本来的纹理走。此章把政治的动词换掉了。</p>
+<p><strong>第三段，立“先”。</strong>
+五个排比：先之以博爱、陈之于德义、先之以敬让、导之以礼乐、示之以好恶。<strong>五个动词里，三个是“先”。</strong>
+这是全章的眼：教化不是“要求下面”，是“上面先做”。民之所以“莫遗其亲”“不争”“和睦”“知禁”，不是因为怕，是因为看着上面。</p>
+<p>末尾引诗“民具尔瞻”——万民都在看着你。这一句是此章的压舱石：<strong>既然被看着，就不能只说不做。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“经，常也。义，宜也。行，所行也。言孝为天之常道、地之宜、民所当行也。”玄宗注简净，三字三训，最得要领。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“天之所经，地之所宜，民之所行，三者一也。”郑君“三者一也”四字极重：三才不是三件事，是一件事的三面。</p>
+<p><strong>【疏】邢昺</strong>：“此明孝之大也。……言孝道之大，上合天经，下合地义，中合民行。”邢疏以“上中下”配三才，清楚。</p>
+<p><strong>【按】</strong>
+三家注都从“孝合于天地”讲。我以为还可再进一层：<strong>此章不是把孝抬到天地，是把天地降到孝。</strong>
+前者是“孝很伟大，因为合于天地”；后者是“天地本来就如此，孝只是它在人间的名字”。两说的差别，在于<strong>谁给谁作证</strong>：前说以天地证孝，后说以孝见天地。我取后说——因为此章紧接着就讲“教不肃而成”，那不是在夸孝大，是在说<strong>这秩序本来就在，顺着做就行，不必用力。</strong></p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“天之经”不是“天意”。</strong>
+天之经是常道：四季、昼夜、生长收藏。不是“老天爷的意思”，不是可以拿来占卜、附会的东西。<strong>把“天经”读成“天命所归”，就成了给权力贴金的话。</strong></p>
+<p><strong>其二，“其教不肃而成”不是“不用教”。</strong>
+此句省掉的主语是“在上者”：他在上者先做了，教化才“不肃而成”。若上下都不做，谈不上“成”。<strong>“不肃”省掉的是威吓，不是功夫。</strong></p>
+<p><strong>其三，“其政不严而治”不是“不要法制”。</strong>
+严是峻法。此章说治不必靠峻，不是说不需要制度。<strong>两者不可混：法度是底线，峻厉是态度。</strong></p>
+<p><strong>其四，五个“先”里没有一个“命”。</strong>
+此章通篇没有“命令百姓如何”，全是“在上者如何”。这一点须守住：<strong>此章若被读成“用孝来管民”，恰好读反了。</strong></p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>孝是天地秩序在人身上的接缝。</strong></p>
+<p>天有常道（时），地有所宜（利），人有当行（行）。三者本是一条，人若照它走，就是孝；不照它走，就是乱。此章把“孝”从伦理学的词，改成了本体论的词——<strong>它先说世界是这样运转的，再说人该这样活。</strong></p>
+<p>这个说法有一个极大的好处：它使孝不必依赖权威。<strong>孝的根据不在父亲的意志、不在君王的法令、不在圣人的教导，在天地的常道。</strong>
+这也是此章敢说“教不肃而成”的底气——因为根据在人之外，所以不必用力去压。</p>
+<p>坏处也要说清：本体论的论证最容易滑成“因为天如此，所以你就该如此”。<strong>从“是”到“应当”的那一跃，此章没有交代。</strong>
+这是它的漏洞，也是后来所有“天人合一”式说理的通病。读时知道这一跃，就不至于被“天经地义”四个字镇住。</p>
+<p>若与三才相参：天经为天，地义为地，民行为人之“行”；而“顺”字是那条把三者缝合的线。<strong>三才不是三层楼，是一条回路：天照地，地养人，人顺天。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：“教不肃而成”——今天为什么“越管越不听”？</strong></p>
+<p>此章的判断很直接：因为“先之”断了。要求别人博爱，自己刻薄；要求别人不争，自己争得最凶；要求别人守规，自己例外。<strong>此章说，教化是从“上面先做”这个动作里长出来的，不是从“要求”里长出来的。</strong>
+今天的管理、教育、家庭，多半病在这里。</p>
+<p><strong>问：“天之经、地之义”——今天还讲得通吗？</strong></p>
+<p>讲得通，但要换词。天之经，今天可以读成“规律”：行业周期、生理节律、生态承载。地之义，可以读成“条件”：你所在的地方、资源、限制。民之行，是人在这些规律与条件里的当行之路。<strong>换词之后，此章的意思一点没少：顺着规律与条件过日子的人，才谈得上孝；逆着来的，先把自己赔进去。</strong></p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《周易·系辞上》</strong>：“天尊地卑，乾坤定矣……在天成象，在地成形，变化见矣。”——此章的“天经地义”，与《系辞》的宇宙论同构：先把天地定住，再谈人间。</p>
+<p><strong>《论语·为政》</strong>：“为政以德，譬如北辰，居其所而众星共之。”——“居其所”三字，正是“先之”的另一说法：在上者不动摇，众人自然环绕。</p>
+<p><strong>《礼记·大学》</strong>：“上老老而民兴孝，上长长而民兴弟。”——“上……而民……”的句法，与此章五个“先之”完全一致。可见这是战国儒家的公共语法。</p>
+<p><strong>《诗经·小雅·节南山》</strong>：“赫赫师尹，民具尔瞻。”——原诗是刺诗。此章引刺诗作正用：正因被万众所瞻，才不可失职。<strong>引刺诗而不取其刺，是断章取义；但取的是“被瞻”这一事实，不算歪曲。</strong></p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“三才”之名。</strong>
+“三才”二字不见于此章原文，是后人对“天经、地义、民行”三层的概括（《易·系辞》有“三才”之说）。本书沿用此名，读者须知其为后起。</p>
+<p><strong>二，“天之经也”的“经”字。</strong>
+一训“常”，一训“经纬”之经（织布的纵线）。两义相通：常道如纵线，不变而贯穿。</p>
+<p><strong>三，“则天之明，因地之利”的断句。</strong>
+一说“则天之明”与“因地之利”各为一句；一说“则天之明，因地之利，以顺天下”一气贯下。义同，本书从后者。</p>
+<p><strong>四，“陈之于德义”与“陈之以德义”。</strong>
+今文作“于”，一本作“以”。作“以”则“用德义来陈示”，作“于”则“摆在德义上”。本书从今文。</p>
+<p><strong>五，此章的成书问题。</strong>
+五个排比句法整饬，与《礼记》诸篇的“上……而民……”句式高度一致，有学者疑此章经汉人润色。无确证，存之。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜三根柱子</strong></p>
+<p>一间屋子要站得住，得有三根柱子：一根顶着天（什么时候该做什么），一根扎着地（这块地能种什么），一根是你自己（你肯不肯做）。</p>
+<p>三根都立好，屋子才不漏雨。</p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>“其教不肃而成”——不管，孩子就能自己变好吗？</p>
+<p><strong>答：</strong>此章从没说“不管”。它说的是“先之”：你先做，他跟着做。<strong>“不肃”省掉的是吓唬，“先之”加上的是一辈子的示范。</strong>
+你若不做而只是要求，那不叫“不肃而成”，叫“只说不做”。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">三 才 为 柱</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">三才章第七　·　其教不肃而成，其政不严而治</text>
+
+  <text x="74" y="112" font-size="10.5" letter-spacing="1" fill="#3C6E71">夫孝，天之经也</text>
+  <text x="74" y="132" font-size="10.5" letter-spacing="1" fill="#3C6E71">地之义也，民之行也</text>
+
+  <!-- 先王与梁 -->
+  <text x="380" y="162" text-anchor="middle" font-size="13" letter-spacing="6" fill="#25211D">先 王</text>
+  <path d="M134,182 L 626,182" stroke="#25211D" stroke-width="1.8" fill="none"/>
+  <path d="M374,168 L 380,180 L 386,168" stroke="#3C6E71" stroke-width="0.8" fill="none"/>
+
+  <!-- 三柱 -->
+  <path d="M220,182 L 220,406" stroke="#994433" stroke-width="1.2" fill="none"/>
+  <path d="M380,182 L 380,406" stroke="#B98A2E" stroke-width="1.2" fill="none"/>
+  <path d="M540,182 L 540,406" stroke="#3C6E71" stroke-width="1.2" fill="none"/>
+
+  <text x="240" y="240" font-size="11.5" letter-spacing="2" fill="#994433">天</text>
+  <text x="240" y="264" font-size="11.5" letter-spacing="2" fill="#994433">之</text>
+  <text x="240" y="288" font-size="11.5" letter-spacing="2" fill="#994433">经</text>
+
+  <text x="400" y="240" font-size="11.5" letter-spacing="2" fill="#B98A2E">地</text>
+  <text x="400" y="264" font-size="11.5" letter-spacing="2" fill="#B98A2E">之</text>
+  <text x="400" y="288" font-size="11.5" letter-spacing="2" fill="#B98A2E">义</text>
+
+  <text x="560" y="240" font-size="11.5" letter-spacing="2" fill="#3C6E71">民</text>
+  <text x="560" y="264" font-size="11.5" letter-spacing="2" fill="#3C6E71">之</text>
+  <text x="560" y="288" font-size="11.5" letter-spacing="2" fill="#3C6E71">行</text>
+
+  <!-- 地 -->
+  <path d="M154,406 L 606,406" stroke="#25211D" stroke-width="1.4" fill="none"/>
+  <text x="380" y="430" text-anchor="middle" font-size="11" letter-spacing="3" fill="#7C6D5C">天地之经，而民是则之</text>
+
+  <text x="380" y="468" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">其教不肃而成　其政不严而治</text>
+
+  <path d="M60,492 L 700,492" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="516" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">不肃者，去威吓；不严者，去峻厉</text>
+</svg>
+<figcaption>图七｜三才为柱：天经、地义、民行，托起“顺天下”　</figcaption></figure></div></section>
+<section class="chap" id="xj008"><div class="wrap"><h1 id="第八章-孝治">第八章　孝治</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>“以孝治天下”这五个字，是中国政治史上最响的一句招牌。从汉到清，几乎每个朝代都把它挂在门口。可这五个字，在《孝经》原文里究竟是怎么说的？</p>
+<p>此章的写法极特别：它不说“明王如何教民尽孝”，说的是“明王不敢做什么”。</p>
+<p>“不敢遗小国之臣，而况于公、侯、伯、子、男乎？”“不敢侮于鳏寡，而况于士民乎？”“不敢失于臣妾，而况于妻子乎？”——三层，一层比一层往下，对象一层比一层弱。</p>
+<p>这就是“以孝治天下”的原样：<strong>不是从上往下要求，是从上往下“不敢”。</strong></p>
+<p>此章答什么：答“以孝治天下，具体治的是什么”。此章立什么：立“不敢于最弱者”。此章留给后人什么：留下一句可检验的话——“得万国之欢心”“得百姓之欢心”“得人之欢心”。<strong>看一个政权好不好，不看它说得多好，看最弱的那群人欢不欢。</strong></p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“昔者明王之以孝治天下也，不敢遗小国之臣，而况于公、侯、伯、子、男乎？故得万国之欢心，以事其先王。治国者，不敢侮于鳏寡，而况于士民乎？故得百姓之欢心，以事其先君。治家者，不敢失于臣妾，而况于妻子乎？故得人之欢心，以事其亲。夫然，故生则亲安之，祭则鬼享之。是以天下和平，灾害不生，祸乱不作。故明王之以孝治天下也如此。《诗》云：‘有觉德行，四国顺之。’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>明王</strong>　明，明达。不是“圣王”的套语，指“明白事理的王者”。</p>
+<p><strong>不敢遗</strong>　遗，遗落、遗漏。不敢遗落小国之臣——连最小的邦国派来的臣子，都不敢漏掉不见、不顾。</p>
+<p><strong>而况于</strong>　何况。这是一个递进的句式：连最下的都不遗，何况其上。</p>
+<p><strong>公、侯、伯、子、男</strong>　五等诸侯。</p>
+<p><strong>得万国之欢心</strong>　欢心，真心之悦。注意是“欢心”不是“服从”：<strong>此章衡量治绩的指标，是人心之悦，不是赋税之数。</strong></p>
+<p><strong>治国者</strong>　指诸侯。</p>
+<p><strong>鳏寡</strong>　老而无妻曰鳏，老而无夫曰寡。此章以“鳏寡”代最无依者。</p>
+<p><strong>治家者</strong>　指卿大夫。</p>
+<p><strong>臣妾</strong>　家内的仆役。此为最卑者。</p>
+<p><strong>失</strong>　失其心、失其礼。不敢失，不敢使其失望、失所。</p>
+<p><strong>生则亲安之</strong>　父母在时，得安。</p>
+<p><strong>祭则鬼享之</strong>　鬼，祖先之灵；享，受祭。亲殁之后，祭时受享。</p>
+<p><strong>灾害不生，祸乱不作</strong>　此八字是此章的果：天灾不起，人乱不作。</p>
+<p><strong>有觉德行，四国顺之</strong>　《诗经·大雅·抑》句。觉，大；四国，四方之国。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“从前明王以孝治天下，连小国派来的臣子都不敢遗落，何况公侯伯子男呢？所以得到万国的欢心，以此事奉他的先王。治理一国的诸侯，连鳏寡都不敢轻侮，何况士民呢？所以得到百姓的欢心，以此事奉他的先君。治理一家的大夫，连臣妾都不敢使其失望，何况妻子呢？所以得到家人的欢心，以此事奉他的父母。这样，父母在时得安，去世后受享。于是天下和平，灾害不生，祸乱不作。明王以孝治天下，就是这样。《诗》说：‘有大德之行，四国都顺从他。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章的结构，是一个“三层递下”。</p>
+<p><strong>第一层：明王不敢遗小国之臣。</strong>
+小国之臣，是天下最不重要的使者。连他都不敢漏，则公侯伯子男自然不会被漏。<strong>此层讲的是“不遗漏”。</strong></p>
+<p><strong>第二层：治国者不敢侮鳏寡。</strong>
+鳏寡，是一国之中最无告的人。连他们都不敢轻侮，则士民自然不被轻侮。<strong>此层讲的是“不轻侮”。</strong></p>
+<p><strong>第三层：治家者不敢失臣妾。</strong>
+臣妾，是一家之中最卑的人。连他们都不敢使其失望，则妻子自然不被失。<strong>此层讲的是“不失其心”。</strong></p>
+<p>三层之后，是一个“所以”：得欢心。<strong>得谁的欢心？得最弱者那一层的欢心。</strong>
+明王得万国之欢心，诸侯得百姓之欢心，大夫得家人之欢心——<strong>此章把“人心”这个词，落在了最不容易被看见的人身上。</strong></p>
+<p>再往下，是三层效果：亲安、鬼享、天下和平。注意这三层的次序：<strong>先父母安，再祖先享，最后才是天下和平。</strong>
+此章不把“天下和平”放在第一位——它把“你父母安不安”放在第一位。</p>
+<p>末句引诗“有觉德行，四国顺之”，把整章收回“德”字上：<strong>不是靠制度压出来的顺，是靠德行引出来的顺。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“小国之臣，至卑也。……明王以孝治天下，故不敢遗小国之臣。”玄宗以“至卑”解小国之臣，最得此章之意：<strong>此章的着眼点，全在“至卑”二字。</strong></p>
+<p><strong>【注】郑玄（辑本）</strong>：“鳏寡，国之所当哀恤者也。”郑君以“哀恤”言鳏寡，与其“不敢侮”相贯。</p>
+<p><strong>【疏】邢昺</strong>：“此明王者以孝治天下之事也。……言明王不遗小国之臣，况公侯伯子男乎？”邢疏顺释，未点“至卑”之重。</p>
+<p><strong>【按】</strong>
+三家注都讲“以孝治天下”如何好，未讲此章的“不敢”二字从何而来。我以为：<strong>此章的“不敢”与前四章（天子、诸侯、卿大夫）的“不敢”是同一个字。</strong>
+前四章讲“不敢恶于人”“满而不溢”“非法不言”，都是在上者自我约束；此章把这种自我约束的对象，一路推到最弱者身上。<strong>所以“以孝治天下”的结构，不是“用孝来管天下”，是“用孝来管住自己”——管到连最卑的人都不敢慢待。</strong></p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“以孝治天下”不是“以孝治民”。</strong>
+此章通篇的主语是“明王”“治国者”“治家者”，宾语是“小国之臣”“鳏寡”“臣妾”。<strong>没有一句是“教民尽孝”。</strong>
+后世把这句话读成“用孝道教化百姓”，是把主语与宾语颠倒了。</p>
+<p><strong>其二，“得欢心”不是“得民心”的政治修辞。</strong>
+欢心是“愿意”，民心可以是“不敢不愿”。此章特意用“欢”字：<strong>它要的是自愿，不是屈服。</strong></p>
+<p><strong>其三，“灾害不生，祸乱不作”不是承诺。</strong>
+这是理想描述。历史上没有一个朝代做到过。<strong>读此句要当理想看，不当成绩单看</strong>——若当成绩单看，就成了替统治者粉饰的话。</p>
+<p><strong>其四，“不敢失于臣妾”有时代局限。</strong>
+臣妾是家内仆役，此章视之为“当敬者”，是进步；但它仍以“臣妾”为卑，未及平等。<strong>取其“不敢慢待最卑者”之义，不取其等级之名。</strong></p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>检验一个秩序，看它最下端的人过得怎样。</strong></p>
+<p>此章给了三个指标：小国之臣、鳏寡、臣妾。这三个都不是“重要的”，恰恰是最不重要的。<strong>一个秩序若只对重要的人好，它就是交易；只有对不重要的人也好，它才是秩序。</strong></p>
+<p>此章把这个道理讲成“孝”：为什么明王不敢遗小国之臣？因为他要“事其先王”。为什么大夫不敢失臣妾？因为他要“事其亲”。<strong>逻辑是：你对最卑者的态度，决定你有没有资格祭你的祖先。</strong>
+这一句极狠——它把“祭祀”这个最庄严的事，绑在了“你怎样对待最卑微的人”上。</p>
+<p>若与三才相参：明王事其先王（天），治国者事其先君（地），治家者事其亲（人）。<strong>三层祭礼，三层不敢，一条回路：你对下如何，决定你对上有没有话说。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天没有明王，“以孝治天下”还有什么可取的？</strong></p>
+<p>有一件：<strong>衡量制度，看最弱者的处境。</strong>
+一个公司看它怎么对待最基层的员工；一个学校看它怎么对待最差的学生；一个家庭看它怎么对待最没有话语权的那一个。<strong>此章的“不敢遗小国之臣”，今天可以读成“不敢忽略那个最没存在感的人”。</strong></p>
+<p><strong>问：“得欢心”——今天能得吗？</strong></p>
+<p>能得，但要付代价。此章的三层“不敢”，每层都要在上者让出一点：让出被奉承的舒服（不敢遗）、让出轻慢的快感（不敢侮）、让出使唤的随意（不敢失）。<strong>不让，就得服从；让了，才得欢心。</strong>
+二者不可兼得。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《孟子·离娄下》</strong>：“君之视臣如手足，则臣视君如腹心；君之视臣如土芥，则臣视君如寇雠。”——此语与此章“不敢遗”“不敢侮”是一体两面：上如何视下，下便如何视上。</p>
+<p><strong>《尚书·五子之歌》</strong>：“民惟邦本，本固邦宁。”——“本固”二字，与此章“得欢心”同指：本不固，则邦不宁。</p>
+<p><strong>《礼记·礼运》</strong>：“故人不独亲其亲，不独子其子。”——此章“不敢遗小国之臣”，正是“不独亲其亲”的政治版。</p>
+<p><strong>《诗经·大雅·抑》</strong>：“有觉德行，四国顺之。”——原诗是卫武公自警之作。此章引之，把“自警”变成“治道”：在上者自警，四国自然顺。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“小国之臣”的所指。</strong>
+一说指小国所派的使臣，一说指小国本身之臣。两说皆通，本书取前者，因“遗”字（遗漏不见）更适合使者。</p>
+<p><strong>二，“治国者”“治家者”的分位。</strong>
+一说“治国者”即诸侯，“治家者”即卿大夫；一说“治家者”泛指有家之人。本书取前者，与五孝之分相应。</p>
+<p><strong>三，“鬼享之”的“鬼”。</strong>
+古以“鬼”指祖先之灵，非贬义。《礼记·祭义》有“众生必死，死必归土，此之谓鬼”。今人读之易误解，须注。</p>
+<p><strong>四，“灾害不生，祸乱不作”是否原文。</strong>
+此二句气象过大，有学者疑为汉人增饰。然《孝经》全书多此类理想语（如“天下和平”），风格一致，本书不删。</p>
+<p><strong>五，此章与《大学》“絜矩之道”的关系。</strong>
+“所恶于上，毋以使下；所恶于下，毋以事上”（《大学》），与此章“不敢”三层同一思路：<strong>以自己不愿受的，量出自己不该施的。</strong>
+二者可互证，然先后难定。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜最小的那一个</strong></p>
+<p>班里最不爱说话的同学，老师记不记得他的名字？</p>
+<p>记得，这个班就还好；不记得，这个班就只是几个人的班。</p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>“以孝治天下”——是不是拿孝道来要求老百姓听话？</p>
+<p><strong>答：</strong>原文恰好相反。此章三层，主语都是在上者（明王、治国者、治家者），宾语都是最卑者（小国之臣、鳏寡、臣妾）。<strong>它要求的是在上者“不敢”，不是在下者“服从”。</strong>
+把这句话读成“用孝管民”，是把主语和宾语调了个个儿。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">三 层 不 敢</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">孝治章第八　·　自最卑者起，得欢心，然后能祭</text>
+
+  <!-- 三行 -->
+  <text x="106" y="150" font-size="11" letter-spacing="2" fill="#25211D">明 王</text>
+  <text x="106" y="272" font-size="11" letter-spacing="2" fill="#25211D">治 国 者</text>
+  <text x="106" y="394" font-size="11" letter-spacing="2" fill="#25211D">治 家 者</text>
+  <path d="M96,110 L 96,440" stroke="#F0E8DA" stroke-width="0.8" fill="none"/>
+
+  <!-- 第一层 -->
+  <text x="176" y="150" font-size="11.5" letter-spacing="1" fill="#994433">不敢遗小国之臣</text>
+  <path d="M300,144 L 322,144" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <path d="M316,140 L 324,144 L 316,148" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <text x="336" y="150" font-size="11.5" letter-spacing="1" fill="#25211D">得万国之欢心</text>
+  <path d="M446,144 L 468,144" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <path d="M462,140 L 470,144 L 462,148" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <text x="480" y="150" font-size="11.5" letter-spacing="1" fill="#3C6E71">以事其先王</text>
+
+  <!-- 第二层 -->
+  <text x="176" y="272" font-size="11.5" letter-spacing="1" fill="#994433">不敢侮于鳏寡</text>
+  <path d="M300,266 L 322,266" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <path d="M316,262 L 324,266 L 316,270" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <text x="336" y="272" font-size="11.5" letter-spacing="1" fill="#25211D">得百姓之欢心</text>
+  <path d="M446,266 L 468,266" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <path d="M462,262 L 470,266 L 462,270" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <text x="480" y="272" font-size="11.5" letter-spacing="1" fill="#3C6E71">以事其先君</text>
+
+  <!-- 第三层 -->
+  <text x="176" y="394" font-size="11.5" letter-spacing="1" fill="#994433">不敢失于臣妾</text>
+  <path d="M300,388 L 322,388" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <path d="M316,384 L 324,388 L 316,392" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <text x="336" y="394" font-size="11.5" letter-spacing="1" fill="#25211D">得人之欢心</text>
+  <path d="M434,388 L 456,388" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <path d="M450,384 L 458,388 L 450,392" stroke="#25211D" stroke-width="0.8" fill="none"/>
+  <text x="468" y="394" font-size="11.5" letter-spacing="1" fill="#3C6E71">以事其亲</text>
+
+  <!-- 收 -->
+  <path d="M380,428 L 380,448" stroke="#994433" stroke-width="0.8" fill="none"/>
+  <path d="M376,442 L 380,450 L 384,442" stroke="#994433" stroke-width="0.8" fill="none"/>
+  <text x="380" y="472" text-anchor="middle" font-size="12" letter-spacing="2" fill="#994433">生则亲安之　祭则鬼享之</text>
+  <text x="380" y="494" text-anchor="middle" font-size="10" letter-spacing="1" fill="#7C6D5C">天下和平，灾害不生，祸乱不作</text>
+  <text x="380" y="522" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">至卑者不受慢　则祭有辞</text>
+
+</svg>
+<figcaption>图八｜三层不敢：自最卑者起，得欢心，然后能祭　</figcaption></figure></div></section>
+<section class="chap" id="xj009"><div class="wrap"><h1 id="第九章-圣治">第九章　圣治</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>此章是十八章里最长的一章，也是争议最大的一章。</p>
+<p>它一开口就把问题提到顶：“敢问圣人之德，无以加于孝乎？”——圣人的德，有没有比孝更高一层的？孔子答“无”:人之行莫大于孝。然后一路推到“严父配天”，举周公为例：郊祀后稷以配天，宗祀文王于明堂以配上帝。</p>
+<p><strong>“配天”是此章最容易被读坏的地方。</strong>
+后世常把它读成“把父亲抬到天上，所以父权至高无上”。可原文说的是“周公这样做，四海之内各以其职来祭”——<strong>重点不在抬高父亲，在说这件事有天下人自愿来参与。</strong></p>
+<p>此章答什么：答“圣人凭什么不必再立更高的德”。此章立什么：立“所因者本”——一切教化不必新造，只从本上引。此章留给后人什么：留下两组难解的话：“不爱其亲而爱他人者，谓之悖德”，与“父子之道，天性也，君臣之义也”。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】曾子曰：“敢问圣人之德，无以加于孝乎？”</p>
+<p>【经】子曰：“天地之性，人为贵。人之行，莫大于孝。孝莫大于严父，严父莫大于配天，则周公其人也。昔者周公郊祀后稷以配天，宗祀文王于明堂以配上帝，是以四海之内，各以其职来祭。夫圣人之德，又何以加于孝乎？故亲生之膝下，以养父母日严。圣人因严以教敬，因亲以教爱。圣人之教不肃而成，其政不严而治，其所因者本也。父子之道，天性也，君臣之义也。父母生之，续莫大焉。君亲临之，厚莫重焉。故不爱其亲而爱他人者，谓之悖德；不敬其亲而敬他人者，谓之悖礼。以顺则逆，民无则焉。不在于善，而皆在于凶德，虽得之，君子不贵也。君子则不然，言思可道，行思可乐，德义可尊，作事可法，容止可观，进退可度，以临其民。是以其民畏而爱之，则而象之。故能成其德教，而行其政令。《诗》云：‘淑人君子，其仪不忒。’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>天地之性</strong>　性，生。天地所生之物中，人最贵。一本作“天地之性，人为贵”，即《说文》“性，人之阳气性善者也”一路的读法；此处取“生”义。</p>
+<p><strong>严父</strong>　严，尊敬、郑重。不是“严厉的父亲”，是<strong>对父的郑重</strong>。此字要紧：严是动词性的，指“以严事父”。</p>
+<p><strong>配天</strong>　配，配享。以祖先配祭于天。郊祀祭天，以始祖配；宗祀（明堂之祭）祭上帝，以近祖配。</p>
+<p><strong>则周公其人也</strong>　那么就是周公这个人了。</p>
+<p><strong>郊祀后稷以配天</strong>　后稷，周之始祖。郊，南郊祭天。</p>
+<p><strong>宗祀文王于明堂以配上帝</strong>　宗祀，宗庙之祭；明堂，布政之宫。文王，周公之父。</p>
+<p><strong>各以其职来祭</strong>　各以其职分所当为来助祭（如诸侯贡物、百官执事）。</p>
+<p><strong>亲生之膝下</strong>　亲，亲情；膝下，指幼时依于父母膝旁。谓亲情自小生于膝下。</p>
+<p><strong>日严</strong>　日，渐；严，敬。谓随年长而日渐知敬。</p>
+<p><strong>因严以教敬，因亲以教爱</strong>　因，凭、顺着。顺着那份“敬”教他敬，顺着那份“亲”教他爱。</p>
+<p><strong>所因者本也</strong>　所凭依的，是那个本。</p>
+<p><strong>父子之道，天性也，君臣之义也</strong>　父子之道出于天性；君臣之义由此推出。（此句断句与真伪均有争议，见“存疑”）</p>
+<p><strong>续莫大焉</strong>　续，继嗣、延续。父母生我，使我得以续其后，没有比这更大的。</p>
+<p><strong>君亲临之</strong>　君与亲（父）都临于己上。<strong>厚莫重焉</strong>　恩厚没有比这更重的。</p>
+<p><strong>悖德／悖礼</strong>　悖，违逆。不爱其亲而爱他人，是违德；不敬其亲而敬他人，是违礼。</p>
+<p><strong>以顺则逆</strong>　顺着这个道理去做，反倒成了逆。（此句费解，见“存疑”）</p>
+<p><strong>民无则焉</strong>　民无所取法。</p>
+<p><strong>不在于善，而皆在于凶德</strong>　不在善上，全在凶德上。</p>
+<p><strong>虽得之，君子不贵也</strong>　虽一时得人得位，君子不以为贵。</p>
+<p><strong>言思可道</strong>　说话要想“可不可称道”。</p>
+<p><strong>行思可乐</strong>　行事要想“可不可使人悦服”。</p>
+<p><strong>德义可尊，作事可法</strong>　德义可使人尊，所作之事可为人法。</p>
+<p><strong>容止可观，进退可度</strong>　仪容举止可观，进退有度。</p>
+<p><strong>畏而爱之，则而象之</strong>　畏其威而爱其德，取法而效仿。</p>
+<p><strong>淑人君子，其仪不忒</strong>　《诗经·曹风·鸤鸠》句。淑，善；忒，差。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>曾子说：“请问圣人的德，有没有比孝更高一层的？”</p>
+<p>孔子说：“天地所生之中，人最可贵。人的行为，没有比孝更大的。孝没有比郑重事父更大的，郑重事父没有比配享于天更大的——那么就是周公这个人了。从前周公在南郊祭天，以后稷配享；在明堂宗祀，以文王配享上帝。因此四海之内，各以职分来助祭。圣人的德，又有什么能加在孝之上呢？亲情自小生于膝下，随着奉养父母而日渐知敬。圣人顺着那份敬教人敬，顺着那份亲教人爱。所以圣人的教化不靠威严而成，政事不靠峻厉而治，因为他所凭依的是那个本。父子之道，出于天性，也是君臣之义的所本。父母生我，使我得续其后，没有比这更大的。君与父都临于我上，恩厚没有比这更重的。所以不爱自己的亲人而爱别人，叫违德；不敬自己的亲人而敬别人，叫违礼。顺着这个道理做却成了逆，民就无所取法。不在善上，全在凶德上，即便一时得之，君子也不以为贵。君子不是这样：说话想着可不可称道，行事想着可不可悦服，德义可尊，作事可法，仪容可观，进退有度，以此临其民。所以其民畏而爱之，取法而效仿。因此能成其德教、行其政令。《诗》说：‘善人君子，他的仪容没有差错。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章可分四段。</p>
+<p><strong>第一段，“无以加”——把孝推到顶。</strong>
+曾子问“还有没有更高的”，孔子答没有。方法是三级递进：人之行莫大于孝 →
+孝莫大于严父 →
+严父莫大于配天。<strong>三级都在“更大”，一级比一级高，最后落在“配天”上。</strong>
+这一步是全章的顶，也是最险的一步。</p>
+<p><strong>第二段，“其所因者本”——把教化归到根。</strong>
+此段是全章的枢纽。“亲生之膝下，以养父母日严”——亲情不是教的，是天生在膝下的；敬也不是教的，是随奉养而日渐生出的。圣人的作为只有一件：“因”——顺着它。<strong>“其所因者本也”五个字，是全书的总结：一切教化不新造，只从本上引。</strong></p>
+<p><strong>第三段，“悖德”“悖礼”——立次序。</strong>
+不爱亲而爱他人叫悖德，不敬亲而敬他人叫悖礼。这两句常被读成“排外”，其实它立的是<strong>次序</strong>：爱的能力是有先后的，先在家练成，才谈得上向外。这与第二章“爱亲者不敢恶于人”完全一致：<strong>先有亲，才有不恶；不是跳过亲，直接爱天下。</strong></p>
+<p><strong>第四段，“君子则不然”——给可检验的标准。</strong>
+六个“思”与“可”：言、行、德义、作事、容止、进退。这六件都是<strong>看得见、可被检验的</strong>。此章不给“君子”下一个玄妙的定义，只列六条可查的指标。<strong>这是《孝经》最实在的一处。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“严父，谓尊敬其父也。”玄宗以“尊敬”解“严”，最正：严非严厉。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“配天，谓郊祀以祖配天也。”郑君以“祖配”解，与周公之事合。</p>
+<p><strong>【疏】邢昺</strong>：“此明圣人之德，无以加于孝也。……言严父之大，莫大于配天。”邢疏把“严父配天”读成“尊敬父亲的最大表现是让父亲配天而祭”，是顺着经文讲的。</p>
+<p><strong>【按】</strong>
+三家注都顺着“配天”讲，未辨其危险。<strong>“严父配天”若读成“父权等于天权”，则此章成了父权神学的许可证。</strong>
+但原文的落点在下一句：<strong>“是以四海之内，各以其职来祭”</strong>——配天之事的效果，不是父亲被抬高，是天下人自愿来参与。<strong>这是一个“公”的效果，不是一个“私”的抬高。</strong>
+我取此读：此章的“配天”，讲的是“把父亲的事放到天下人共同的祭祀里”，不是“把父亲的权威放到天上”。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“严父”不是“父严”。</strong>
+严是子之敬，不是父之威。<strong>把“严父”读成“严厉的父亲”，是此章被读坏的第一处。</strong></p>
+<p><strong>其二，“配天”不是“父权神授”。</strong>
+见上按语。配天的条件是“四海之内各以其职来祭”——<strong>要有天下人自愿参与，才叫配；没有，只是自家的事。</strong></p>
+<p><strong>其三，“不爱其亲而爱他人者，谓之悖德”不是排他。</strong>
+此句立次序，不立排外。若读成“只许爱自家人”，则与第二章“不敢恶于人”、第八章“不敢遗小国之臣”直接冲突。<strong>《孝经》的逻辑是“由亲及人”，不是“因亲拒人”。</strong></p>
+<p><strong>其四，“父子之道，天性也，君臣之义也”须限定。</strong>
+此句把君臣之义挂在父子之道上，是后世“移孝作忠”的源头。可注意：此章紧接着说“君亲临之，厚莫重焉”——<strong>君与亲并列，但“厚”仍在亲。</strong>
+分寸在此：君之义由亲之道推出，不等于君等同于亲。</p>
+<p><strong>其五，“虽得之，君子不贵也”的“之”要有指。</strong>
+指“得人”“得位”“得一时之利”。此句不许的是“靠凶德得来的成功”。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>一切教化，都是“因”，不是“造”。</strong></p>
+<p>“因严以教敬，因亲以教爱”——圣人不发明敬，不发明爱；他只发现这两样在人身上本来就有（膝下之亲、日严之敬），然后顺着它们教。<strong>这就是“其所因者本也”的意思：教化的全部技术，是找到那个本，然后不违背它。</strong></p>
+<p>这个道理，解开了全书一个疑问：为什么《孝经》全书不足两千字，却敢说能治天下？因为它不打算“造”一个新秩序，它打算“引”一个已有的秩序。<strong>造要用力，引不用力——所以“其教不肃而成”。</strong></p>
+<p>若与三才相参：膝下之亲属地（生养、贴身），日严之敬属天（序、郑重），而“因”字是那个人位上的动作。<strong>三才在此章合成了一个动作：顺。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：“严父配天”今天还能讲吗？</strong></p>
+<p>作为祭祀制度，不能；作为道理，能。其道理是：<strong>一个人对父的郑重，最终要能被放到“众人之前”而不羞愧。</strong>
+周公把文王放进明堂，让天下人一起来祭——这是把私人的孝，接受公共的检验。<strong>今天可以换成：你对父母的那份心，敢不敢让人看见、经不经得起人看。</strong>
+敢，就是“配”；不敢，就只是关起门来的事。</p>
+<p><strong>问：“不爱其亲而爱他人者，谓之悖德”——那公益、博爱算什么？</strong></p>
+<p>此句不否定公益，它否定“跳过”。<strong>一个人若对自家父母冷漠，却对远方的陌生人热忱，此章说：那不是德，是表演。</strong>
+反过来，先在家练成了，再向外，才是此章许可的路。<strong>次序不等于限量，先后的顺序不排除最后的广大。</strong></p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《孟子·告子下》</strong>：“亲亲，仁也。”——“亲亲”二字，正是此章“因亲以教爱”的根据。</p>
+<p><strong>《礼记·祭义》</strong>：“君子之教也，必由其本。”——“必由其本”四字，与此章“其所因者本也”同旨。</p>
+<p><strong>《论语·学而》</strong>：“其为人也孝弟，而好犯上者，鲜矣。”——此章的“父子之道，天性也，君臣之义也”，是这句话的理论版。</p>
+<p><strong>《诗经·曹风·鸤鸠》</strong>：“淑人君子，其仪不忒。”——原诗赞美君子仪容不乱。此章引之，把“仪”从外表拉回“六思”：<strong>仪不忒，是因为心里六件事都想清楚了。</strong></p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“君臣之义也”四字疑羼。</strong>
+此句作“父子之道，天性也，君臣之义也”，文气不顺：上句言“天性”，下句忽言“君臣”，中间无过渡。清儒有疑此四字为注文混入经文者。本书不删，然标其疑：<strong>若删此四字，则“父子之道，天性也”独立成句，文气通顺；若存，则须解为“父子之道是君臣之义的所本”。</strong></p>
+<p><strong>二，“以顺则逆”的句读。</strong>
+一说“以顺则逆”谓“本欲顺之，反成逆”；一说当作“以顺，则逆民无则焉”（顺之则民无所法）。两说皆难通，本书从前说，标为疑。</p>
+<p><strong>三，“不在于善，而皆在于凶德”的主语。</strong>
+指上文“不爱其亲而爱他人”者。此句是说：这种人不在善上，全在凶德上。</p>
+<p><strong>四，“严父莫大于配天”的实际所指。</strong>
+一说指“以父配天而祭”；一说指“严父之道，至配天而极”。本书取前说，因下有周公实事为证。</p>
+<p><strong>五，此章与《礼记·明堂位》的关系。</strong>
+周公配天之礼，见于《明堂位》《祭法》诸篇，然细节互异。此章取其大要，不取细节。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜本来就有的</strong></p>
+<p>你小时候，爸爸妈妈抱你，你贴着他们的脖子——那时候你没学过“爱”，可爱已经在了。</p>
+<p>后来你长大了，他们说话，你会站好听着——那时候你没学过“敬”，可敬也在了。</p>
+<p>圣人做的事，不是发明爱和敬，是顺着它们教你。</p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>“不爱其亲而爱他人者，谓之悖德”——是不是说，只顾自己家，不管别人？</p>
+<p><strong>答：</strong>不是。此章立的是<strong>次序</strong>，不是边界。先在家练成，再向外推；它禁止的是“跳过”，不是“扩及”。第二章说“爱亲者不敢恶于人”，第八章说“不敢遗小国之臣”——<strong>同一个体系，若真只顾自家，那两章就自相矛盾了。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">膝 下 与 配 天</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">圣治章第九　·　其所因者本也</text>
+
+  <!-- 配天 -->
+  <rect x="300" y="112" width="160" height="70" fill="#F2EBDD" stroke="#994433" stroke-width="1.1"/>
+  <text x="380" y="142" text-anchor="middle" font-size="18" letter-spacing="6" fill="#25211D">配 天</text>
+  <text x="380" y="166" text-anchor="middle" font-size="9" letter-spacing="1" fill="#994433">郊祀后稷　　宗祀文王</text>
+
+  <!-- 两枝 -->
+  <path d="M350,272 L 322,190" stroke="#3C6E71" stroke-width="0.9" fill="none"/>
+  <path d="M332,196 L 322,186 L 320,198" stroke="#3C6E71" stroke-width="0.9" fill="none"/>
+  <path d="M410,272 L 438,190" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M428,196 L 438,186 L 440,198" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+
+  <text x="286" y="252" text-anchor="end" font-size="11" letter-spacing="1" fill="#3C6E71">因亲以教爱</text>
+  <text x="474" y="252" font-size="11" letter-spacing="1" fill="#B98A2E">因严以教敬</text>
+
+  <!-- 源 -->
+  <circle cx="380" cy="310" r="34" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="380" y="316" text-anchor="middle" font-size="13" letter-spacing="2" fill="#25211D">膝下</text>
+
+  <path d="M380,346 L 380,394" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M374,386 L 380,396 L 386,386" stroke="#25211D" stroke-width="0.9" fill="none"/>
+
+  <rect x="298" y="398" width="164" height="62" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+  <text x="380" y="422" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#7C6D5C">亲生之膝下</text>
+  <text x="380" y="446" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#7C6D5C">以养父母日严</text>
+
+  <text x="380" y="494" text-anchor="middle" font-size="11" letter-spacing="2" fill="#25211D">圣人之教不肃而成　其所因者本也</text>
+
+  <path d="M60,510 L 700,510" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="530" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#25211D">因者，顺也</text>
+</svg>
+<figcaption>图九｜膝下之亲与日严之敬，合于配天　</figcaption></figure></div></section>
+<section class="chap" id="xj010"><div class="wrap"><h1 id="第十章-纪孝行">第十章　纪孝行</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>此章记“孝子事亲”的日常条目：五个时段，各致一种情；三条底线，各戒一种过。</p>
+<p>前半是<strong>加法</strong>：居、养、病、丧、祭，五个时段，五份心思。后半是<strong>减法</strong>：不骄、不乱、不争，三个“不”。加完再减，此章才完整。</p>
+<p>要紧处在一句：“三者不除，虽日用三牲之养，犹为不孝也。”——<strong>养不等于孝。</strong>
+天天杀牛杀羊给父母吃，若骄、乱、争三样不去，仍算不孝。此句把“孝”从“供养”里拔出来，也把孝的门槛从“有钱”降到“不作乱”。</p>
+<p>此章答什么：答“孝一天一天怎么过”。此章立什么：立“孝有五个时段，也有三条底线”。此章留给后人什么：留下“致其乐”三字——养不是给东西，是使他乐。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“孝子之事亲也，居则致其敬，养则致其乐，病则致其忧，丧则致其哀，祭则致其严。五者备矣，然后能事亲。事亲者，居上不骄，为下不乱，在丑不争。居上而骄则亡，为下而乱则刑，在丑而争则兵。三者不除，虽日用三牲之养，犹为不孝也。”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>居</strong>　平居、日常相处。<strong>致其敬</strong>　致，尽、送到。日常相处时把“敬”送到。</p>
+<p><strong>养</strong>　供养、饮食起居。<strong>致其乐</strong>　使他乐。此处“乐”是父母之乐，不是孝子之乐。</p>
+<p><strong>病</strong>　父母有病时。<strong>致其忧</strong>　把“忧”送到。</p>
+<p><strong>丧</strong>　居丧。<strong>致其哀</strong>　把“哀”送到。<strong>祭</strong>　祭祀。<strong>致其严</strong>　严，郑重（与第九章“严父”同字同义）。把“郑重”送到。</p>
+<p><strong>五者备矣</strong>　五样都做到了。<strong>然后能事亲</strong>　这才能叫“事亲”。</p>
+<p><strong>居上</strong>　居上位。<strong>不骄</strong>　不骄慢。<strong>为下</strong>　居下位。<strong>不乱</strong>　不作乱、不越分。<strong>在丑</strong>　丑，众、同类。《说文》：“丑，众也。”谓与众人相处。<strong>不争</strong>　不争斗。</p>
+<p><strong>则亡／则刑／则兵</strong>　骄则致亡（失位、倾覆），乱则致刑（受刑），争则致兵（动刀兵）。</p>
+<p><strong>三牲</strong>　牛、羊、猪。<strong>日用三牲之养</strong>　天天用三牲供养。<strong>犹为不孝</strong>　仍算不孝。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“孝子事奉父母：平常相处，把敬送到；供养饮食，使他们乐；父母有病，把忧送到；居丧，把哀送到；祭祀，把郑重送到。五样都做到了，才叫事亲。事亲的人，在上位不骄慢，在下位不作乱，与众人相处不争斗。在上位而骄慢就会倾覆，在下位而作乱就会受刑，与众人争斗就会动刀兵。这三样不去掉，纵然天天用牛羊猪供养，仍是不孝。”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章分两截。</p>
+<p><strong>上截，“五致”——孝是按时段分派的。</strong>
+居、养、病、丧、祭，一个人一生要过五道关。此章不要求“一直很孝”，只要求<strong>在哪个时段，把哪一份心思送到</strong>。这是很实在的设计：孝不是一种恒定的情绪，是五份按时交付的心。</p>
+<p>五个字最可注意：“敬”“乐”“忧”“哀”“严”。<strong>五份心各不同，不许混用。</strong>
+平常日子给“敬”，不给“哀”；居丧给“哀”，不给“乐”。<strong>把丧期的哀，提前到日常，是孝的错位；把日常的敬，拖到丧期才做，是孝的迟到。</strong></p>
+<p><strong>下截，“三不”——孝有底线。</strong>
+骄、乱、争，三样都不是“对父母不好”，而是<strong>“给父母招祸”</strong>。此章的算式极冷：你骄，你就倾覆，父母失所依；你乱，你就受刑，父母失所养；你争，你就动兵，父母失所安。<strong>三样的账，最后都记在父母身上。</strong></p>
+<p>所以末句才那么重：三牲之养，抵不了这三样。<strong>养是给父母东西，孝是不给父母添事。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“五者，谓居、养、病、丧、祭也。……三牲，牛羊豕也。”玄宗以五事为目，最明。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“丑，众也。”郑君解“丑”为众，与《说文》合。后世或解“丑”为“丑陋”“卑贱”，皆非。</p>
+<p><strong>【疏】邢昺</strong>：“居上而骄则亡者，谓居上位而骄慢，则致危亡。”邢疏顺文解“亡”为危亡，是。</p>
+<p><strong>【按】</strong>
+三家注都解得平实，此处不必驳。要补一句：<strong>“致其严”的“严”，与第九章“严父”的“严”是同一个字、同一个义——郑重。</strong>
+全书用“严”两次，都不是“严厉”。这一条暗线，读者容易漏。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“致其乐”不是“给好东西”。</strong>
+给好东西是“养”，使他乐是“养”里的那点心。<strong>一顿粗饭吃得笑，胜于一桌珍馐吃得闷。</strong>
+此章把“乐”单列，正是防“只算账、不看脸”。</p>
+<p><strong>其二，“致其敬”不是“恭恭敬敬站着”。</strong>
+敬在日常，是<strong>不轻慢</strong>：说话不当他糊涂，做事不当他多余，决定不当他不在。这三样比鞠躬实在。</p>
+<p><strong>其三，“三不”是对自己，不是对父母。</strong>
+骄、乱、争都是孝子自己的行为，不是父母的脾气。<strong>此章不许把“我父母如何”拿来抵账。</strong></p>
+<p><strong>其四，“犹为不孝”是重话，不是判决。</strong>
+此章说“三牲之养抵不了三不”，是说<strong>养不能赎过</strong>，不是说“犯过就永世不孝”。过而能改，仍是孝子。<strong>读此句须留一条改过的路。</strong></p>
+<p><strong>其五，“在丑不争”不是“事事退让”。</strong>
+丑是众人，不争是不与人争胜；遇到该争的（第十五章“当不义则争”），此句不拦。<strong>不争是日常的修养，不是大义的放弃。</strong></p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>孝是“按时的交付”，加上“不作乱的克制”。</strong></p>
+<p>五致说的是“按时”：什么时节，交什么心。三不说的是“克制”：不给父母添事。<strong>前者是加法，后者是减法，两样合起来才叫事亲。</strong></p>
+<p>这与第九章“其所因者本”是一路：此章不教你“造”出五种感情，只教你<strong>在该来的时候，让它在</strong>。敬本来有，乐本来会，忧本来会，只是常常错位、迟到、缺席。<strong>孝的技术，一半是“准时”，一半是“不添”。</strong></p>
+<p>若与第二章相参：第二章讲“在上不骄”是保社稷，此章讲“居上不骄”是保父母——<strong>同一件事，两本账。骄的人先亡其位，再亡其亲。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：五致里的“病则致其忧”，今天怎么做？</strong></p>
+<p>忧不是守在床边哭。此章的“致”是“送到”：<strong>送到的是“我在”这件事</strong>。送医、陪诊、记药、问痛、把难听的话替他说——都是“送到”。<strong>忧的可检验形式，是“信息和决定都过你手”。</strong></p>
+<p><strong>问：“日用三牲之养，犹为不孝”——那没钱的人怎么办？</strong></p>
+<p>此章正好相反：它把孝的门槛<strong>从钱上挪开</strong>。三牲是富人的养法，此章说三牲抵不了三不，意思是<strong>穷人只要不作乱，就比富人更孝</strong>。第六章“谨身节用，以养父母”，与此章末句是一副对联。<strong>《孝经》在这件事上，立场极硬：孝不看账单。</strong></p>
+<p><strong>问：“不争”是不是教人当老好人？</strong></p>
+<p>不是。此章的“争”指争胜、争利、争气。<strong>第十五章明写“当不义则争”，可见《孝经》不是一味不争。</strong>
+分界在：为己争胜，不争；为义争，必争。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《礼记·祭义》</strong>：“养可能也，敬为难；敬可能也，安为难；安可能也，卒为难。”——此章“五致”，正是“敬、安、卒”三段的具体化。</p>
+<p><strong>《论语·为政》</strong>：“今之孝者，是谓能养。至于犬马，皆能有养；不敬，何以别乎？”——此章“三牲之养犹为不孝”，是这句的条例版。</p>
+<p><strong>《孟子·离娄上》</strong>：“事亲若曾子者，可也。”——曾子养曾皙，酒肉必备，将彻必请所与，正是“致其乐”的实例。</p>
+<p><strong>《大戴礼记·曾子事父母》</strong>：“孝子之养老也，乐其心，不违其志。”——“乐其心”三字，可为此章“致其乐”作注。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“五者备矣”的“备”是“全做”还是“都做过”。</strong>
+一说“备”为“尽”，须五者皆尽；一说“备”为“具”，五者皆有其事即可。本书取前说，然留余地：人生未必五者皆遇（如父母长寿，子先病），故“备”当以“遇则致之”为解。</p>
+<p><strong>二，“在丑”的“丑”字。</strong>
+郑玄、许慎皆解为“众”。然《孝经》古文本有作“在众”者，义同。今文作“丑”，或为“众”之借字。</p>
+<p><strong>三，“则亡”“则刑”“则兵”的“则”。</strong>
+一说“则”为“即”，即刻致之；一说“则”为“法则”，谓“取亡之道”。两说皆通，今译从“即”。</p>
+<p><strong>四，此章与《曾子》十篇的关系。</strong>
+此章文字与《大戴礼记·曾子立孝》《曾子事父母》诸篇多有平行句，或同出一源。本书不辨先后，只记其同。</p>
+<p><strong>五，三牲之养的礼制所指。</strong>
+三牲为士以上之养，庶人不得常用。此章举“三牲”为极言，不必拘为常礼。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜五个时候</strong></p>
+<p>平常日子——把“敬”给他：好好说话，不嫌他慢。
+吃饭穿衣——把“乐”给他：让他高兴，不只是让他饱。
+他生病——把“忧”给他：你人在，你管事。 他走了——把“哀”给他。
+逢年过节祭他——把“郑重”给他。</p>
+<p>五个时候，五份心。<strong>别拿一份心，去顶五个时候。</strong></p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong> 我钱不多，给不了父母好的，是不是就孝不了？</p>
+<p><strong>答：</strong>
+此章末句正是回答你：“日用三牲之养，犹为不孝”——<strong>钱能买到的，都不是孝的关键。</strong>
+关键在三样“不”：不骄、不乱、不争。<strong>你安稳，父母就安；这比三牲重。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">五 致 与 三 不</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">纪孝行章第十　·　五者备矣，然后能事亲</text>
+  <text x="110" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致敬</text>
+  <text x="245" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致乐</text>
+  <text x="380" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致忧</text>
+  <text x="515" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致哀</text>
+  <text x="650" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致严</text>
+  <circle cx="110" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="245" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="380" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="515" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="650" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="110" y="202" text-anchor="middle" font-size="13" fill="#25211D">居</text>
+  <text x="245" y="202" text-anchor="middle" font-size="13" fill="#25211D">养</text>
+  <text x="380" y="202" text-anchor="middle" font-size="13" fill="#25211D">病</text>
+  <text x="515" y="202" text-anchor="middle" font-size="13" fill="#25211D">丧</text>
+  <text x="650" y="202" text-anchor="middle" font-size="13" fill="#25211D">祭</text>
+  <path d="M70,196 L 690,196" stroke="#B5AA98" stroke-width="0.6" fill="none"/>
+  <text x="380" y="242" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">遇则致之　五者备矣</text>
+  <rect x="70" y="272" width="620" height="52" fill="#F2EBDD" stroke="#7C6D5C" stroke-width="0.8"/>
+  <path d="M276.7,272 L276.7,324" stroke="#C9BFA9" stroke-width="0.8" fill="none"/>
+  <path d="M483.3,272 L483.3,324" stroke="#C9BFA9" stroke-width="0.8" fill="none"/>
+  <text x="173" y="292" text-anchor="middle" font-size="12" letter-spacing="2" fill="#3C6E71">居上不骄</text>
+  <text x="173" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">骄则亡</text>
+  <text x="380" y="292" text-anchor="middle" font-size="12" letter-spacing="2" fill="#3C6E71">为下不乱</text>
+  <text x="380" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">乱则刑</text>
+  <text x="586" y="292" text-anchor="middle" font-size="12" letter-spacing="2" fill="#3C6E71">在丑不争</text>
+  <text x="586" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">争则兵</text>
+  <text x="380" y="366" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#25211D">三者不除　虽日用三牲之养　犹为不孝</text>
+  <path d="M60,398 L 700,398" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="426" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">养是给东西　孝是不添事</text>
+  <text x="380" y="452" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">孝不看账单</text>
+</svg>
+<figcaption>图十｜五致按时，三不作为底　</figcaption></figure></div></section>
+<section class="chap" id="xj011"><div class="wrap"><h1 id="第十一章-五刑">第十一章　五刑</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>此章只有四十七字，是十八章里最短的一章，也是最险的一章。</p>
+<p>它把“孝”和“刑”挂在一起：“五刑之属三千，而罪莫大于不孝。”两千年来，这一句被用来杀人。历代以“不孝”入人罪者，多引此章；酷吏罗织，也引此章。</p>
+<p>所以要读此章，第一件事是把它的性质说清：<strong>它不是刑法条文，它是在说“有三样东西，一旦拆了，天下就乱”。</strong></p>
+<p>原文后半：“要君者无上，非圣人者无法，非孝者无亲。此大乱之道也。”——三样，对应三个“无”：无上、无法、无亲。<strong>此章讲的是“不可拆的三根柱子”，不是“该杀的三等人”。</strong></p>
+<p>此章答什么：答“为什么孝要在治道里排这么高”。此章立什么：立“无上、无法、无亲，是三乱之源”。此章留给后人什么：留下一句须重新安放的话——“罪莫大于不孝”。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“五刑之属三千，而罪莫大于不孝。要君者无上，非圣人者无法，非孝者无亲。此大乱之道也。”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>五刑</strong>　墨（刺面）、劓（割鼻）、剕（断足）、宫、大辟（死刑）。旧说三千条。</p>
+<p><strong>之属三千</strong>　属，类、条目。条目共三千。</p>
+<p><strong>罪莫大于不孝</strong>　罪没有比不孝更大的。<strong>此处“大”是“重”“要”，不是“多”。</strong></p>
+<p><strong>要君</strong>　要，要挟、胁迫（读平声，与“腰”同源，谓扼其要）。以把柄挟制君上。</p>
+<p><strong>无上</strong>　目中无上。<strong>非圣人</strong>　非，非议、否定。<strong>无法</strong>　目中无法。<strong>非孝</strong>　非议孝道。<strong>无亲</strong>　目中无亲。</p>
+<p><strong>此大乱之道也</strong>　这是大乱的来路。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“五刑的条目有三千，而罪没有比不孝更重的。要挟君上的人，是眼里没有在上者；非议圣人的人，是眼里没有法度；非议孝道的人，是眼里没有亲人。这三样，是大乱的路。”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章分两截，一截一句。</p>
+<p><strong>上截，“三千”与“莫大”。</strong>
+三千条刑，是周制的规模；此章举这个数，是要说：法网很密，但<strong>密网里有一件事最重</strong>。这件事不是杀人放火，是“不孝”。</p>
+<p>为什么？看下截就明白：<strong>因为不孝不是一个人的私德问题，它拆的是“亲”这个根基。</strong>
+根基一拆，上与法也跟着空——所以三样并列。</p>
+<p><strong>下截，“三无”。</strong>
+要君者无上，非圣人者无法，非孝者无亲。这三句的句法是一样的：<strong>一个动作，一个后果——动作拆掉了什么。</strong></p>
+<ul>
+<li>拿把柄挟君 → 拆掉“上”（秩序的头）</li>
+<li>非议圣人 → 拆掉“法”（共同的尺度）</li>
+<li>非议孝 → 拆掉“亲”（秩序的根）</li>
+</ul>
+<p><strong>三者不是三种罪人，是三条断口。</strong>
+一条在上，一条在中，一条在下。三处一断，即“大乱之道”。</p>
+<p>此章真正的意思，可以压成一句：<strong>孝之所以重，不在它动人，在它是最后那根柱。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“五刑之属三千，而罪莫大于不孝者，言不孝之罪，重于三千之条也。”玄宗直解为重，是就文气讲。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“要君者，谓挟持其君也。”郑君解“要”为挟持，最确。</p>
+<p><strong>【疏】邢昺</strong>：“要君者无上，谓要挟其君，是无敬上之心也。”邢疏以“无敬上之心”解“无上”，把“无上”落在“心”上，比“无君”稳。</p>
+<p><strong>【按】</strong>
+三家皆顺文解，未及此章之险。<strong>此章之险，在“罪莫大于不孝”六字被当成刑名。</strong>
+经言“罪大”，是论其<strong>害之深</strong>，非论其<strong>刑之重</strong>。若读作“不孝者死”，则“五刑之属三千”一句白说了——三千条里另立一条最重的，何须先举三千？<strong>先举三千，正是说：这三千条都按条办事，而“不孝”之害，深过任何一条的罚。</strong></p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，此章不是刑条。</strong>
+《孝经》全书无一处规定刑罚；此章举“五刑”为背景，论“害之深浅”，不立“罪之科条”。<strong>把它当刑条用，是后世的事，不是此章的事。</strong></p>
+<p><strong>其二，“罪莫大于不孝”的“大”，是“深”不是“重刑”。</strong>
+见上按语。今日读此句，当读作：<strong>一个社会若连亲子之情都散了，别的法也立不住。</strong>
+这与“该判几年”无关。</p>
+<p><strong>其三，三“无”都是“心里没有”，不是“嘴上不说”。</strong>
+邢昺解“无上”为“无敬上之心”，最得。此章禁的不是言论，是<strong>拆根基的心思与行为</strong>。</p>
+<p><strong>其四，“非孝者无亲”不护短。</strong>
+此章不许的“非孝”，是否定“亲子当有亲”这件事本身；<strong>不是不许批评某一个孝子、某一种孝法。</strong>
+这两件事必须分开：批评具体的人，是纠错；否定亲本身，才是拆根。</p>
+<p><strong>其五，此章最须拒绝的用法：以孝入罪。</strong>
+历代以“不孝”杀人的案子，多是借名。<strong>今日法治，不孝不入刑；此章可取的，只有“三根柱子不可拆”这一层。</strong>
+这一条须写在明处，不可含糊。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>刑网三千，而乱自根起。</strong></p>
+<p>三千条管的是“事”，此章管的是“根”。事可以一件件判，根一断，无从判起。<strong>这就是为什么“罪莫大于不孝”——不是它该罚得最重，是它一坏，罚也无处可落。</strong></p>
+<p>把这个道理移开一步：任何一个共同体，都有三样东西不能拆——<strong>在上者的位、共同的尺度、最初的亲。</strong>
+拆一样，尚可补；三样齐拆，就是“大乱之道”。</p>
+<p>若与第八章相参：第八章讲“以孝治天下”，此章讲“非孝则大乱”——<strong>一正一反，同一件事。治从根上治，乱也从根上乱。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天还把“不孝”当罪吗？</strong></p>
+<p>不。此章不作刑条用，这一点须先说死。<strong>今日对不孝，只有伦理的评价、民事的赡养义务，没有刑事罪名。</strong>
+把“罪莫大于不孝”读成“该判刑”，是误读，也是危险的误读。</p>
+<p><strong>问：那此章今天还有什么可说？</strong></p>
+<p>三句话还可说：<strong>不要拿把柄挟持你的上级；不要否定一切共同的尺度；不要把“亲子当有亲”这件事本身否掉。</strong>
+这三样，今天照样是乱源——只是乱法不同：不在刑场，在人心与舆论场。</p>
+<p><strong>问：如果父母确实不慈，还要“有亲”吗？</strong></p>
+<p>此章说的是“非孝者无亲”，不是“父母不慈，子仍须亲”。<strong>“有亲”是承认这层关系真实存在、须被认真对待，不是承认父母永远正确。</strong>
+第十五章“当不义则争”，正是这层关系里的纠错机制。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《尚书·吕刑》</strong>：“墨罚之属千，劓罚之属千，剕罚之属五百，宫罚之属三百，大辟之罚其属二百，五刑之属三千。”——此章“三千”之数，出此。</p>
+<p><strong>《论语·为政》</strong>：“道之以政，齐之以刑，民免而无耻。”——刑能止事，不能立根；此章“三千”之外另提“根”，与《论语》同旨。</p>
+<p><strong>《孟子·滕文公下》</strong>：“不孝有三，无后为大。”——孟子所列“三不孝”，是具体的伦理条目；此章“罪莫大于不孝”，是论其害。二者层次不同，不可混引。</p>
+<p><strong>《礼记·坊记》</strong>：“君子礼以坊德，刑以坊淫，命以坊欲。”——刑的职分是“坊”，不是“根”；此章把“根”单提，正是补刑之不足。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“罪莫大于不孝”是否经文原句。</strong>
+清儒有疑此六字为汉人增入，因《吕刑》三千之目无“不孝”条。本书不删，标其疑：<strong>若无此句，则此章只剩“三无”，文章仍通，且更少危险。</strong></p>
+<p><strong>二，“要君”的读法。</strong>
+一读“要”为“腰”，谓扼其要；一读“要”为“邀”，谓邀君宠。本书从前读，因“无上”二字须有“挟”义方通。</p>
+<p><strong>三，“非圣人”的“非”是“非议”还是“非毁”。</strong>
+二义相近，本书取“非议”，因下句“非孝”同字，不宜一重一轻。</p>
+<p><strong>四，“大乱之道”的“道”是“路”还是“法则”。</strong>
+一说“道”为“路”，谓由此以往即乱；一说“道”为“术”，谓大乱之术。今译从“路”。</p>
+<p><strong>五，此章在十八章中的位置。</strong>
+此章紧接“纪孝行”之后，一讲“孝怎么做”，一讲“不孝之害”，是正反相承。或疑此章本在“五刑”之外别为一篇，今文合之。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜三根柱子</strong></p>
+<p>一座屋子立着，靠三根柱子：上面一根叫“有上”，中间一根叫“有法”，下面一根叫“有亲”。</p>
+<p>有人拿把柄去顶上面那根，屋子晃；
+有人说“什么规矩都不算数”，中间那根空；
+有人说“爸妈亲不亲，无所谓”，下面那根断。</p>
+<p>三根都断，屋子就塌了。<strong>这一章说的就是：别去拆这三根。</strong></p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong> 这一章是不是说，不孝要判刑？</p>
+<p><strong>答：</strong>
+不是。此章举“五刑三千”作背景，说的是“不孝之害最深”，<strong>不是“不孝之罚最重”。</strong>
+历代拿这一句杀人，是借经文行酷政。<strong>今日读它，只取一层：亲子之情是社会最后的根基，拆了，别的都立不住。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">三 千 与 三 柱</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">五刑章第十一　·　罪莫大于不孝　此大乱之道也</text>
+
+  <!-- 三千之网 -->
+  <text x="70" y="112" font-size="10.5" letter-spacing="1" fill="#7C6D5C">五刑之属三千</text>
+  <path d="M196,100 L196,148" stroke="#25211D" stroke-width="1.4" fill="none"/>
+  
+  <g stroke="#C9C0B0" stroke-width="0.6">
+    <path d="M230,100 L230,148"/><path d="M238,100 L238,148"/><path d="M246,100 L246,148"/><path d="M254,100 L254,148"/>
+    <path d="M262,100 L262,148"/><path d="M270,100 L270,148"/><path d="M278,100 L278,148"/><path d="M286,100 L286,148"/>
+    <path d="M294,100 L294,148"/><path d="M302,100 L302,148"/><path d="M310,100 L310,148"/><path d="M318,100 L318,148"/>
+    <path d="M326,100 L326,148"/><path d="M334,100 L334,148"/><path d="M342,100 L342,148"/><path d="M350,100 L350,148"/>
+    <path d="M358,100 L358,148"/><path d="M366,100 L366,148"/><path d="M374,100 L374,148"/><path d="M382,100 L382,148"/>
+    <path d="M390,100 L390,148"/><path d="M398,100 L398,148"/><path d="M406,100 L406,148"/><path d="M414,100 L414,148"/>
+    <path d="M422,100 L422,148"/><path d="M430,100 L430,148"/><path d="M438,100 L438,148"/><path d="M446,100 L446,148"/>
+    <path d="M454,100 L454,148"/><path d="M462,100 L462,148"/><path d="M470,100 L470,148"/><path d="M478,100 L478,148"/>
+    <path d="M486,100 L486,148"/><path d="M494,100 L494,148"/><path d="M502,100 L502,148"/><path d="M510,100 L510,148"/>
+    <path d="M518,100 L518,148"/><path d="M526,100 L526,148"/><path d="M534,100 L534,148"/><path d="M542,100 L542,148"/>
+    <path d="M550,100 L550,148"/><path d="M558,100 L558,148"/><path d="M566,100 L566,148"/><path d="M574,100 L574,148"/>
+    <path d="M582,100 L582,148"/><path d="M590,100 L590,148"/><path d="M598,100 L598,148"/><path d="M606,100 L606,148"/>
+    <path d="M614,100 L614,148"/><path d="M622,100 L622,148"/><path d="M630,100 L630,148"/><path d="M638,100 L638,148"/>
+    <path d="M646,100 L646,148"/><path d="M654,100 L654,148"/><path d="M662,100 L662,148"/><path d="M670,100 L670,148"/>
+  </g>
+  <text x="690" y="112" font-size="9.5" fill="#7C6D5C">……</text>
+
+  <!-- 三柱 -->
+  <rect x="163" y="196" width="54" height="184" fill="#F2EBDD" stroke="#25211D" stroke-width="1.1"/>
+  <rect x="353" y="196" width="54" height="184" fill="#F2EBDD" stroke="#25211D" stroke-width="1.1"/>
+  <rect x="543" y="196" width="54" height="184" fill="#F2EBDD" stroke="#25211D" stroke-width="1.1"/>
+
+  <path d="M171,236 L 209,332" stroke="#C0492E" stroke-width="1.6" fill="none"/>
+  <path d="M361,236 L 399,332" stroke="#C0492E" stroke-width="1.6" fill="none"/>
+  <path d="M551,236 L 589,332" stroke="#C0492E" stroke-width="1.6" fill="none"/>
+
+  <text x="190" y="180" text-anchor="middle" font-size="13" letter-spacing="3" fill="#994433">无上</text>
+  <text x="380" y="180" text-anchor="middle" font-size="13" letter-spacing="3" fill="#994433">无法</text>
+  <text x="570" y="180" text-anchor="middle" font-size="13" letter-spacing="3" fill="#994433">无亲</text>
+
+  <text x="190" y="404" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#25211D">要君者</text>
+  <text x="380" y="404" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#25211D">非圣人者</text>
+  <text x="570" y="404" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#25211D">非孝者</text>
+
+  <text x="380" y="444" text-anchor="middle" font-size="13" letter-spacing="4" fill="#C0492E">此 大 乱 之 道 也</text>
+
+  <path d="M60,466 L 700,466" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="490" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#25211D">经言罪大，论其害之深　非论其刑之重</text>
+  <text x="380" y="512" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">三柱不可拆　不孝不入刑</text>
+</svg>
+<figcaption>图十一｜三千之网，三柱之断　</figcaption></figure></div></section>
+<section class="chap" id="xj012"><div class="wrap"><h1 id="第十二章-广要道">第十二章　广要道</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>“广”，是推而广之。前面已讲“要道”，此章再推一层，把要道推到能操作的四件工具上。</p>
+<p>四句“莫善于”并列：教民亲爱莫善于孝，教民礼顺莫善于悌，移风易俗莫善于乐，安上治民莫善于礼。<strong>四种病，四味药，一一对应。</strong></p>
+<p>然后一句急收：“礼者，敬而已矣。”——四味药里，最后一味只有一味成分：敬。</p>
+<p>再往下，讲这条路的算法：“敬其父则子悦，敬其兄则弟悦，敬其君则臣悦。敬一人而千万人悦。所敬者寡，而悦者众，此之谓要道也。”</p>
+<p><strong>“要”是杠杆。</strong>
+用力处只有一点，动的是千万人。此章答什么：答“为什么叫要道”。此章立什么：立“所敬者寡，而悦者众”。此章留给后人什么：留下一个易被用坏的词——“悦”。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“教民亲爱，莫善于孝；教民礼顺，莫善于悌；移风易俗，莫善于乐；安上治民，莫善于礼。礼者，敬而已矣。故敬其父则子悦，敬其兄则弟悦，敬其君则臣悦。敬一人而千万人悦。所敬者寡，而悦者众，此之谓要道也。”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>教民亲爱</strong>　教百姓相亲相爱。<strong>莫善于孝</strong>　没有比孝更好的办法。善，好、有效。</p>
+<p><strong>礼顺</strong>　守礼而顺（顺，顺从次序）。<strong>悌</strong>　敬兄。</p>
+<p><strong>移风易俗</strong>　改旧风，换旧俗。<strong>乐</strong>　音乐。此处指雅乐、礼乐之乐。</p>
+<p><strong>安上治民</strong>　使在上者安，使百姓治。<strong>礼</strong>　礼制、礼节。</p>
+<p><strong>礼者，敬而已矣</strong>　礼，只是一个“敬”。而已矣，不过如此。</p>
+<p><strong>敬其父则子悦</strong>　你敬他的父亲，他的儿子就高兴。<strong>以下三句同例：敬其兄则弟悦，敬其君则臣悦。</strong></p>
+<p><strong>敬一人而千万人悦</strong>　只敬一个人，千万人因此高兴。</p>
+<p><strong>所敬者寡，而悦者众</strong>　敬的对象少，被带动的人多。<strong>此之谓要道</strong>　这就叫“要道”。要，扼要、扼其要处。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“教百姓相亲相爱，没有比孝更好的；教百姓守礼顺从，没有比悌更好的；移风易俗，没有比乐更好的；使上安民治，没有比礼更好的。礼，不过是一个敬罢了。所以敬他的父亲，他的儿子就高兴；敬他的兄长，他的弟弟就高兴；敬他的君上，他的臣子就高兴。敬一个人而千万人高兴。所敬的少，所悦的多，这就叫要道。”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章三层。</p>
+<p><strong>第一层，四味药。</strong>
+亲爱、礼顺、风俗、上下——四种病。药分别是孝、悌、乐、礼。此章的可贵处，在这四味药都<strong>不靠命令</strong>：没有一味是“罚”，全是“引”。<strong>教民不是下命令，是给一个可效法的动作。</strong></p>
+<p><strong>第二层，“礼者，敬而已矣”——减法。</strong>
+礼有三千条，此章一句砍到底：不过一个敬。<strong>这是全书第二次做减法</strong>（第一次是第九章“其所因者本也”）。凡礼制繁密处，此句都是解药：礼不是动作多，是那点敬在不在。</p>
+<p><strong>第三层，“敬一人而千万人悦”——杠杆。</strong>
+这是“要道”的定义。敬父，悦的是子；敬兄，悦的是弟；敬君，悦的是臣。<strong>每一次敬，动的都不是被敬的那个人，是他身后那一圈人。</strong></p>
+<p>所以“要”字有算法：<strong>投入一个敬，覆盖一片人。</strong>
+敬的是“位”（父之位、兄之位、君之位），不是“人”——敬位，位后的人都受用；只敬人，人情一过就散。</p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“敬其父则子悦者，言人君敬人之父，则其子皆悦也。”玄宗以“人君”为施敬之主，是把此章读作治国之术，是。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“要道，谓要约之道。”郑君以“要约”解“要”，与“所敬者寡”合。</p>
+<p><strong>【疏】邢昺</strong>：“礼者，敬而已矣，言礼之所用，在敬而已。”邢疏把礼收在敬上，最得此章之减。</p>
+<p><strong>【按】</strong>
+三家注都对，然皆未点出一处险：<strong>“悦”字。</strong>
+此章的“悦”是结果，不是目的。若把“悦”当目的，此章立刻变成讨好术——敬父是为了让子悦，敬君是为了让臣悦，敬就成了手段。<strong>经文说的是：敬到了，悦自随；不是说：为悦而敬。</strong>
+这一线之差，是此章的生死线。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“敬一人而千万人悦”不是“讨好一个人”。</strong>
+敬的对象是“位”，不是“权”。<strong>敬父之位，不等于敬父之错；敬君之位，不等于敬君之恶。</strong>
+第十五章“当不义则争”，正在此处立界。</p>
+<p><strong>其二，“所敬者寡”不是说“只敬少数人”。</strong>
+寡，是指“敬的动作”落点少，不是“值得敬的人少”。<strong>一个敬，落到位上，千万人受用；这是效率，不是势利。</strong></p>
+<p><strong>其三，“礼者，敬而已矣”不是“礼可废”。</strong>
+此句是提纲领，不是取消条目。<strong>没有条目的敬，无处安放；没有敬的条目，是空壳。</strong>
+两样都要。</p>
+<p><strong>其四，“移风易俗莫善于乐”须限定。</strong>
+此章的“乐”是礼乐之乐，不是一切音乐。<strong>乐能移风，因其动情；动情之力，正亦能移向坏处。</strong>
+此句是“乐可用”，不是“乐皆善”。</p>
+<p><strong>其五，“教民亲爱”的主语是在上者。</strong>
+此章四句都是“教民”，主语不明写，但从“安上治民”可推：<strong>施教者在上，受教者在民。</strong>
+不是在上者命令民相爱，是在上者做出一个可效法的样子。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>要道者，用力少而覆者众。</strong></p>
+<p>四味药都不费力：孝是自家的旧情，悌是自家的旧序，乐是现成的声，礼是现成的节。<strong>此章不发明任何新办法，只把已有的四样东西，用到四处病上。</strong></p>
+<p>这与第九章“其所因者本”是同一件事的两种说法：<strong>因，所以省力；省力，所以要。</strong></p>
+<p>若与第二章相参：第二章讲“爱亲者不敢恶于人，敬亲者不敢慢于人”——那是一个人的横向效果；此章讲“敬一人而千万人悦”——那是执政者的纵向效果。<strong>同一条线，从一个人身上，放大到一国。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天还有“乐能移风易俗”这回事吗？</strong></p>
+<p>有，而且比古代更烈。<strong>今日之乐，不只是歌，是短视频、是热搜、是梗。</strong>
+此章的道理仍成立：<strong>动情的东西，最能改风俗。</strong>
+只是今日须补一句古人也懂的话——“乐”能移向好处，也能移向坏处。<strong>所以“莫善于乐”，同时意味着“莫险于乐”。</strong></p>
+<p><strong>问：“敬一人而千万人悦”——今天在公司、在家里怎么用？</strong></p>
+<p>用在“敬位”上：<strong>敬你上司的职分（认真对待他承担的职责），他的团队会感到被尊重；敬你父母的年岁（认真对待他们的位置），兄弟姐妹都会松一口气。</strong>
+反过来，只讨好一个人而不敬其位，别人看着只会更冷。</p>
+<p><strong>问：“礼者，敬而已矣”——是不是说礼节可以省？</strong></p>
+<p>不是省，是<strong>查</strong>。此句是查礼的尺子：<strong>一场仪式做完，问一句“敬在不在”。</strong>
+在，礼成立；不在，礼是表演。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《论语·阳货》</strong>：“礼云礼云，玉帛云乎哉？乐云乐云，钟鼓云乎哉？”——与此章“礼者，敬而已矣”同一声口。</p>
+<p><strong>《礼记·乐记》</strong>：“乐者，天地之和也；礼者，天地之序也。”——此章以乐移风、以礼安上，正是“和”与“序”两路。</p>
+<p><strong>《孟子·梁惠王上》</strong>：“老吾老，以及人之老；幼吾幼，以及人之幼。”——“以及”二字，即此章“敬一人而千万人悦”的伦理版。</p>
+<p><strong>《荀子·乐论》</strong>：“乐者，圣人之所乐也，而可以善民心。”——移风易俗之说，荀子言之最详，可与此章互参。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“广要道”的“广”是“推衍”还是“补充”。</strong>
+一说“广”为“推而广之”，即把前文要道再推一层；一说“广”为“增”，谓前文未尽，此章补之。本书从前说。</p>
+<p><strong>二，“敬其父则子悦”三句的次序。</strong>
+父—子、兄—弟、君—臣，三对皆“敬其上则下悦”。或疑当有“敬其师则弟子悦”一类，今文无。</p>
+<p><strong>三，“千万人”是实数还是虚数。</strong>
+虚数，极言其众。不必拘为实数。</p>
+<p><strong>四，此章与《礼记·祭义》“敬一人而千万人悦”的关系。</strong>
+《祭义》有相近之文，或同出孔门旧记。本书两存。</p>
+<p><strong>五，“礼者，敬而已矣”是否可推到“一切礼皆可简”。</strong>
+不可。此句定“礼之质”，不定“礼之数”。<strong>质不可无，数不可废。</strong></p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜一个敬，好多人高兴</strong></p>
+<p>你对爷爷恭恭敬敬，爸爸看见了，心里高兴。
+你对哥哥客客气气，弟弟看见了，心里踏实。
+你对老师认认真真，同学看见了，也学着做。</p>
+<p><strong>你只做了一件事，好多人都受用。这就是“敬一人而千万人悦”。</strong></p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong> 这一章是不是教人“怎么让人高兴”？</p>
+<p><strong>答：</strong>
+不是。此章的“悦”是<strong>结果</strong>，不是<strong>目的</strong>。经文说：敬到了，悦自随。若反过来，为悦而敬，就成了讨好——<strong>讨好一个人，往往得罪一圈人；敬一个位，一圈人都受用。</strong>
+差别在此。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">一 敬 三 悦</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">广要道章第十二　·　所敬者寡，而悦者众</text>
+
+  <text x="380" y="100" text-anchor="middle" font-size="10" letter-spacing="4" fill="#3C6E71">孝　悌　乐　礼　四药</text>
+
+  <!-- 中心 -->
+  <circle cx="380" cy="330" r="42" fill="#F2EBDD" stroke="#994433" stroke-width="1.1"/>
+  <text x="380" y="338" text-anchor="middle" font-size="20" letter-spacing="2" fill="#25211D">敬</text>
+  <text x="380" y="392" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">礼者，敬而已矣</text>
+
+  <!-- 三位 -->
+  <circle cx="170" cy="186" r="32" fill="none" stroke="#3C6E71" stroke-width="1"/>
+  <text x="170" y="193" text-anchor="middle" font-size="14" letter-spacing="2" fill="#25211D">父</text>
+  <circle cx="380" cy="150" r="32" fill="none" stroke="#3C6E71" stroke-width="1"/>
+  <text x="380" y="157" text-anchor="middle" font-size="14" letter-spacing="2" fill="#25211D">兄</text>
+  <circle cx="590" cy="186" r="32" fill="none" stroke="#3C6E71" stroke-width="1"/>
+  <text x="590" y="193" text-anchor="middle" font-size="14" letter-spacing="2" fill="#25211D">君</text>
+
+  <path d="M340,306 L 200,214" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M212,222 L 199,212 L 196,226" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M380,288 L 380,184" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M374,196 L 380,184 L 386,196" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M420,306 L 560,214" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M548,222 L 561,212 L 564,226" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+
+  <text x="170" y="240" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">子悦</text>
+  <text x="380" y="224" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">弟悦</text>
+  <text x="590" y="240" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">臣悦</text>
+
+  <text x="380" y="440" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">敬一人而千万人悦</text>
+
+  <path d="M60,464 L 700,464" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="488" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#25211D">敬的是位，不是权　悦是结果，不是目的</text>
+  <text x="380" y="510" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">为悦而敬，则为谄</text>
+</svg>
+<figcaption>图十二｜一敬三悦，寡以覆众　</figcaption></figure></div></section>
+<section class="chap" id="xj013"><div class="wrap"><h1 id="第十三章-广至德">第十三章　广至德</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>“至德”，是德的极致。此章讲一件极难的事：<strong>怎么不动手，而把一个国教好。</strong></p>
+<p>孔子先否掉一种做法：“非家至而日见之也。”——不是挨家挨户走到，不是天天当面见着。<strong>教化不是巡检。</strong></p>
+<p>然后给正解：教以孝，目的不在“教孝”，在“敬天下之为人父者”；教以悌，在“敬天下之为人兄者”；教以臣，在“敬天下之为人君者”。</p>
+<p><strong>三句的落点都不在“学的人”，在“被敬的位”。</strong>
+这是十二章“敬其父则子悦”的继续：敬的是位，位后的人都受用。</p>
+<p>末引《诗》“恺悌君子，民之父母”，下一断语：“非至德，其孰能顺民如此其大者乎？”——“顺民”，是民自愿顺，不是被顺。</p>
+<p>此章答什么：答“教化如何不着痕迹”。此章立什么：立“教在位上，不在门上”。此章留给后人什么：留下“顺民”二字——治的最高形态是顺，不是服。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“君子之教以孝也，非家至而日见之也。教以孝，所以敬天下之为人父者也；教以悌，所以敬天下之为人兄者也；教以臣，所以敬天下之为人君者也。《诗》云：’恺悌君子，民之父母。’非至德，其孰能顺民如此其大者乎？”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>君子之教以孝</strong>　君子用孝来教。教，教化，非授课。</p>
+<p><strong>非家至而日见之也</strong>　家至，挨家到；日见，天天见面。谓不靠逐户巡察、当面督责。</p>
+<p><strong>所以敬天下之为人父者也</strong>　为（wéi），担任。使天下一切做父亲的人受到敬。<strong>此句的主语仍是“教以孝”。</strong></p>
+<p><strong>教以悌／教以臣</strong>　同例：以悌教，以臣道教。</p>
+<p><strong>恺悌</strong>　恺，和乐；悌（此读tì，通“弟”），易、平易。恺悌，和乐平易。</p>
+<p><strong>民之父母</strong>　民视之如父母。</p>
+<p><strong>非至德，其孰能</strong>　不是至德，还有谁能。</p>
+<p><strong>顺民</strong>　使民顺。顺，是民自顺，不是被压服。<strong>如此其大者</strong>　到这样大的程度。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“君子用孝来教化，不是挨家走到、天天当面督促。以孝教人，是为了让天下一切做父亲的人受到尊敬；以悌教人，是为了让天下一切做兄长的人受到尊敬；以臣道教人，是为了让天下一切做君上的人受到尊敬。《诗》说：’和乐平易的君子，是民之父母。’若不具至德，谁能使人自愿顺从到这个地步？”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章三段，一段否定，两段肯定，一段断语。</p>
+<p><strong>否定：“非家至而日见之也。”</strong>
+此句砍掉的是最费力的一条路——<strong>以为教化就是把人挨个教到、天天盯住。</strong>
+此路不可行，不是因为它不好，是因为它做不完：一家一家走到，走到死也走不完。</p>
+<p><strong>肯定：三“教以”，落点全在“位”。</strong>
+这是此章最要紧的一转。教以孝，不是为了培养孝子，是为了让<strong>“父”这个位在全天下被抬起来</strong>。同理，悌抬“兄”之位，臣道抬“君”之位。</p>
+<p><strong>顺着读便见其妙：</strong>
+一个人学孝，受益的是他自己的父亲；天下人学孝，受益的是天下一切父亲。<strong>教一个人，敬一片位。</strong>
+这与十二章“敬一人而千万人悦”是同一算术，只是此处更大一层：敬的不是一个人，是一个位。</p>
+<p><strong>断语：“非至德，其孰能顺民如此其大者乎？”</strong>
+此句有两层。一层是感叹——这种事非至德做不到。一层是标准——<strong>做到了，标志是“顺民”，不是“服民”。</strong></p>
+<p>顺与服，一字之差。<strong>服是压出来的，顺是自己愿意的。</strong>
+此章说至德的效果是“顺”，正是把治的及格线，从“听话”抬到“愿意”。</p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“言君子之教，不家至而日见之，但以孝道教人，则天下之为人父者皆见敬矣。”玄宗以“但以孝道教人”为手段，以“皆见敬”为效果，最得此章之旨。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“恺，乐也；悌，易也。”郑君以“乐”“易”解恺悌，与《毛传》合。</p>
+<p><strong>【疏】邢昺</strong>：“非家至而日见之者，言非家家皆到、日日见之然后能教也。”邢疏把“家至日见”解为“然后能教”，点明此法之不可行，是。</p>
+<p><strong>【按】</strong>
+三家注皆顺，然皆未说透此章的“位”。<strong>“敬天下之为人父者”——敬的不是“父亲们”，是“父”这个位。</strong>
+位一立，凡是坐上此位者皆受敬；位不立，纵然人人孝顺自己那一个父亲，天下之父仍未受敬。<strong>这就是“教”与“家至”的分别：家至只敬一人，教敬一位。</strong></p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“非家至而日见之”不是“不必接触人”。</strong>
+此句否的是“逐户督责”的方法，不是“不与人来往”。<strong>教化须有样子给人看，只是不必一家一家去查。</strong></p>
+<p><strong>其二，“敬天下之为父者”不是“凡父皆对”。</strong>
+敬的是父之位，不是父之错。<strong>父不义，子当争</strong>（第十五章）。敬位与纠错并行，不冲突。</p>
+<p><strong>其三，“教以臣”不是“教人做顺臣”。</strong>
+此句教的是“臣之道”，其效果是“君之位受敬”。<strong>臣道里有“争”</strong>（第十五章），所以此句不含“唯命是从”。</p>
+<p><strong>其四，“顺民”不是“民无异议”。</strong>
+顺是自愿，异议可以有。<strong>一个社会里人人不说话，不叫顺，叫噤。</strong>
+此章的“顺”，恰恰以“可以争”为前提。</p>
+<p><strong>其五，“至德”不是“道德满分”。</strong>
+此章的“至德”是有指标的：<strong>能不能让人自愿顺。</strong>
+做不到，就不是至德，说得再好听也不是。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>教在位上，不在门上。</strong></p>
+<p>“家至而日见”是把教化做成巡检，一人一人地过；此章把它改成“立位”——<strong>把父、兄、君三个位在全天下抬起来，人自然跟着走。</strong></p>
+<p>这与第九章“其所因者本”同理：<strong>不造，只引。</strong>
+造要一家一家造，引只须把位立好。<strong>位立，人自顺，此之谓至德。</strong></p>
+<p>若与第八章相参：第八章讲“明王以孝治天下”，是自上而下地敬最卑者；此章讲“君子之教以孝”，是把位立起来让天下自顺。<strong>一为下行，一为外立，合起来才是完整的治道。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天不挨家挨户，教化还有可能吗？</strong></p>
+<p>可能，且此章已给了方法：<strong>立位，不立门。</strong>
+今天说“尊师”，不是挨个学校去查，是让“教师”这个位在社会上被认真对待——<strong>待遇、话语、尊严</strong>。位一立，所有教师受用；位不立，喊一万句口号也是空的。</p>
+<p><strong>问：“顺民”与“民意”是一回事吗？</strong></p>
+<p>不全是。顺是“愿意跟随”，民意是“当下的偏好”。<strong>此章的顺，指人心对秩序的接受，不是对某一项政策的赞成票。</strong>
+二者相混，会把“顺”做成“讨好”。</p>
+<p><strong>问：一个父亲确实不配，还要“敬父之位”吗？</strong></p>
+<p>敬位不等于敬人。<strong>位是那个“应当被认真对待的位置”，不是那个人的全部作为。</strong>
+对不配的父亲，敬位的方式恰是<strong>当面纠正</strong>（第十五章），而不是假装他没做错。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《诗经·大雅·泂酌》</strong>：“恺悌君子，民之父母。”——原诗颂君主和乐平易，能养民如子。此章引之，把“父母”从血缘比附，转为“位”的比方。</p>
+<p><strong>《论语·为政》</strong>：“为政以德，譬如北辰，居其所而众星共之。”——正是“不家至而日见”的另一说法：居其位，众自归。</p>
+<p><strong>《孟子·尽心上》</strong>：“善政得民财，善教得民心。”——此章“顺民”二字，即“得民心”之实。</p>
+<p><strong>《礼记·学记》</strong>：“君子如欲化民成俗，其必由学乎。”——同主教化，然《学记》重“学”，此章重“位”，可互参。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“恺悌”之“悌”的读法。</strong>
+此字本作“弟”，读tì，义为“易”（平易），与“孝悌”之“悌”同形异用。注家多混，本书分列。</p>
+<p><strong>二，“教以臣”三字的所指。</strong>
+一说“教人以臣之道”，一说“以臣道教人使知有君”。二义相成，今译从前说。</p>
+<p><strong>三，此章与《春秋》三传“讥世卿”之说的关系。</strong>
+无直接关联，然“敬位”之义可与“重君臣之分”互参。</p>
+<p><strong>四，“顺民如此其大者”的“大”指何。</strong>
+指“顺”的规模，非指“民”之大。谓顺者之众、之深。</p>
+<p><strong>五，此章与第十二章的分界。</strong>
+十二章讲“敬一人而千万人悦”，此章讲“敬一位而天下之父受敬”。<strong>一为横向之广，一为纵向之高。</strong></p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜把位置扶起来</strong></p>
+<p>你见过老师进门，全班站起来吗？那不是怕老师，是把“老师”这个位置扶起来。</p>
+<p>你对爷爷恭恭敬敬，不只是爷爷一个人舒服——别人看见了，也会对自家老人好一点。</p>
+<p><strong>教一个人，好多人受益；把位置扶起来，所有坐这个位置的人都受益。</strong></p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>
+这一章是不是说，不用管具体的人，只要喊口号？</p>
+<p><strong>答：</strong>
+不是。“立位”要落到实处：<strong>待遇、尊严、话语权</strong>——三样缺一，位就是空的。此章反对的是“挨家查”，不是反对“做实”。<strong>挨家查做完也做不完；位立起来，一次做好，长期生效。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">教 在 位 上</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">广至德章第十三　·　非家至而日见之也</text>
+
+  <!-- 左：家至日见 -->
+  <text x="176" y="120" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#7C6D5C">家至而日见之</text>
+  <g>
+    <rect x="106" y="140" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="146" y="140" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="186" y="140" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="226" y="140" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="106" y="182" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="146" y="182" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="186" y="182" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="226" y="182" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+  </g>
+  <path d="M96,136 L136,130 L176,136 L216,130 L266,138" stroke="#B5AA98" stroke-width="0.7" stroke-dasharray="3 3" fill="none"/>
+  <path d="M104,130 L 262,200" stroke="#C0492E" stroke-width="1.3" fill="none"/>
+  <path d="M262,130 L 104,200" stroke="#C0492E" stroke-width="1.3" fill="none"/>
+  <text x="176" y="228" text-anchor="middle" font-size="10" letter-spacing="1" fill="#C0492E">逐户走不完</text>
+
+  <!-- 右：立三 位 -->
+  <text x="556" y="120" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#3C6E71">教以孝悌臣</text>
+  <circle cx="470" cy="170" r="26" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="556" cy="170" r="26" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="642" cy="170" r="26" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="470" y="176" text-anchor="middle" font-size="13" fill="#25211D">父</text>
+  <text x="556" y="176" text-anchor="middle" font-size="13" fill="#25211D">兄</text>
+  <text x="642" y="176" text-anchor="middle" font-size="13" fill="#25211D">君</text>
+
+  <text x="470" y="214" text-anchor="middle" font-size="9.5" fill="#994433">敬</text>
+  <text x="556" y="214" text-anchor="middle" font-size="9.5" fill="#994433">敬</text>
+  <text x="642" y="214" text-anchor="middle" font-size="9.5" fill="#994433">敬</text>
+
+  <path d="M462,226 L462,262 M470,254 L462,264 L454,254" stroke="#B5AA98" stroke-width="0.7" fill="none"/>
+  <path d="M548,226 L548,262 M556,254 L548,264 L540,254" stroke="#B5AA98" stroke-width="0.7" fill="none"/>
+  <path d="M634,226 L634,262 M642,254 L634,264 L626,254" stroke="#B5AA98" stroke-width="0.7" fill="none"/>
+
+  <g fill="#B5AA98">
+    <circle cx="440" cy="286" r="2.5"/><circle cx="456" cy="286" r="2.5"/><circle cx="472" cy="286" r="2.5"/><circle cx="488" cy="286" r="2.5"/><circle cx="504" cy="286" r="2.5"/>
+    <circle cx="526" cy="286" r="2.5"/><circle cx="542" cy="286" r="2.5"/><circle cx="558" cy="286" r="2.5"/><circle cx="574" cy="286" r="2.5"/><circle cx="590" cy="286" r="2.5"/>
+    <circle cx="612" cy="286" r="2.5"/><circle cx="628" cy="286" r="2.5"/><circle cx="644" cy="286" r="2.5"/><circle cx="660" cy="286" r="2.5"/><circle cx="676" cy="286" r="2.5"/>
+  </g>
+  <text x="556" y="312" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">天下之为父兄君者</text>
+
+  <path d="M380,110 L 380,326" stroke="#DCD5C8" stroke-width="0.7" fill="none"/>
+
+  <text x="380" y="366" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">恺悌君子　民之父母</text>
+  <text x="380" y="396" text-anchor="middle" font-size="11.5" letter-spacing="1.5" fill="#25211D">非至德，其孰能顺民如此其大者乎</text>
+
+  <path d="M60,420 L 700,420" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="446" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">教一个人，敬一片位</text>
+  <text x="380" y="470" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">顺，是自愿；服，是压出来</text>
+</svg>
+<figcaption>图十三｜教在位上，不在门上　</figcaption></figure></div></section>
+<section class="chap" id="xj014"><div class="wrap"><h1 id="第十四章-广扬名">第十四章　广扬名</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>“扬名”，是扬名于后世。此章讲“名”，却全不讲求名的法子，只讲一件事：<strong>名是行的影子。</strong></p>
+<p>原文三句对举：“事亲孝，故忠可移于君；事兄弟，故顺可移于长；居家理，故治可移于官。”然后一句收：“是以行成于内，而名立于后世矣。”</p>
+<p><strong>三句句法完全相同：“事X……”“故……可移于Y”</strong>
+——此章讲的是<strong>同构</strong>，不是“换一个对象去爱”。</p>
+<p>这是全书“移孝作忠”的原始出处，也是被读坏最多的一处。说清它，是此章的全部工作。</p>
+<p>此章答什么：答“名从哪儿来”。此章立什么：立“行成于内，名立于后世”。此章留给后人什么：留下一个危险的词——“移”。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“君子之事亲孝，故忠可移于君；事兄弟，故顺可移于长；居家理，故治可移于官。是以行成于内，而名立于后世矣。”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>事亲孝</strong>　事亲而孝。<strong>忠</strong>　尽心于君。<strong>移</strong>　移用、移置。<strong>此字的要害：移的不是情，是法。</strong></p>
+<p><strong>事兄弟</strong>　事兄而悌（弟，通悌）。<strong>顺</strong>　顺从。<strong>长</strong>　长辈、上官。</p>
+<p><strong>居家理</strong>　治家有条理。理，治。<strong>治</strong>　治理之才。<strong>官</strong>　公职。</p>
+<p><strong>行成于内</strong>　行，德行、行事。内，家内。谓德行在家里先做成。</p>
+<p><strong>名立于后世</strong>　名，名声。立于后世，能立于后世而不倒。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“君子的居家事亲能孝，所以那份忠可以移用到君上；事兄能悌，所以那份顺可以移用到长辈；治家能理，所以那份治才可以移用到公职。所以德行在家里先做成，名声便能在后世立住。”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章主体只是一组三对，加一句断语。</p>
+<p><strong>三对是“同构”。</strong>
+孝—忠、悌—顺、理—治，三对都是同一个道理，换一个对象。<strong>注意经文用的是“可移”，不是“当移”</strong>——可移，是“这个法子在这里是通的”，不是“你必须把对父的心挪给君”。</p>
+<p><strong>这一点须说得极清楚：</strong>
+对父亲的那份情，不能挪给君；对父亲的那份<strong>做法</strong>（敬、顺、不欺、在其位而尽其分），可以挪到君那里。<strong>情不可移，法可移。</strong></p>
+<p><strong>断语是“次第”。</strong>
+“行成于内”在前，“名立于后世”在后。此章把名的位置钉死：<strong>名不是挣来的，是行为长出来的。</strong>
+先有行，后有影。</p>
+<p>这也解释了此章为何叫“广扬名”却不说“如何扬名”——<strong>它把“求名”这条路直接掐了。</strong>
+你想要名，先回家把日子过正；家里那一摊正了，名自然跟出来。</p>
+<p><strong>“后世”二字亦重。</strong>
+不是当世之名，是身后之名。<strong>当世之名可由人给，后世之名只能由事给。</strong>
+此章选后者。</p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“君子之事亲孝，故忠可移于君者，言移事父之孝心事君则为忠也。”玄宗说“移事父之孝心”，已把“心”移过去，是后世的读法。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“居家理，谓治家有理也。”郑君解“理”为“治”，是。</p>
+<p><strong>【疏】邢昺</strong>：“言君子以孝事亲，故忠可移于君也。”邢疏顺玄宗，亦言“孝心”。</p>
+<p><strong>【按】</strong>
+玄宗、邢昺皆解“移”为“移心”，此读影响千余年，然有弊。<strong>移心之说，把“忠”变成了“对父之情的转赠”，于是“君”被安放在“父”的位置上——这就是“君父同体”说的来路。</strong>
+本书取“移法”不取“移心”：<strong>同构者，法也；异者，人也。</strong>
+第五章“兼之者父也”已把君父划开，此处正须接住那条线。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，此章不是“忠君义务”的条文。</strong>
+三句的条件都在前半：<strong>“事亲孝”才“忠可移”，“居家理”才“治可移”。</strong>
+前提不成立，后半句就落空。<strong>此章先要求你把家治好，才谈得上把才具移出去；它不是“无条件忠君”。</strong></p>
+<p><strong>其二，“移”是“可”，不是“必”。</strong>
+“可移”是能力判断，不是义务。<strong>能移而不移，是选择；不能移而硬移，是冒充。</strong>
+此章不给“必须”二字。</p>
+<p><strong>其三，“名立于后世”不是“求名”。</strong>
+此章的次序不可倒：行在内，名在外；行在先，名在后。<strong>倒过来，就是拿名去换行，此章所不许。</strong></p>
+<p><strong>其四，“居家理”三字须重。</strong>
+后世常把此章读成“孝即忠”，只取第一句。<strong>其实三句里第三句最实：能把一个家治得有条理，才谈得上治事。</strong>
+治家之才，是可迁移的真本事。</p>
+<p><strong>其五，此章与第十五章是一体。</strong>
+若君不义，“忠”如何移？第十五章答：<strong>当不义则争。</strong>
+此章的“可移”里，本就含着“争”的余地——<strong>不移其谬，只移其法。</strong></p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>情不可移，法可移；行在内，名在外。</strong></p>
+<p>三对同构，讲的是“一套做法可以换对象用”。<strong>孝的做法是“敬、顺、不欺、尽分”，这套做法对君、对长、对公职，都能用。</strong>
+而对父的那份具体的情，只能给父。</p>
+<p>这就是此章与“君父同体”说的分界：<strong>同的是法，不同的是人。</strong>
+法同，故可移；人异，故不可代。</p>
+<p>“行成于内，名立于后世”——此句把名的因果钉住。<strong>名不是目的，是痕迹。</strong>
+人要的是行，名是行的余温。</p>
+<p>若与第十二章相参：十二章讲“敬一人而千万人悦”，此章讲“行成于内而名立于后世”。<strong>一为向外扩散，一为向后留痕。</strong>
+两者都不是“求”，都是“自然到”。</p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天还说“移孝作忠”吗？</strong></p>
+<p>说“移法”，不说“移心”。<strong>职场上可移的是：敬（尊重职责）、顺（守程序）、不欺（不糊弄）、尽分（把该做的做到）。</strong>
+不可移的是：把对父母的服从，直接搬到对上级的服从——<strong>那不是忠，那是没长大。</strong></p>
+<p><strong>问：“名立于后世”是不是太远，跟我没关系？</strong></p>
+<p>此章的名，不指大名。<strong>一个班组里，谁的事靠得住，三个月就有名；一个家里，谁说话算数，一年就有名。</strong>
+此章的“后世”是极言其久，不是只讲史书。</p>
+<p><strong>问：家里一团乱，还能有事业吗？</strong></p>
+<p>此章的次序说：<strong>“居家理”才“治可移于官”。</strong>
+家里乱，不是不能工作，是<strong>那套“治”的本事还没练出来</strong>。练法只有一条：先把一摊小事理出条理来。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《论语·学而》</strong>：“孝弟也者，其为仁之本与。”——此章“可移”之说，本于此。</p>
+<p><strong>《孟子·离娄上》</strong>：“不失其身而能事其亲者，吾闻之矣。”——身与亲并举，与此章“行成于内”同旨。</p>
+<p><strong>《礼记·祭义》</strong>：“居处不庄，非孝也；事君不忠，非孝也。”——正是“移法”之说的先声，可为此章注脚。</p>
+<p><strong>《荀子·君道》</strong>：“请问为国？曰：闻修身，未尝闻为国也。”——修身在家，为国在官，与此章次序合。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“移”字是“移情”还是“移法”。</strong>
+汉唐注家多作“移心”，宋以后亦有作“移事”者。本书取“移法”，理由见“注家”按语。</p>
+<p><strong>二，“事兄弟”的“弟”字。</strong>
+今文作“弟”，读悌；古文本或作“悌”。义同。</p>
+<p><strong>三，“长”的所指。</strong>
+一说长辈，一说上官。二义皆通，此章兼之。</p>
+<p><strong>四，“名立于后世”是否过重。</strong>
+一说“后世”当作“身没之后”，一说泛指“长久”。本书取“长久”，然存“身后”一义。</p>
+<p><strong>五，此章与《大戴礼记·曾子本孝》的关系。</strong>
+彼篇言“孝子之事亲也，尽力而无怨”，与此章“行成于内”相发明。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜影子</strong></p>
+<p>你站直了，影子就直；你歪着，影子就歪。<strong>名声就是影子，人是那个站着的。</strong></p>
+<p>在家里把事做好——对爸妈有礼，对哥姐有让，自己的东西收得整齐——这三样做好了，你在学校、在外面，别人也信得过你。</p>
+<p><strong>先做人，名自己会跟来。</strong></p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong> 这一章是说，对父母好，就能对老板好？</p>
+<p><strong>答：</strong>
+对一半。可移的是<strong>做法</strong>：敬、顺、不欺、尽分。不可移的是<strong>感情</strong>：对父母的心，挪不到老板身上，挪了就是假。<strong>同的是法，人不一样。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">三 对 同 构</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">广扬名章第十四　·　行成于内，而名立于后世</text>
+
+  <text x="196" y="112" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#3C6E71">内　行</text>
+  <text x="540" y="112" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#994433">外　移</text>
+  <path d="M368,96 L 368,392" stroke="#DCD5C8" stroke-width="0.7" fill="none"/>
+
+  <text x="196" y="152" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">事亲孝</text>
+  <text x="540" y="152" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">忠可移于君</text>
+  
+  <path d="M252,146 L 466,146 M458,141 L468,146 L458,151" stroke="#B98A2E" stroke-width="0.8" fill="none"/>
+
+  <text x="196" y="206" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">事兄弟</text>
+  <text x="540" y="206" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">顺可移于长</text>
+  
+  <path d="M252,200 L 466,200 M458,195 L468,200 L458,205" stroke="#B98A2E" stroke-width="0.8" fill="none"/>
+
+  <text x="196" y="260" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">居家理</text>
+  <text x="540" y="260" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">治可移于官</text>
+  
+  <path d="M252,254 L 466,254 M458,249 L468,254 L458,259" stroke="#B98A2E" stroke-width="0.8" fill="none"/>
+
+  <text x="368" y="298" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">同的是法</text>
+  <text x="368" y="318" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">异的是人</text>
+
+  <text x="380" y="366" text-anchor="middle" font-size="12.5" letter-spacing="3" fill="#25211D">行 成 于 内　名 立 于 后 世</text>
+
+  <path d="M60,392 L 700,392" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="418" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">名是影子　人是站着的那个</text>
+  <text x="380" y="442" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">情不可移　法可移</text>
+
+  <text x="380" y="482" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#994433">行在先，名在后；倒过来，即以名换行</text>
+</svg>
+<figcaption>图十四｜三对同构，行内名外　</figcaption></figure></div></section>
+<section class="chap" id="xj015"><div class="wrap"><h1 id="第十五章-谏诤">第十五章　谏诤</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>此章是全书的门。前面十四章讲“孝怎么尽”，此章第一次问：<strong>父母错了呢？</strong></p>
+<p>曾子问得很小心：“敢问子从父之令，可谓孝乎？”——儿子照父亲的话做，算孝吗？</p>
+<p>孔子的反应，全书仅此一次：“是何言与，是何言与！”——<strong>这是什么话，这是什么话！</strong>
+连着说两遍。老夫子失态了。</p>
+<p>然后一句定案：“故当不义，则子不可以不争于父，臣不可以不争于君；故当不义则争之。从父之令，又焉得为孝乎！”</p>
+<p><strong>这是《孝经》里唯一一句直接推翻“服从即孝”的话。</strong>
+有这一句，前十四章的全部“顺”，才不至于变成顺民术。</p>
+<p>此章答什么：答“孝有没有边界”。此章立什么：立“当不义则争”。此章留给后人什么：留下五级“争臣”之数——一套制度性的反对。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】曾子曰：“若夫慈爱恭敬，安亲扬名，则闻命矣。敢问子从父之令，可谓孝乎？”</p>
+<p>【经】子曰：“是何言与，是何言与！昔者天子有争臣七人，虽无道，不失其天下；诸侯有争臣五人，虽无道，不失其国；大夫有争臣三人，虽无道，不失其家；士有争友，则身不离于令名；父有争子，则身不陷于不义。故当不义，则子不可以不争于父，臣不可以不争于君；故当不义则争之。从父之令，又焉得为孝乎！”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>若夫</strong>　至于、说到。<strong>闻命矣</strong>　已经听您讲过了。</p>
+<p><strong>从父之令</strong>　照父亲的命令做。</p>
+<p><strong>是何言与</strong>　与，同“欤”。这是什么话。连言两遍，极言其非。</p>
+<p><strong>争臣</strong>　争，读zhèng，诤谏、力争。争臣，敢直言谏诤之臣。</p>
+<p><strong>虽无道</strong>　纵然君上无道。<strong>不失其天下</strong>　不至于失掉天下。</p>
+<p><strong>令名</strong>　美名。<strong>身不离于令名</strong>　自身不至于毁掉美名。</p>
+<p><strong>不陷于不义</strong>　使父亲不至于陷进不义里去。</p>
+<p><strong>当不义</strong>　当，读dàng，面临、碰上。碰上不义之事。<strong>（非“应当”之义，此读极要紧。）</strong></p>
+<p><strong>则争之</strong>　就要争。争，不是吵，是力争、谏。</p>
+<p><strong>又焉得为孝乎</strong>　又怎么算得上孝。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>曾子说：“至于慈爱、恭敬、安亲、扬名这些，已经听您讲过了。请问儿子照父亲的话去做，可以算孝吗？”</p>
+<p>孔子说：“这是什么话，这是什么话！从前天子有七个敢谏的臣子，纵然天子无道，也不至于失掉天下；诸侯有五个敢谏的臣子，纵然无道，也不至于失掉封国；大夫有三个敢谏的家臣，纵然无道，也不至于失掉采邑；士有敢谏的朋友，自身就不至于毁掉美名；父亲有敢谏的儿子，自身就不至于陷进不义。所以碰上不义的事，做儿子的不可以不向父亲争，做臣子的不可以不向君上争；碰上不义，就要争。照父亲的话做，又怎么算得上孝？”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章两截，前一截是问，后一截是答；答里又分三层。</p>
+<p><strong>第一层，两个“是何言与”。</strong>
+孔子极少这样。两遍连说，是因为这一问踩到了要害：<strong>若“从父之令”就是孝，那孝就成了服从，而服从是不问对错的。</strong>
+一问一答之间，全书的分水岭立起来了。</p>
+<p><strong>第二层，五级“争”。</strong>
+七人、五人、三人、争友、争子。<strong>这五个数目，是全书最像制度的一句话。</strong></p>
+<p>请注意它的写法：不是“君要明”，是“<strong>虽无道</strong>”。<strong>假定最坏的情况：君上就是无道，怎么办？答案是有人敢争，就还能保住。</strong>
+这是把国家的安全，押在“有反对的声音”上，不押在“有个好皇帝”上。<strong>两千五百年前，这是极冷静的制度思维。</strong></p>
+<p>数目递减也有意思：天下七人、国五人、家三人、士一友、父一子。<strong>位越高，需要的反对者越多。</strong>
+权力越大，越须有人拦。</p>
+<p><strong>第三层，一句定案：“从父之令，又焉得为孝乎！”</strong>
+此句把前十四章的“顺”全部限定：<strong>顺是顺其正当，不是顺其一切。</strong>
+父令合义，从之；父令不义，争之。<strong>不争，才是不孝。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“争，谓谏也。……从父之令，焉得为孝乎？言不当从也。”玄宗直说“不当从”，最明。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“争臣，谏诤之臣也。”郑君以“谏诤”解“争”，与玄宗同。</p>
+<p><strong>【疏】邢昺</strong>：“言从父之令，是不义也，何得为孝乎？”邢疏把“从令”直接判为“不义”，说得极硬。</p>
+<p><strong>【按】</strong>
+三家注皆无异议，此处不驳。要补一句：<strong>此章的“争”，与后世的“愚忠”“愚孝”正相反。</strong>
+后世把“孝”做成“无条件的顺”，把“忠”做成“无条件的从”，都是拿前十四章压第十五章。<strong>此章一出，前十四章的“顺”就有了边界；无此章，“孝”即成“顺民术”。</strong>
+这是读《孝经》必须先立的一根桩。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“争”不是“顶撞”。</strong>
+争是谏、是力争、是把道理摆出来。<strong>语气可以柔，立场必须硬。</strong>
+顶撞是争口气，争是争这件事。</p>
+<p><strong>其二，“当不义”的“当”是“碰上”，不是“应当”。</strong>
+碰上不义才争；不义未明，不必先争。<strong>这一字之差，决定了“争”是应事而起，不是时时对抗。</strong></p>
+<p><strong>其三，“不义”要有可判的标准。</strong>
+此章不给你一张清单。可用的标准在全书：<strong>义者，宜也</strong>——合于位、合于分、合于序。<strong>父要你做的是“以私害公”“以曲害直”，即为不义。</strong></p>
+<p><strong>其四，“争”有次第，不是一次不成即翻脸。</strong>
+《礼记·内则》说：“子之事亲也，三谏而不听，则号泣而随之。”——<strong>先谏，再三，然后以情动之。</strong>
+此章不废这个次第：<strong>争是过程，不是姿态。</strong></p>
+<p><strong>其五，“争”的极限须说清。</strong>
+此章未言“不从”之后如何。本书补一句：<strong>争而不从，守其不助恶；不助，即是守。</strong>
+不助恶，不等于断绝；断绝亦非此章所许。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>顺有边界，边界叫“义”。</strong></p>
+<p>前十四章讲“顺”，此章讲“不顺”。二者不是矛盾，是<strong>同一件事的两面</strong>：顺其义，不顺其不义。<strong>没有此章，顺就是服从；有了此章，顺才是孝。</strong></p>
+<p>再看那五级“争臣”。此章最深的一层不在“子当争父”，在“<strong>虽无道，不失其天下</strong>”。这句话的意思是：<strong>一个系统的安全，不靠掌权者的德，靠系统里有没有人敢说不。</strong>
+德不可恃，制可恃。</p>
+<p>这与第八章“以孝治天下”合起来看，才是完整的：<strong>治要顺，顺要有拦。</strong>
+顺而无拦，是谄；拦而无顺，是乱。<strong>《孝经》要的是“顺而有拦”。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：“从父之令，焉得为孝”——今天怎么用？</strong></p>
+<p>三条：<strong>父令合义，从；父令不义，争；争而不从，不助。</strong>
+顺序不可乱。<strong>先争，不先断；争而不断，亦不助恶。</strong></p>
+<p><strong>问：“虽无道，不失其天下”，今天还有什么可说？</strong></p>
+<p>说制度。<strong>一个组织能不能扛住一个坏领导，看它有没有“七个敢说话的人”。</strong>
+没有，再好的制度也是纸；有，最坏也不至于全塌。<strong>此章把“反对”写成了保命装置，不是道德点缀。</strong></p>
+<p><strong>问：下级争上级，是不是不忠？</strong></p>
+<p>此章正相反：<strong>不争才是不忠。</strong>
+“忠”在此章的定义里，包含“当不义则争”。<strong>只顺从、不纠正，是把上级往坑里推。</strong></p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《礼记·内则》</strong>：“子之事亲也，三谏而不听，则号泣而随之。”——此章的“争”之法度，此为最详。</p>
+<p><strong>《论语·颜渊》</strong>：“忠告而善道之，不可则止，毋自辱焉。”——争有法度，不可则止，与此章互补。</p>
+<p><strong>《孟子·万章上》</strong>：“不孝有三，无后为大。”——孟子另有“不孝”之目，与此章“不争”为不孝，可并观：<strong>不孝不止一义。</strong></p>
+<p><strong>《荀子·臣道》</strong>：“从命而不利君，谓之谄；逆命而利君，谓之忠。”——此章“争”的定义，荀子说得最直。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，争臣之数“七、五、三”。</strong>
+今文作七、五、三；《白虎通》引作“三、五、七”倒序；一说天子当有“争臣七人”本于《尚书大传》。本书从今文，然标异。</p>
+<p><strong>二，“士有争友”一句的位置。</strong>
+此句与“父有争子”并列，皆无“虽无道”三字，句法稍变。或疑“争友”句为后人所增，本书存之。</p>
+<p><strong>三，“当不义”之“当”的读法。</strong>
+一读平声“应当”，一读去声“碰上”。本书取去声，因“则争之”重复出现，显系“碰上”之义。</p>
+<p><strong>四，此章是否孔子语。</strong>
+曾子问、孔子答，与他章同例。然“是何言与”连言之文，不见于他书，或为记事者所增色泽。</p>
+<p><strong>五，“从父之令”是否包括“从君之令”。</strong>
+此章以父子起，以君臣结，二者同例。<strong>君令不义，臣亦当争。</strong></p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜该说“不对”的时候</strong></p>
+<p>爸爸让你把同学的作业抄来交——这件事不对。你要说：“爸，这个我不做。”</p>
+<p>说的时候要有礼貌，但话要说完。<strong>听话是好事，可听话不等于什么都照做。</strong></p>
+<p><strong>真正的孝，是当爸爸妈妈要走错路的时候，你敢拉他们一把。</strong></p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong> 跟父母、跟上级顶，不就是不孝不忠吗？</p>
+<p><strong>答：</strong>
+此章把这话反过来判：<strong>“从父之令，又焉得为孝乎！”</strong>
+不争，才是不孝。<strong>争不是顶撞，是把道理摆出来；先谏，再三，然后以情动之。</strong>
+只顺不争，是把对方往坑里推。</p>
+<p><strong>问：</strong> 那“顺”还算不算美德？</p>
+<p><strong>答：</strong>
+算，但有边界。<strong>顺其义，不顺其不义。</strong>
+此章不是取消“顺”，是给“顺”装上闸门。<strong>没有闸门的顺，是谄。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">争 之 闸 门</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">谏诤章第十五　·　当不义则争之</text>
+
+  <!-- 五级 -->
+  <text x="150" y="112" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">其位</text>
+  <text x="262" y="112" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">争者</text>
+  <text x="404" y="112" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">虽无道</text>
+
+  <text x="150" y="140" text-anchor="middle" font-size="11" fill="#25211D">天子</text>
+  <text x="262" y="140" text-anchor="middle" font-size="11" fill="#994433">七人</text>
+  <text x="404" y="140" text-anchor="middle" font-size="11" fill="#3C6E71">不失其天下</text>
+
+  <text x="150" y="166" text-anchor="middle" font-size="11" fill="#25211D">诸侯</text>
+  <text x="262" y="166" text-anchor="middle" font-size="11" fill="#994433">五人</text>
+  <text x="404" y="166" text-anchor="middle" font-size="11" fill="#3C6E71">不失其国</text>
+
+  <text x="150" y="192" text-anchor="middle" font-size="11" fill="#25211D">大夫</text>
+  <text x="262" y="192" text-anchor="middle" font-size="11" fill="#994433">三人</text>
+  <text x="404" y="192" text-anchor="middle" font-size="11" fill="#3C6E71">不失其家</text>
+
+  <text x="150" y="218" text-anchor="middle" font-size="11" fill="#25211D">士</text>
+  <text x="262" y="218" text-anchor="middle" font-size="11" fill="#994433">争友</text>
+  <text x="404" y="218" text-anchor="middle" font-size="11" fill="#3C6E71">不离于令名</text>
+
+  <text x="150" y="244" text-anchor="middle" font-size="11" fill="#25211D">父</text>
+  <text x="262" y="244" text-anchor="middle" font-size="11" fill="#994433">争子</text>
+  <text x="404" y="244" text-anchor="middle" font-size="11" fill="#3C6E71">不陷于不义</text>
+
+  <path d="M96,262 L 470,262" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <!-- 闸门 -->
+  <path d="M556,152 L 556,330 M676,152 L 676,330" stroke="#25211D" stroke-width="1.4" fill="none"/>
+  <path d="M540,152 L 692,152" stroke="#25211D" stroke-width="1.6" fill="none"/>
+  <text x="616" y="140" text-anchor="middle" font-size="12" letter-spacing="4" fill="#994433">义</text>
+  <text x="616" y="176" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C6D5C">合于位 · 合于分 · 合于序</text>
+  <rect x="566" y="204" width="100" height="72" fill="#F2EBDD" stroke="#994433" stroke-width="1.1"/>
+  <text x="616" y="236" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#25211D">不义</text>
+  <text x="616" y="258" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#994433">闸 落</text>
+
+  <path d="M492,240 L 548,240 M540,234 L 552,240 L540,246" stroke="#3C6E71" stroke-width="1" fill="none"/>
+  <text x="486" y="244" text-anchor="end" font-size="11" letter-spacing="2" fill="#3C6E71">顺</text>
+
+  <path d="M558,302 Q 572,330 626,340" stroke="#C0492E" stroke-width="1" fill="none"/>
+  <path d="M616,332 L 628,340 L 617,344" stroke="#C0492E" stroke-width="1" fill="none"/>
+  <text x="646" y="350" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">争</text>
+
+  <text x="380" y="352" text-anchor="middle" font-size="13" letter-spacing="3" fill="#C0492E">是 何 言 与　是 何 言 与</text>
+  <text x="380" y="382" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#25211D">从父之令，又焉得为孝乎</text>
+
+  <path d="M60,406 L 700,406" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="432" text-anchor="middle" font-size="11" letter-spacing="2" fill="#25211D">顺其义，不顺其不义</text>
+  <text x="380" y="456" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">顺而无拦是谄　拦而无顺是乱</text>
+  <text x="380" y="486" text-anchor="middle" font-size="10" letter-spacing="2" fill="#994433">位越高，越须有人拦</text>
+</svg>
+<figcaption>图十五｜争之闸门，虽无道而不失　</figcaption></figure></div></section>
+<section class="chap" id="xj016"><div class="wrap"><h1 id="第十六章-感应">第十六章　感应</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>“感应”，是此章最易被读坏的一个词。今人多读成“善有善报”——你孝，天就赏你。</p>
+<p>此章原文说的不是这个。它说的是：<strong>事父孝，故事天明；事母孝，故事地察。</strong></p>
+<p>注意两个动词：“明”与“察”。<strong>明是照见，察是看清。</strong>
+天地给人的回应，不是赏赐，是<strong>照见</strong>——你怎样待父，天就怎样照你；你怎样待母，地就怎样看你。<strong>这不是交易，是相照。</strong></p>
+<p>此章后半一转，落到极硬的一句：“<strong>故虽天子，必有尊也，言有父也。</strong>”——天子再高，头上还有父亲。<strong>这是对权力的一道限制，写在孝经里，不是写在谏书里。</strong></p>
+<p>此章答什么：答“孝与天地如何相通”。此章立什么：立“天子之上有父”。此章留给后人什么：留下“无思不服”四字——不服，是不用人去想就服。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“昔者明王事父孝，故事天明；事母孝，故事地察；长幼顺，故上下治。天地明察，神明彰矣。故虽天子，必有尊也，言有父也；必有先也，言有兄也。宗庙致敬，不忘亲也；修身慎行，恐辱先也。宗庙致敬，鬼神著矣。孝悌之至，通于神明，光于四海，无所不通。《诗》云：‘自西自东，自南自北，无思不服。’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>明王</strong>　明德之王。<strong>事天明</strong>　事天而天“明”。明，照见、明察。</p>
+<p><strong>事地察</strong>　事地而地“察”。察，审察、看清。</p>
+<p><strong>长幼顺</strong>　长幼有序。<strong>上下治</strong>　上下得治。</p>
+<p><strong>天地明察</strong>　天地都明察。<strong>神明彰矣</strong>　神明显明。彰，显。</p>
+<p><strong>必有尊也，言有父也</strong>　必有比他更尊的，说的是他有父亲。<strong>此句主语是天子。</strong></p>
+<p><strong>必有先也，言有兄也</strong>　必有比他更先的（年长的），说的是他有兄长。</p>
+<p><strong>宗庙致敬</strong>　在宗庙里尽敬。<strong>不忘亲</strong>　不忘所自出。</p>
+<p><strong>修身慎行</strong>　修养自身，谨慎行事。<strong>恐辱先也</strong>　怕辱没先人。</p>
+<p><strong>鬼神著矣</strong>　鬼神显应。著，显著。</p>
+<p><strong>孝悌之至</strong>　孝悌到了极处。<strong>通于神明</strong>　与神明相通。</p>
+<p><strong>光于四海</strong>　光照四海。光，照耀。<strong>无所不通</strong>　没有一处不通。</p>
+<p><strong>无思不服</strong>　不用去想就服。思，思虑、计较。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“从前明王事父尽孝，所以事天而天照见；事母尽孝，所以事地而地审察；长幼有序，所以上下得治。天地都明察，神明便显明了。所以纵然是天子，也必有比他更尊的——说的是他有父亲；也必有比他更先的——说的是他有兄长。在宗庙里尽敬，是不忘所自出；修身慎行，是怕辱没先人。宗庙尽敬，鬼神便显应了。孝悌到了极处，通于神明，光照四海，没有一处不通。《诗》说：‘自西自东，自南自北，没有人不用想就归服。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章三段：一讲感应之形，二讲天子之限，三讲感应之极。</p>
+<p><strong>第一段，“明”与“察”。</strong>
+事父则天明，事母则地察，长幼顺则上下治。<strong>三句是一个格式：人以何种态度待其亲，相应的那一层就以何种方式回应。</strong>
+天的回应是“明”，地的回应是“察”，人的回应是“治”。</p>
+<p><strong>这三个词都不是“赏”。</strong>
+明是照见，察是看清，治是理顺。<strong>天地不给你东西，天地给你“看见”。</strong>
+这是《孝经》的感应观：<strong>不是报应，是相应。</strong></p>
+<p><strong>第二段，“必有尊”“必有先”。</strong>
+这是全章最硬的两句。天子，人间之极；此章说，他头上还有父，还有兄。<strong>极上还有一层，故“极”不成立。</strong></p>
+<p>孔子的说法极巧：不说“天子应当谦逊”，而说“天子必有尊，言有父也”——<strong>用事实限制，不用道德劝告。</strong>
+你有父亲，这是事实；事实比劝告硬。</p>
+<p><strong>第三段，一路推到“无思不服”。</strong>
+宗庙致敬、修身慎行、恐辱先——三样都是“不忘所自出”。<strong>不忘所自出，则鬼神著；孝悌之至，则四海通。</strong>
+末引《诗》，把“服”定义得极准：<strong>无思，是不用想、不用算、不用权衡。</strong>
+要权衡才服，那是交易；不用权衡就服，那才是感应。</p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“事父孝，故事天明者，言事父以孝，则事天之道明也。”玄宗以“事天之道明”解“天明”，把“明”落在“道”上，是。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“明，谓明察也。”郑君以“明察”并言，与下句“地察”对，最得。</p>
+<p><strong>【疏】邢昺</strong>：“言虽天子之尊，必有所尊，谓有父也。”邢疏把“必有尊”解为“必有所尊”，义正。</p>
+<p><strong>【按】</strong>
+三家注皆通，然有一处须补：<strong>“神明”在此章不是外神。</strong>
+“天地明察，神明彰矣”——神明之“彰”，是天地明察之后<strong>显出来的那个“明”</strong>。<strong>神明不是来赏善罚恶的第三者，是这份相应本身的光。</strong>
+若把神明读成外来的审判者，此章立刻变成报应论；读成“相应之显”，此章才是感应。</p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“感应”不是“善有善报”的许诺。</strong>
+此章不说“孝则得福”。它说“事父孝则天明”——<strong>你孝，天照见你。</strong>
+照见不等于奖赏，也可能只是看清。<strong>此章给的是“被看见”，不是“得好处”。</strong></p>
+<p><strong>其二，“虽天子必有尊”是限制，不是谦辞。</strong>
+此句若读成“天子也要谦虚”，就轻了。<strong>它说的是：天子之上有父，故天子的权力不是无顶的。</strong>
+这与第十一章“无上”恰成一对：<strong>要君者无上，而天子自有其“上”。</strong></p>
+<p><strong>其三，“恐辱先也”不是恐吓。</strong>
+这是孝的动机里最冷的一条：<strong>你做的每件事，都记在先人的名下。</strong>
+不是怕鬼，是怕名。<strong>这一条极现实：人可以为己忍，却难为先人忍。</strong></p>
+<p><strong>其四，“无思不服”不是“无人敢不服”。</strong>
+无思，是不用想。<strong>压出来的服，人人都在想；不用想的服，才是感应。</strong>
+此句是标准，不是战绩。</p>
+<p><strong>其五，“通于神明”不可做实。</strong>
+不可读成“与神沟通”“得神示”。此章的“通”，是“相应无隔”——<strong>人的至诚与天地的明察之间，没有隔阂。</strong>
+说得再实，即成巫祝。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>天人之间不是交易，是相照。</strong></p>
+<p>事父孝则天明，事母孝则地察——<strong>这两个“则”，不是“于是给你”，是“于是照见你”。</strong>
+人做事的深浅，天地看得见；看得见，就是感应。</p>
+<p>由此再看“虽天子必有尊”。<strong>这一句把“相照”落到了人间秩序上：连天子都不是最高，他也要被照。</strong>
+一个不怕被照的权力，才是真无上；而此章说，天子有父，故必被照。</p>
+<p>若与第七章相参：三才章讲“天经、地义、民行”，是把天地降到孝前作证；此章讲“事父孝则天明”，是把人抬到天地之前受照。<strong>一为作证，一为受照，同一回路的两面。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天还谈“感应”吗？</strong></p>
+<p>谈，但换一种谈法：<strong>你怎样对待最亲近的人，世界就怎样看见你。</strong>
+这不是玄谈，是可验证的——<strong>一个人对父母的态度，三个月内一定在他所有关系里显形。</strong>
+此章的“明察”，今天由人来执行。</p>
+<p><strong>问：“虽天子必有尊”——今天谁还有“上”？</strong></p>
+<p>人人都有。<strong>你有父母，就有“上”；你有师长、有前手、有约定，就有“上”。</strong>
+此章的意思不是“找个东西压住你”，是<strong>提醒：没有人是绝对的顶。</strong></p>
+<p><strong>问：“无思不服”是不是太理想？</strong></p>
+<p>是理想，但可作标准用。<strong>衡量一次说服成不成，看对方要不要反复权衡。</strong>
+要权衡，是交易成了；不用权衡，才是道理成了。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《诗经·大雅·文王有声》</strong>：“自西自东，自南自北，无思不服。”——原诗颂文王德化之广。此章引之，把“服”从“归附”转为“心服”。</p>
+<p><strong>《尚书·蔡仲之命》</strong>：“惟忠惟孝，尔乃迈迹自身。”——修身慎行以不辱先，与此章同旨。</p>
+<p><strong>《论语·学而》</strong>：“三年无改于父之道，可谓孝矣。”——与“恐辱先”同一心理机制。</p>
+<p><strong>《礼记·祭义》</strong>：“事死如事生，事亡如事存。”——此章“宗庙致敬”“春秋祭祀”，即此义。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“事天明”“事地察”的“明察”是动词还是形容词。</strong>
+一说“天明”谓“天道明”，一说谓“天察之”。本书取动词“照见”，与下句“察”对。</p>
+<p><strong>二，“神明”所指。</strong>
+一说鬼神，一说“明之至”。本书取后者，理由见“注家”按语。</p>
+<p><strong>三，“必有先也，言有兄也”的“先”。</strong>
+先，年长、在前。一说“先”谓“先祖”，然与下句“有兄”不类。</p>
+<p><strong>四，此章“明王”是否指特定之君。</strong>
+泛指明德之王，不指一人。</p>
+<p><strong>五，此章与第七章的分工。</strong>
+七章言三才之序，此章言三才之感。<strong>一为体，一为用。</strong></p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜天看着呢</strong></p>
+<p>你对爸爸有礼，天看得见；你对妈妈有心，地看得见。</p>
+<p>不是天会奖励你，是<strong>你做的事，都有人看见</strong>。你偷偷做的好事，也是有分量的。</p>
+<p><strong>还有一句要记住：就算你是全班第一，你上面还有爸爸妈妈——你不是最大的那个。</strong></p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong> 这一章是说“孝顺就有好报”吗？</p>
+<p><strong>答：</strong>
+不是。此章说的是“<strong>事父孝，故事天明</strong>”——你孝，天照见你。<strong>照见不等于奖赏。</strong>
+它给的是“被看见”，不是“得好处”。把此章读成报应论，是把感应读成了买卖。</p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">天 地 明 察</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">感应章第十六　·　事父孝，故事天明</text>
+
+  <text x="250" y="112" text-anchor="middle" font-size="12" letter-spacing="1" fill="#25211D">事父孝</text>
+  <text x="250" y="148" text-anchor="middle" font-size="12" letter-spacing="1" fill="#25211D">事母孝</text>
+  <text x="250" y="184" text-anchor="middle" font-size="12" letter-spacing="1" fill="#25211D">长幼顺</text>
+
+  <path d="M318,106 L 442,106 M434,100 L 446,106 L434,112" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M318,142 L 442,142 M434,136 L 446,142 L434,148" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M318,178 L 442,178 M434,172 L 446,178 L434,184" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+
+  <text x="512" y="112" font-size="12" letter-spacing="2" fill="#994433">天明</text>
+  <text x="512" y="148" font-size="12" letter-spacing="2" fill="#3C6E71">地察</text>
+  <text x="512" y="184" font-size="12" letter-spacing="2" fill="#3C6E71">上下治</text>
+
+  <text x="590" y="112" font-size="9.5" fill="#7C6D5C">照见</text>
+  <text x="590" y="148" font-size="9.5" fill="#7C6D5C">看清</text>
+  <text x="590" y="184" font-size="9.5" fill="#7C6D5C">理顺</text>
+
+  <text x="380" y="226" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">天地明察　神明彰矣</text>
+
+  <path d="M60,250 L 700,250" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <rect x="90" y="270" width="580" height="56" fill="#F2EBDD" stroke="#7C6D5C" stroke-width="0.8"/>
+  <text x="380" y="294" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">虽天子，必有尊也，言有父也；必有先也，言有兄也</text>
+  <text x="380" y="316" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#994433">天子之上，还有一层</text>
+
+  <text x="380" y="360" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#25211D">孝悌之至，通于神明，光于四海，无所不通</text>
+
+  <path d="M60,382 L 700,382" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="406" text-anchor="middle" font-size="11" letter-spacing="2" fill="#25211D">自西自东　自南自北　无思不服</text>
+  <text x="380" y="432" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">无思，是不用权衡；要权衡才服，那是交易</text>
+  <text x="380" y="462" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#994433">天人之间不是交易，是相照</text>
+</svg>
+<figcaption>图十六｜天地明察，天子有父　</figcaption></figure></div></section>
+<section class="chap" id="xj017"><div class="wrap"><h1 id="第十七章-事君">第十七章　事君</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>此章只有六句，讲“事上”的全部功课：进思尽忠，退思补过，将顺其美，匡救其恶。</p>
+<p><strong>四件事，两个时段。</strong>
+“进”“退”是位置的两态；“顺”“救”是态度的两面。</p>
+<p>第十五章讲“争”，此章讲“争”的日常形态。<strong>争不是吵一次架，是“匡救其恶”这一件事，长期地做。</strong>
+与此章并列的“将顺其美”，正是“争”的另一半：<strong>该顺的顺，该救的救，两样都做，才叫事上。</strong></p>
+<p>末句“故上下能相亲也”，是效果；引《诗》“心乎爱矣，遐不谓矣，中心藏之，何日忘之”，是全书唯一写“爱君”的地方——<strong>而且这份爱是藏着的，不说出来的。</strong></p>
+<p>此章答什么：答“怎么跟上位者相处”。此章立什么：立“顺美”与“救恶”并用。此章留给后人什么：留下“退思补过”——不在位了，还在补。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“君子之事上也，进思尽忠，退思补过，将顺其美，匡救其恶，故上下能相亲也。《诗》云：‘心乎爱矣，遐不谓矣，中心藏之，何日忘之？’”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>事上</strong>　事奉上位者。上，君、长。</p>
+<p><strong>进</strong>　进身、在位。<strong>尽忠</strong>　竭尽心力。<strong>退</strong>　退居、不在位。<strong>补过</strong>　补其过失。<strong>此“过”指谁之过，历代有争：一说补君之过，一说补己之过。本书取“补君之过”。</strong></p>
+<p><strong>将顺其美</strong>　将，助、行。顺，顺成。助成上位者的美事。<strong>匡救其恶</strong>　匡，纠正；救，止。纠正并止住其恶事。</p>
+<p><strong>上下能相亲</strong>　上与此下能相亲。<strong>相亲，是双向。</strong></p>
+<p><strong>心乎爱矣</strong>　心里爱他。<strong>遐不谓矣</strong>　遐，何。何不告诉他。<strong>中心藏之</strong>　藏在心里。<strong>何日忘之</strong>　哪一天忘得了。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“君子事奉上位者：在位时想的是竭尽心力，退下来时想的是补他的过失；他要做好事，就助成它；他要做坏事，就纠正并止住它。所以上下能够相亲。《诗》说：‘心里爱着他，为什么不说出来？藏在心里，哪一天能忘掉。’”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章四事，可分两组。</p>
+<p><strong>第一组，“进”与“退”。</strong>
+进思尽忠，退思补过。<strong>在位时尽力，不在位时补过。</strong>
+此句把“事上”从“在岗”里解放出来：<strong>你退了，事还没完。</strong></p>
+<p>“补过”二字须重。<strong>补的是“过”，不是“缺”。</strong>
+缺可以等，过必须补。<strong>退下来还惦记着补他的过，这是最难的一种忠——没有权力，也没有名分，只有一份不甘。</strong></p>
+<p><strong>第二组，“顺”与“救”。</strong>
+将顺其美，匡救其恶。<strong>这两句必须成对读。</strong>
+只顺不救，是谄；只救不顺，是怼。<strong>顺其美，救其恶，才是事上之法。</strong></p>
+<p>注意“将”字。“将顺”是将成的顺——<strong>不是 passively
+同意，是帮着把它做成。</strong> 一字之差，从“附和”变成“共成”。</p>
+<p><strong>末句“上下能相亲”。</strong>
+此句是效果，也是标准。<strong>四事做到了，上下才亲；做不到，上下只是上下，不是亲。</strong>
+亲是双向的：上待下以礼，下事上以忠；此章只说下之一半，另一半在第十章“居上不骄”。</p>
+<p><strong>引《诗》最耐寻味。</strong>
+全书写君臣，多是“敬”“顺”“争”，此章忽然出一句“心乎爱矣”。<strong>且是“遐不谓矣”——为什么不说？</strong>
+因为说了就是表功，就是邀宠。<strong>所以“中心藏之”：爱在心里，不说；不说，却“何日忘之”。</strong></p>
+<p>这是全书对“忠”下的最柔的一个定义：<strong>不是服从，是记着。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“进，谓见进用也；退，谓不见用也。”玄宗以“见用”“不见用”解进退，最切。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“补过，补君之过也。”郑君明确为“补君之过”，本书从之。</p>
+<p><strong>【疏】邢昺</strong>：“将，助也。君有美事，则助而成之；君有恶事，则匡正救止之。”邢疏解“将”为“助”，最得。</p>
+<p><strong>【按】</strong>
+三家注皆明。要补一处：<strong>“退思补过”的“补”，后世多解为“补己之过”，此解亦通，然气脉弱。</strong>
+若解为“补己之过”，此章只讲修身；若解为“补君之过”，此章才讲事上。<strong>本书取后者：正因为退了还补，才见“事上”不止于在岗。</strong></p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“尽忠”不是“唯命是从”。</strong>
+此章的“忠”与“匡救其恶”并列。<strong>只从命、不救恶，是谄，不是忠。</strong></p>
+<p><strong>其二，“将顺其美”不是“拍马屁”。</strong>
+顺的是“美”，不是“意”。<strong>判断标准在上位者这件事本身美不美，不在他想不想听。</strong></p>
+<p><strong>其三，“匡救其恶”不是“当众打脸”。</strong>
+匡，是正；救，是止。<strong>方式可以私下，可以婉转，但事必须止住。</strong>
+与第十五章“争”同一法度：先谏，再三，然后以情动之。</p>
+<p><strong>其四，“上下相亲”是双向要求。</strong>
+此章只说下之一半，不可拿来单方面要求下属。<strong>上不亲下，下亦难亲上；第十章“居上不骄”，正是另一半。</strong></p>
+<p><strong>其五，“中心藏之”不是“隐忍不言”。</strong>
+藏的是“爱”，不是“意见”。<strong>意见该说（匡救其恶），爱不必说。</strong>
+两件事须分开，混了就成了“以沉默为忠”。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>忠是“顺其美、救其恶”，不是“从其命”。</strong></p>
+<p>四件事里，两件是“顺”，两件是“补/救”。<strong>此章的结构本身就是答案：忠一半是顺，一半是拦。</strong></p>
+<p>这与第十五章是一副：第十五章讲“当不义则争”，此章讲“争”的日常做法——<strong>不是等到大事才争，是平日里“补过”“救恶”。</strong>
+争是一次性的爆发，救是长期的手艺。</p>
+<p>再看“退思补过”。此句把“事上”的时间轴拉长了：<strong>在岗时尽忠，离岗后补过。</strong>
+一个人对一件事的责任，不因离开而终止。<strong>这是全书对“责任”说得最重的一句，且不在“忠”字上，在“补”字上。</strong></p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天“事上”还是“忠君”吗？</strong></p>
+<p>不是。此章的“上”可以是君，也可以是任何承担职责的人。<strong>四件事今天照样用：在位尽力，离位补漏，助成好事，止住坏事。</strong></p>
+<p><strong>问：“退思补过”——都退了，还管得着吗？</strong></p>
+<p>管得着的是“补”，不是“管”。<strong>递一句话、留一份记录、指一个坑，都是补。</strong>
+此章不要求你回去，只要求你别装作没看见。</p>
+<p><strong>问：“心乎爱矣，遐不谓矣”——爱为什么不说？</strong></p>
+<p>因为此章讲的“爱”不是表白，是记挂。<strong>说了，就成了要回报；不说，才见“何日忘之”。</strong>
+今天也一样：真把一件事放在心上的人，不常提；常提的，多半是提给别处听的。</p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《论语·宪问》</strong>：“勿欺也，而犯之。”——不欺不瞒，而敢犯颜。与此章“匡救其恶”同旨。</p>
+<p><strong>《孝经·谏诤》</strong>（第十五章）：“当不义则争之。”——此章“匡救”，即“争”的日常化。</p>
+<p><strong>《荀子·臣道》</strong>：“从命而利君谓之顺，从命而不利君谓之谄。”——此章“将顺其美”，正是“利君之顺”。</p>
+<p><strong>《诗经·小雅·隰桑》</strong>：“心乎爱矣，遐不谓矣？中心藏之，何日忘之？”——原诗写思念之情。此章引之，把男女之思，移作君臣之记挂。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“补过”补谁之过。</strong>
+郑玄主“补君之过”，宋儒多主“补己之过”。本书取郑说，然两说并存，见“注家”按语。</p>
+<p><strong>二，“将顺”的“将”字。</strong>
+一解“助”，一解“即将”。本书取“助”，与“匡救”对。</p>
+<p><strong>三，“上下能相亲”的“上下”所指。</strong>
+一说君臣，一说泛指上下级。本书兼之。</p>
+<p><strong>四，此章引《诗》的用意。</strong>
+一说美君臣相得，一说戒“爱而不言”。本书取后者，与“匡救”相成。</p>
+<p><strong>五，此章篇幅与位置。</strong>
+此章甚短，紧接“感应”之后、“丧亲”之前，或疑本与第十五章为一组。今文分列，本书从今文。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜四件事</strong></p>
+<p>在位的时候——把力气全用上（尽忠）。
+退下来的时候——把漏的地方补上（补过）。
+他要做好事——帮着他做成（顺其美）。 他要是做坏事——拦住他（救其恶）。</p>
+<p><strong>四件事做到，才叫“会跟人共事”。只顾着听话，不叫忠，叫没长大。</strong></p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong>
+上级的决定我不认同，还说“顺其美”，不是自相矛盾？</p>
+<p><strong>答：</strong>
+不矛盾。顺的是“美”，不是“意”。<strong>美，是这件事本身对不对；意，是他想不想听。</strong>
+对就助成，不对就匡救。<strong>两件都做，才叫事上；只做一件，不是谄就是怼。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">进 思 · 退 思</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">事君章第十七　·　故上下能相亲也</text>
+
+  <rect x="110" y="104" width="200" height="76" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="210" y="132" text-anchor="middle" font-size="13" letter-spacing="4" fill="#25211D">进</text>
+  <text x="210" y="160" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">尽 忠</text>
+
+  <rect x="450" y="104" width="200" height="76" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="550" y="132" text-anchor="middle" font-size="13" letter-spacing="4" fill="#25211D">退</text>
+  <text x="550" y="160" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">补 过</text>
+
+  <text x="380" y="138" text-anchor="middle" font-size="9.5" letter-spacing="3" fill="#7C6D5C">位 之 两 态</text>
+
+  <text x="210" y="204" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#7C6D5C">在位则尽力</text>
+  <text x="550" y="204" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#7C6D5C">离位则补漏</text>
+
+  <path d="M60,222 L 700,222" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <rect x="110" y="244" width="200" height="76" fill="none" stroke="#3C6E71" stroke-width="0.9"/>
+  <text x="210" y="272" text-anchor="middle" font-size="11" letter-spacing="2" fill="#3C6E71">将顺其美</text>
+  <text x="210" y="300" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#7C6D5C">助他做成好事</text>
+
+  <rect x="450" y="244" width="200" height="76" fill="none" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="550" y="272" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">匡救其恶</text>
+  <text x="550" y="300" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#7C6D5C">拦住他做坏事</text>
+
+  <text x="380" y="278" text-anchor="middle" font-size="9.5" letter-spacing="3" fill="#7C6D5C">事 之 两 法</text>
+
+  <path d="M380,330 L 380,356 M374,348 L 380,360 L 386,348" stroke="#B5AA98" stroke-width="0.8" fill="none"/>
+
+  <text x="380" y="382" text-anchor="middle" font-size="12.5" letter-spacing="3" fill="#25211D">上下能相亲</text>
+
+  <path d="M60,400 L 700,400" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="424" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#25211D">心乎爱矣，遐不谓矣；中心藏之，何日忘之</text>
+  <text x="380" y="450" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">意见当说，爱不必说；说了即成邀宠</text>
+  <text x="380" y="478" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#994433">忠一半是顺，一半是拦</text>
+</svg>
+<figcaption>图十七｜进思尽忠，退思补过　</figcaption></figure></div></section>
+<section class="chap" id="xj018"><div class="wrap"><h1 id="第十八章-丧亲">第十八章　丧亲</h1>
+<h2 id="一-本章导读">一　本章导读</h2>
+<p>这是全书的最后一章，也是最长的一章中最后的一章——它把一个“孝子”从生写到死。</p>
+<p>前半写“哀”的真形：哭不偯，礼无容，言不文，服美不安，闻乐不乐，食旨不甘。<strong>六条“不”，全是身体不听使唤。</strong>
+此章写悲，不写“悲之礼”，写“悲之状”。</p>
+<p>中间一段，是全书最冷也最暖的一段：“三日而食，教民无以死伤生，毁不灭性，此圣人之政也。丧不过三年，示民有终也。”——<strong>连悲伤都要给人留一条生路，都要给一个终点。</strong></p>
+<p>后半是六个动作：棺椁衣衾而举之，陈其簠簋而哀戚之，擗踊哭泣而送之，卜其宅兆而安措之，为之宗庙以鬼享之，春秋祭祀以时思之。</p>
+<p>末三句收全书：“生事爱敬，死事哀戚，生民之本尽矣，死生之义备矣，孝子之事亲终矣。”</p>
+<p><strong>全书从“本”起，到“终”结。</strong>
+此章的“终”，不是“完了”，是“有终”——<strong>悲有终点，事有交付。</strong></p>
+<p>此章答什么：答“孝怎么收尾”。此章立什么：立“毁不灭性”与“丧不过三年”。此章留给后人什么：留下全书的闭合句——“本尽、义备、事终”。</p>
+<h2 id="二-经文">二　经文</h2>
+<p>【经】子曰：“孝子之丧亲也，哭不偯，礼无容，言不文，服美不安，闻乐不乐，食旨不甘，此哀戚之情也。三日而食，教民无以死伤生，毁不灭性，此圣人之政也。丧不过三年，示民有终也。为之棺椁衣衾而举之，陈其簠簋而哀戚之；擗踊哭泣，哀以送之；卜其宅兆，而安措之；为之宗庙，以鬼享之；春秋祭祀，以时思之。生事爱敬，死事哀戚，生民之本尽矣，死生之义备矣，孝子之事亲终矣。”</p>
+<h2 id="三-字义与句读">三　字义与句读</h2>
+<p><strong>哭不偯</strong>　偯（yǐ），哭声的余音委曲。哭到不成调，只剩直声。</p>
+<p><strong>礼无容</strong>　不为仪容。谓无心修饰举止。<strong>言不文</strong>　说话不加文饰。<strong>服美不安</strong>　穿华美的衣服心不安。<strong>闻乐不乐</strong>　听到音乐不觉得快乐（下“乐”读lè）。<strong>食旨不甘</strong>　吃美味不觉得香甜。旨，美。</p>
+<p><strong>哀戚之情</strong>　哀伤之情。<strong>情，实也——此六者是悲的真实形状。</strong></p>
+<p><strong>三日而食</strong>　三日之后当进食。<strong>无以死伤生</strong>　不要因死者伤生者。<strong>毁不灭性</strong>　毁，哀毁、消瘦；性，生命之本。可以哀毁，不可灭掉性命。</p>
+<p><strong>圣人之政也</strong>　这是圣人的政令（制度）。<strong>政，制度性的安排，非一时之劝。</strong></p>
+<p><strong>丧不过三年</strong>　居丧不超过三年。<strong>示民有终也</strong>　示人以此事有终。</p>
+<p><strong>棺椁衣衾</strong>　内棺曰棺，外棺曰椁；衣，敛衣；衾，被。<strong>举之</strong>　举而敛之。</p>
+<p><strong>簠簋</strong>　（fǔ
+guǐ）盛黍稷的礼器。<strong>陈其簠簋而哀戚之</strong>　陈设祭器而哀。</p>
+<p><strong>擗踊</strong>　擗（pǐ），捶胸；踊，跳脚。<strong>哀以送之</strong>　以哀送之（送葬）。</p>
+<p><strong>卜其宅兆</strong>　卜，占卜；宅兆，墓地的界域。<strong>安措之</strong>　安放之。措，置。</p>
+<p><strong>为之宗庙，以鬼享之</strong>　立宗庙，以鬼神之礼享之。<strong>春秋祭祀，以时思之</strong>　春秋两祭，按时追思。</p>
+<p><strong>生民之本尽矣</strong>　生民之本，尽于此。<strong>死生之义备矣</strong>　死生之义，具备于此。<strong>孝子之事亲终矣</strong>　孝子事亲之事，到此终结。</p>
+<h2 id="四-今译">四　今译</h2>
+<p>孔子说：“孝子丧亲：哭不成调，举止不为仪容，说话不加文饰，穿华服心不安，听音乐不觉乐，吃美味不觉香——这就是哀伤的真实样子。三天之后要进食，是教人不要因死者而伤生者；可以哀毁，不可灭掉性命——这是圣人的制度。居丧不超过三年，是示人此事有终。为他备棺椁衣衾而收殓，陈设簠簋而哀伤；捶胸跳脚、痛哭而送他；占卜墓地而安放他；为他立宗庙，以鬼神之礼享他；春秋祭祀，按时追思他。生前事之以爱敬，死后事之以哀戚——生民之本，尽于此了；死生之义，备于此了；孝子事亲之事，到此终结了。”</p>
+<h2 id="五-章旨">五　章旨</h2>
+<p>此章四段。</p>
+<p><strong>第一段，“六不”写哀。</strong>
+哭不偯、礼无容、言不文、服美不安、闻乐不乐、食旨不甘。<strong>六条都不是“应该怎样”，是“做不到怎样”。</strong></p>
+<p>此章写悲，写的是<strong>功能失调</strong>：不会哭了（只剩直声），不会修饰了，不会说话了，不会穿了，不会乐了，不会吃了。<strong>这是极准确的观察——真正的悲，不是哭得好看，是整个人失灵。</strong></p>
+<p><strong>第二段，“三日而食”“毁不灭性”“丧不过三年”——给悲立界。</strong>
+这一段是全书最容易被跳过、却最要紧的一段。</p>
+<p><strong>“无以死伤生”</strong>：不许因一个死人，毁掉一个活人。<strong>“毁不灭性”</strong>：可以瘦，可以病，不可以死。<strong>“丧不过三年”</strong>：悲要有终点。</p>
+<p><strong>这三条合起来，是一套“悲的制度”。</strong>
+它承认悲，同时限制悲。<strong>此章不说“节哀”，它直接给规矩——因为道理劝不住悲，规矩能。</strong></p>
+<p><strong>第三段，六个动作。</strong>
+举之（收殓）、哀戚之（陈器）、送之（送葬）、安措之（下葬）、鬼享之（立庙）、时思之（祭祀）。<strong>六个动作，把“死”这件事，拆成了六步可做的事。</strong></p>
+<p><strong>这一步极重要：悲是无形的，事是有形的。</strong>
+人无从下手时，给他六件可做的事，他就有了着落。<strong>《孝经》在此章不说“你要坚强”，它给你一张清单。</strong></p>
+<p><strong>第四段，三句收全书。</strong>
+“生事爱敬，死事哀戚”——八个字，把全书十八章压成一句。<strong>“生民之本尽矣”——第一章的“本”，到此“尽”。</strong>
+“死生之义备矣”——全书讲“义”，到此“备”。<strong>“孝子之事亲终矣”——一个“终”字，既是结束，也是完成。</strong></p>
+<h2 id="六-注家">六　注家</h2>
+<p><strong>【注】唐玄宗</strong>：“偯，哭余声也。……毁不灭性，谓毁瘠不灭性命。”玄宗解“偯”为“哭余声”，解“毁不灭性”为“不灭性命”，皆确。</p>
+<p><strong>【注】郑玄（辑本）</strong>：“三日而食，谓三日之后食也。”郑君以“三日”为“三日之后”，是。</p>
+<p><strong>【疏】邢昺</strong>：“丧不过三年，示民有终者，言孝子之丧，虽至痛，不可过三年。”邢疏点出“虽至痛”三字，最得此句之难。</p>
+<p><strong>【按】</strong>
+三家注皆确。要补一层：<strong>“此圣人之政也”的“政”，是制度，不是劝告。</strong>
+后世读此句，多读成“圣人教我节哀”；其实此章说的是“圣人立了规矩”。<strong>劝告靠自觉，规矩靠执行——此章选后者。</strong>
+这是《孝经》全书中最像“立法”的一处：<strong>它连悲都设了边界，因为不设，人会死给悲看。</strong></p>
+<h2 id="七-分寸与边界">七　分寸与边界</h2>
+<p><strong>其一，“六不”不是“孝的标准”，是“哀的形状”。</strong>
+此章列六条，不是说“做不到就不孝”。<strong>六条是描述，不是要求。</strong>
+后世以此责人“哭得不够”，是误读。</p>
+<p><strong>其二，“三日而食”不是“三天就不许悲”。</strong>
+此句是“下限”，不是“上限”。<strong>三日之后当食，不是三日之后当止哀。</strong></p>
+<p><strong>其三，“毁不灭性”是全书最重要的一条生命底线。</strong>
+此句明确：<strong>孝不许以死相殉。</strong>
+历代有“割股”“庐墓致死”之事，皆与此句相反。<strong>此章早在两千年前就把这条堵了。</strong></p>
+<p><strong>其四，“丧不过三年”是给悲设终点，不是给孝设期限。</strong>
+三年之后，哀仍在，只是不再以“居丧”的方式表达。<strong>此句防的是“以悲为业”。</strong></p>
+<p><strong>其五，六个动作不是“花钱的排场”。</strong>
+棺椁、簠簋、宅兆、宗庙，皆有等制。<strong>此章讲的是“有事可做”，不是“越厚越孝”。</strong>
+厚葬之风，正与此章末句“爱敬”“哀戚”二字的朴素相反。</p>
+<h2 id="八-义理">八　义理</h2>
+<p>此章可收为一句：<strong>悲要有形，也要有界。</strong></p>
+<p>“六不”给悲以形——<strong>它是什么样子，此章写出来了，让悲不必再装。</strong>
+“三日而食”“毁不灭性”“丧不过三年”给悲以界——<strong>它不能吃掉活人，也不能没有尽头。</strong>
+“六个动作”给悲以事——<strong>让无从下手的人，有六件事可做。</strong></p>
+<p>三者合起来，是《孝经》对“死”的全部态度：<strong>承认它，安置它，然后活下去。</strong></p>
+<p>再看末三句。<strong>“本尽”——第一章说“孝为德本”，此章说“本尽”。</strong>
+<strong>“义备”——全书各处说“义”，此章说“备”。</strong>
+<strong>“事终”——一个“终”字，收束十八章。</strong></p>
+<p><strong>“终”在此章有两义：一是“结束”，一是“有终”。</strong>
+前者是时间到了，后者是事情办成了。<strong>此章要的是后者：不是“到此为止”，是“到此完足”。</strong></p>
+<p>若把全书十八章看成一个回路：<strong>第一章“本”立，第七章“三才”定位，第十五章“争”立界，第十八章“终”收口。</strong>
+四章一架，中间十四章皆其血肉。</p>
+<h2 id="九-时代之问">九　时代之问</h2>
+<p><strong>问：今天还讲“三年之丧”吗？</strong></p>
+<p>制度上不必，道理上仍可：<strong>悲要有终点，也要有仪式。</strong>
+今天可以换成：<strong>一场告别、一个忌日、一件替他做完的事。</strong>
+此章的意思不是“守够三年”，是“别让悲没有一个着落”。</p>
+<p><strong>问：“毁不灭性”——今天最需要的一句？</strong></p>
+<p>最需要。<strong>此章明说：可以哀毁，不可灭性。</strong>
+一个孩子若因父母的死而毁掉自己的一生，此章判为“非孝”。<strong>这条线，比任何“节哀顺变”的安慰都硬。</strong></p>
+<p><strong>问：丧事办得越厚越孝吗？</strong></p>
+<p>此章否。<strong>它给六个动作，是“有事可做”，不是“有钱可花”。</strong>
+末句落在“爱敬”“哀戚”两个词上，一为生前，一为死后；<strong>都不在钱上。</strong></p>
+<h2 id="十-跨典">十　跨典</h2>
+<p><strong>《论语·阳货》</strong>：“夫君子之居丧，食旨不甘，闻乐不乐，居处不安。”——此章“食旨不甘，闻乐不乐”，与此全同，可证同源。</p>
+<p><strong>《礼记·檀弓》</strong>：“毁不危身。”——与此章“毁不灭性”互证，一为礼家言，一为经言。</p>
+<p><strong>《礼记·三年问》</strong>：“三年之丧，二十五月而毕。”——此章“丧不过三年”，礼家定为二十五月，可参。</p>
+<p><strong>《孟子·滕文公上》</strong>：“三年之丧……三代共之。”——孟子力主三年之丧，与此章同。</p>
+<h2 id="十一-存疑">十一　存疑</h2>
+<p><strong>一，“哭不偯”的“偯”字。</strong>
+一解“哭余声”，一解“委曲”。今从玄宗。</p>
+<p><strong>二，“三日而食”是“三日不食”之限，还是“三日始食”。</strong>
+礼家多云“三日不食”，此章云“三日而食”，谓三日之后当食。本书从后。</p>
+<p><strong>三，“毁不灭性”的“性”字。</strong>
+一解“性命”，一解“本性”。本书取“性命”，因与“伤生”对。</p>
+<p><strong>四，“丧不过三年”是“不得超过”还是“以三年为限”。</strong>
+二义相通，本书取“有终”。</p>
+<p><strong>五，此章“安措”一作“安厝”。</strong>
+厝，置也；措，置也。二字通用。</p>
+<p><strong>六，“以鬼享之”的“鬼”字。</strong>
+一解“鬼神”，一解“先祖之灵”。此章“鬼”与“神”连用，谓以鬼神之礼享之。</p>
+<h2 id="十二-双卡与图">十二　双卡与图</h2>
+<p><strong>少儿卡｜难过的时候</strong></p>
+<p>爷爷走了，你可能会：哭得不成样子，不想说话，不想吃饭，穿好看的衣服也不开心。<strong>这些都是正常的，不是你不乖。</strong></p>
+<p>可是有一件事要记住：<strong>难过可以，但不能把自己弄坏。</strong>
+三天之后，要吃饭；难过很久，也要有一天重新笑。</p>
+<p><strong>这就是大人说的“毁不灭性”——可以很伤心，不可以毁掉自己。</strong></p>
+<p><strong>成人卡｜一问一答</strong></p>
+<p><strong>问：</strong> 亲人走了，我该守多久？</p>
+<p><strong>答：</strong>
+此章给了两条界：<strong>“毁不灭性”——不许以死伤生；“丧不过三年”——悲要有终。</strong>
+不是要你守满三年，是要你<strong>别让悲没有着落，也别让悲吃掉你</strong>。今天可以用一场告别、一个忌日、一件替他做完的事，来给悲一个落点。</p>
+<p><strong>问：</strong> 丧事办得厚，是不是更孝？</p>
+<p><strong>答：</strong>
+此章列六个动作，是让你“有事可做”，不是“有钱可花”。<strong>末句落在“爱敬”“哀戚”——一个在生前，一个在死后，都不在钱上。</strong></p>
+<figure class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">一 生 之 收</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">丧亲章第十八　·　生事爱敬，死事哀戚</text>
+
+  <text x="200" y="118" text-anchor="middle" font-size="12" letter-spacing="2" fill="#3C6E71">生事爱敬</text>
+  <text x="560" y="118" text-anchor="middle" font-size="12" letter-spacing="2" fill="#994433">死事哀戚</text>
+
+  <path d="M90,170 L 686,170 M676,164 L 690,170 L676,176" stroke="#25211D" stroke-width="1.2" fill="none"/>
+  <circle cx="200" cy="170" r="8" fill="#F2EBDD" stroke="#3C6E71" stroke-width="1"/>
+  <circle cx="560" cy="170" r="8" fill="#F2EBDD" stroke="#994433" stroke-width="1"/>
+
+  <rect x="338" y="134" width="84" height="40" fill="#F2EBDD" stroke="#C0492E" stroke-width="1"/>
+  <text x="380" y="152" text-anchor="middle" font-size="10" letter-spacing="2" fill="#C0492E">有终</text>
+  <text x="380" y="169" text-anchor="middle" font-size="8.5" letter-spacing="1" fill="#7C6D5C">三年</text>
+
+  <text x="380" y="204" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">丧不过三年，示民有终也</text>
+
+  <!-- 六事 -->
+  <text x="154" y="212" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">六事</text>
+  <g>
+    <rect x="112" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="154" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">举之</text>
+    <rect x="204" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="246" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">陈之</text>
+    <rect x="296" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="338" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">送之</text>
+    <rect x="388" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="430" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">措之</text>
+    <rect x="480" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="522" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">享之</text>
+    <rect x="572" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="614" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">思之</text>
+  </g>
+
+  <text x="380" y="286" text-anchor="middle" font-size="10.5" letter-spacing="1.5" fill="#25211D">悲是无形的，事是有形的；给六件可做的事，悲就有了着落</text>
+
+  <path d="M60,304 L 700,304" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <text x="380" y="330" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#C0492E">无以死伤生　毁不灭性</text>
+  <text x="380" y="352" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">可以哀毁，不可灭掉性命——孝不许以死相殉</text>
+
+  <text x="380" y="386" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">生民之本尽矣　死生之义备矣</text>
+  <text x="380" y="412" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">孝子之事亲终矣</text>
+
+  <path d="M60,430 L 700,430" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="456" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">本（一）· 位（七）· 争（十五）· 终（十八）——四章一架</text>
+  <text x="380" y="482" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#994433">终，不是完了，是有终</text>
+</svg>
+<figcaption>图十八｜生事爱敬，死事哀戚，事亲终矣　</figcaption></figure></div></section>
+<div class="foot">润泽说 道可道之孝经　全本离线版 v0.1.5　2026-11-27　CC BY-NC-SA 4.0</div>
+</body>
+</html>
