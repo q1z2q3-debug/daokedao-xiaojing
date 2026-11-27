@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="52" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">本 · 始 · 终</text>
+  <text x="380" y="74" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">开宗明义章第一</text>
+
+  <path d="M74,110 L 74,186" stroke="#994433" stroke-width="1.6" fill="none"/>
+  <text x="90" y="128" font-size="13" letter-spacing="2" fill="#25211D">夫孝，德之本也</text>
+  <text x="90" y="154" font-size="13" letter-spacing="2" fill="#25211D">教之所由生也</text>
+  <text x="90" y="180" font-size="9.5" letter-spacing="1" fill="#3C6E71">《孝经 · 开宗明义章》</text>
+
+  <!-- 三级台阶 -->
+  <rect x="85" y="318" width="130" height="64" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="150" y="344" text-anchor="middle" font-size="17" letter-spacing="3" fill="#25211D">事 亲</text>
+  <text x="150" y="368" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">始</text>
+
+  <rect x="315" y="253" width="130" height="64" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="380" y="279" text-anchor="middle" font-size="17" letter-spacing="3" fill="#25211D">事 君</text>
+  <text x="380" y="303" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">中</text>
+
+  <rect x="545" y="188" width="130" height="64" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="610" y="214" text-anchor="middle" font-size="17" letter-spacing="3" fill="#25211D">立 身</text>
+  <text x="610" y="238" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">终</text>
+
+  <!-- 步进箭头 -->
+  <path d="M219,344 L 305,296" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M299,290 L 313,297 L 302,303" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M449,279 L 535,231" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M529,225 L 543,232 L 532,238" stroke="#25211D" stroke-width="0.9" fill="none"/>
+
+  <!-- 根 -->
+  <path d="M150,382 L 150,445" stroke="#994433" stroke-width="1.2" fill="none"/>
+  <path d="M150,445 L 112,464" stroke="#994433" stroke-width="0.9" fill="none"/>
+  <path d="M150,445 L 188,464" stroke="#994433" stroke-width="0.9" fill="none"/>
+  <path d="M150,445 L 150,460" stroke="#994433" stroke-width="0.9" fill="none"/>
+  <text x="150" y="487" text-anchor="middle" font-size="15" letter-spacing="4" fill="#994433" font-weight="700">德　之　本</text>
+
+  <!-- 教之所由生：自孝行向外 -->
+  <path d="M222,368 Q 340,436 600,414" stroke="#3C6E71" stroke-width="0.9" fill="none" stroke-dasharray="5 5"/>
+  <path d="M590,407 L 604,413 L 592,421" stroke="#3C6E71" stroke-width="0.9" fill="none"/>
+  <text x="664" y="404" text-anchor="end" font-size="14" letter-spacing="3" fill="#3C6E71">教 之 所 由 生</text>
+  <text x="664" y="446" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#7C6D5C">孝行既立，教化自此而出</text>
+
+  <!-- 底断语 -->
+  <path d="M60,502 L 700,502" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="520" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">本不立则教无所出　身不立则亲无所显</text>
+</svg>

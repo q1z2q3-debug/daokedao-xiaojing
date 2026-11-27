@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">满 而 不 溢</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">诸侯章第三　·　位是器，人是水，度是刻</text>
+
+  <!-- 大器 -->
+  <path d="M90,212 L 320,212 L 290,424 L 120,424 Z" fill="none" stroke="#25211D" stroke-width="1.1"/>
+  <path d="M102.5,300 L 307.5,300 L 290,424 L 120,424 Z" fill="#DCE7E4" stroke="none"/>
+  <path d="M102.5,300 q 6.4,-3.2 12.8,0 q 6.4,3.2 12.8,0 q 6.4,-3.2 12.8,0 q 6.4,3.2 12.8,0 q 6.4,-3.2 12.8,0 q 6.4,3.2 12.8,0 q 6.4,-3.2 12.8,0 q 6.4,3.2 12.8,0" fill="none" stroke="#3C6E71" stroke-width="0.8"/>
+
+  <!-- 刻度 -->
+  <path d="M95.5,252 L 107,252" stroke="#B98A2E" stroke-width="1"/>
+  <path d="M99,278 L 110.5,278" stroke="#B98A2E" stroke-width="1"/>
+  <path d="M102.5,304 L 114,304" stroke="#B98A2E" stroke-width="1"/>
+  <path d="M106,330 L 117.5,330" stroke="#B98A2E" stroke-width="1"/>
+  <text x="116" y="249" font-size="10.5" letter-spacing="1" fill="#B98A2E">度</text>
+  <text x="120" y="334" font-size="10.5" letter-spacing="1" fill="#B98A2E">节</text>
+
+  <!-- 溢线 -->
+  <path d="M58,214 L 350,214" stroke="#C0492E" stroke-width="0.7" stroke-dasharray="4 4" fill="none"/>
+  <text x="356" y="210" font-size="10.5" letter-spacing="2" fill="#C0492E">溢</text>
+
+  <text x="312" y="196" text-anchor="end" font-size="10.5" letter-spacing="2" fill="#7C6D5C">满 · 不 · 溢</text>
+  <text x="205" y="456" text-anchor="middle" font-size="10" letter-spacing="1" fill="#7C6D5C">高而不危，非不高也，知上有倾势也</text>
+
+  <!-- 宥坐之器三态 -->
+  <text x="560" y="196" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#7C6D5C">宥 坐 之 器　《荀子·宥坐》</text>
+
+  <g transform="translate(452,282) rotate(-14)">
+    <path d="M-38,-26 L 38,-26 L 30,32 L -30,32 Z" fill="none" stroke="#25211D" stroke-width="0.9"/>
+    <path d="M-33,14 L 33,14 L 30,32 L -30,32 Z" fill="#DCE7E4" stroke="none"/>
+  </g>
+  <g transform="translate(575,282)">
+    <path d="M-38,-26 L 38,-26 L 30,32 L -30,32 Z" fill="none" stroke="#3C6E71" stroke-width="1"/>
+    <path d="M-33,-6 L 33,-6 L 30,32 L -30,32 Z" fill="#DCE7E4" stroke="none"/>
+  </g>
+  <g transform="translate(692,286) rotate(158)">
+    <path d="M-38,-26 L 38,-26 L 30,32 L -30,32 Z" fill="none" stroke="#C0492E" stroke-width="0.9"/>
+    <path d="M-33,-20 L 33,-20 L 30,-2 L -30,-2 Z" fill="#DCE7E4" stroke="none"/>
+  </g>
+
+  <text x="452" y="352" text-anchor="middle" font-size="10" letter-spacing="1" fill="#7C6D5C">虚则欹</text>
+  <text x="575" y="352" text-anchor="middle" font-size="10" letter-spacing="1" fill="#3C6E71">中则正</text>
+  <text x="692" y="362" text-anchor="middle" font-size="10" letter-spacing="1" fill="#C0492E">满则覆</text>
+
+  <path d="M60,486 L 700,486" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="512" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">器有量　则水可满　位有度　则贵可长</text>
+</svg>
