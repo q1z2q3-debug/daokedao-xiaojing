@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">一 生 之 收</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">丧亲章第十八　·　生事爱敬，死事哀戚</text>
+
+  <text x="200" y="118" text-anchor="middle" font-size="12" letter-spacing="2" fill="#3C6E71">生事爱敬</text>
+  <text x="560" y="118" text-anchor="middle" font-size="12" letter-spacing="2" fill="#994433">死事哀戚</text>
+
+  <path d="M90,170 L 686,170 M676,164 L 690,170 L676,176" stroke="#25211D" stroke-width="1.2" fill="none"/>
+  <circle cx="200" cy="170" r="8" fill="#F2EBDD" stroke="#3C6E71" stroke-width="1"/>
+  <circle cx="560" cy="170" r="8" fill="#F2EBDD" stroke="#994433" stroke-width="1"/>
+
+  <rect x="338" y="134" width="84" height="40" fill="#F2EBDD" stroke="#C0492E" stroke-width="1"/>
+  <text x="380" y="152" text-anchor="middle" font-size="10" letter-spacing="2" fill="#C0492E">有终</text>
+  <text x="380" y="169" text-anchor="middle" font-size="8.5" letter-spacing="1" fill="#7C6D5C">三年</text>
+
+  <text x="380" y="204" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">丧不过三年，示民有终也</text>
+
+  <!-- 六事 -->
+  <text x="154" y="212" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">六事</text>
+  <g>
+    <rect x="112" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="154" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">举之</text>
+    <rect x="204" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="246" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">陈之</text>
+    <rect x="296" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="338" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">送之</text>
+    <rect x="388" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="430" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">措之</text>
+    <rect x="480" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="522" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">享之</text>
+    <rect x="572" y="222" width="84" height="34" fill="none" stroke="#B5AA98" stroke-width="0.8"/>
+    <text x="614" y="244" text-anchor="middle" font-size="10.5" fill="#25211D">思之</text>
+  </g>
+
+  <text x="380" y="286" text-anchor="middle" font-size="10.5" letter-spacing="1.5" fill="#25211D">悲是无形的，事是有形的；给六件可做的事，悲就有了着落</text>
+
+  <path d="M60,304 L 700,304" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <text x="380" y="330" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#C0492E">无以死伤生　毁不灭性</text>
+  <text x="380" y="352" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">可以哀毁，不可灭掉性命——孝不许以死相殉</text>
+
+  <text x="380" y="386" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">生民之本尽矣　死生之义备矣</text>
+  <text x="380" y="412" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">孝子之事亲终矣</text>
+
+  <path d="M60,430 L 700,430" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="456" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">本（一）· 位（七）· 争（十五）· 终（十八）——四章一架</text>
+  <text x="380" y="482" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#994433">终，不是完了，是有终</text>
+</svg>

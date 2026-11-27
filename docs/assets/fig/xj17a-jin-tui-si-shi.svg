@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">进 思 · 退 思</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">事君章第十七　·　故上下能相亲也</text>
+
+  <rect x="110" y="104" width="200" height="76" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="210" y="132" text-anchor="middle" font-size="13" letter-spacing="4" fill="#25211D">进</text>
+  <text x="210" y="160" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">尽 忠</text>
+
+  <rect x="450" y="104" width="200" height="76" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="550" y="132" text-anchor="middle" font-size="13" letter-spacing="4" fill="#25211D">退</text>
+  <text x="550" y="160" text-anchor="middle" font-size="11" letter-spacing="2" fill="#994433">补 过</text>
+
+  <text x="380" y="138" text-anchor="middle" font-size="9.5" letter-spacing="3" fill="#7C6D5C">位 之 两 态</text>
+
+  <text x="210" y="204" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#7C6D5C">在位则尽力</text>
+  <text x="550" y="204" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#7C6D5C">离位则补漏</text>
+
+  <path d="M60,222 L 700,222" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <rect x="110" y="244" width="200" height="76" fill="none" stroke="#3C6E71" stroke-width="0.9"/>
+  <text x="210" y="272" text-anchor="middle" font-size="11" letter-spacing="2" fill="#3C6E71">将顺其美</text>
+  <text x="210" y="300" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#7C6D5C">助他做成好事</text>
+
+  <rect x="450" y="244" width="200" height="76" fill="none" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="550" y="272" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">匡救其恶</text>
+  <text x="550" y="300" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#7C6D5C">拦住他做坏事</text>
+
+  <text x="380" y="278" text-anchor="middle" font-size="9.5" letter-spacing="3" fill="#7C6D5C">事 之 两 法</text>
+
+  <path d="M380,330 L 380,356 M374,348 L 380,360 L 386,348" stroke="#B5AA98" stroke-width="0.8" fill="none"/>
+
+  <text x="380" y="382" text-anchor="middle" font-size="12.5" letter-spacing="3" fill="#25211D">上下能相亲</text>
+
+  <path d="M60,400 L 700,400" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="424" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#25211D">心乎爱矣，遐不谓矣；中心藏之，何日忘之</text>
+  <text x="380" y="450" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">意见当说，爱不必说；说了即成邀宠</text>
+  <text x="380" y="478" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#994433">忠一半是顺，一半是拦</text>
+</svg>

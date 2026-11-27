@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">天 地 明 察</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">感应章第十六　·　事父孝，故事天明</text>
+
+  <text x="250" y="112" text-anchor="middle" font-size="12" letter-spacing="1" fill="#25211D">事父孝</text>
+  <text x="250" y="148" text-anchor="middle" font-size="12" letter-spacing="1" fill="#25211D">事母孝</text>
+  <text x="250" y="184" text-anchor="middle" font-size="12" letter-spacing="1" fill="#25211D">长幼顺</text>
+
+  <path d="M318,106 L 442,106 M434,100 L 446,106 L434,112" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M318,142 L 442,142 M434,136 L 446,142 L434,148" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M318,178 L 442,178 M434,172 L 446,178 L434,184" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+
+  <text x="512" y="112" font-size="12" letter-spacing="2" fill="#994433">天明</text>
+  <text x="512" y="148" font-size="12" letter-spacing="2" fill="#3C6E71">地察</text>
+  <text x="512" y="184" font-size="12" letter-spacing="2" fill="#3C6E71">上下治</text>
+
+  <text x="590" y="112" font-size="9.5" fill="#7C6D5C">照见</text>
+  <text x="590" y="148" font-size="9.5" fill="#7C6D5C">看清</text>
+  <text x="590" y="184" font-size="9.5" fill="#7C6D5C">理顺</text>
+
+  <text x="380" y="226" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">天地明察　神明彰矣</text>
+
+  <path d="M60,250 L 700,250" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <rect x="90" y="270" width="580" height="56" fill="#F2EBDD" stroke="#7C6D5C" stroke-width="0.8"/>
+  <text x="380" y="294" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">虽天子，必有尊也，言有父也；必有先也，言有兄也</text>
+  <text x="380" y="316" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#994433">天子之上，还有一层</text>
+
+  <text x="380" y="360" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#25211D">孝悌之至，通于神明，光于四海，无所不通</text>
+
+  <path d="M60,382 L 700,382" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="406" text-anchor="middle" font-size="11" letter-spacing="2" fill="#25211D">自西自东　自南自北　无思不服</text>
+  <text x="380" y="432" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">无思，是不用权衡；要权衡才服，那是交易</text>
+  <text x="380" y="462" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#994433">天人之间不是交易，是相照</text>
+</svg>
