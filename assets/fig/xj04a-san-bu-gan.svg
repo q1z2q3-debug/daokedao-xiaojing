@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">三 不 敢</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">卿大夫章第四　·　位是借来的，穿在身上、说在嘴上、走在路上</text>
+
+  <text x="212" y="128" text-anchor="middle" font-size="11" letter-spacing="4" fill="#3C6E71">先 王 之</text>
+
+  <!-- 三行 -->
+  <text x="250" y="196" text-anchor="end" font-size="16" letter-spacing="3" fill="#25211D">法 服</text>
+  <path d="M262,190 L 288,190" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M282,186 L 290,190 L 282,194" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <rect x="300" y="172" width="52" height="36" fill="#F2EBDD" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="326" y="195" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#C0492E">不敢</text>
+  <path d="M360,190 L 404,190" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M398,186 L 406,190 L 398,194" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <text x="420" y="196" font-size="16" letter-spacing="3" fill="#994433">服 之</text>
+
+  <text x="250" y="300" text-anchor="end" font-size="16" letter-spacing="3" fill="#25211D">法 言</text>
+  <path d="M262,294 L 288,294" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M282,290 L 290,294 L 282,298" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <rect x="300" y="276" width="52" height="36" fill="#F2EBDD" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="326" y="299" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#C0492E">不敢</text>
+  <path d="M360,294 L 404,294" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M398,290 L 406,294 L 398,298" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <text x="420" y="300" font-size="16" letter-spacing="3" fill="#994433">道 之</text>
+
+  <text x="250" y="404" text-anchor="end" font-size="16" letter-spacing="3" fill="#25211D">德 行</text>
+  <path d="M262,398 L 288,398" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M282,394 L 290,398 L 282,402" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <rect x="300" y="380" width="52" height="36" fill="#F2EBDD" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="326" y="403" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#C0492E">不敢</text>
+  <path d="M360,398 L 404,398" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M398,394 L 406,398 L 398,402" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <text x="420" y="404" font-size="16" letter-spacing="3" fill="#994433">行 之</text>
+
+  <!-- 右注 -->
+  <path d="M520,140 L 520,440" stroke="#F0E8DA" stroke-width="0.8" fill="none"/>
+  <text x="536" y="196" font-size="10" letter-spacing="1" fill="#7C6D5C">位之形</text>
+  <text x="536" y="300" font-size="10" letter-spacing="1" fill="#7C6D5C">位之声</text>
+  <text x="536" y="404" font-size="10" letter-spacing="1" fill="#7C6D5C">位之行</text>
+
+  <!-- 收 -->
+  <path d="M380,432 L 380,458" stroke="#3C6E71" stroke-width="0.8" fill="none"/>
+  <path d="M376,452 L 380,460 L 384,452" stroke="#3C6E71" stroke-width="0.8" fill="none"/>
+  <text x="380" y="482" text-anchor="middle" font-size="12.5" letter-spacing="3" fill="#3C6E71">三者备矣　然后能守其宗庙</text>
+
+  <path d="M60,498 L 700,498" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="522" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">能而不为，是为不敢</text>
+</svg>

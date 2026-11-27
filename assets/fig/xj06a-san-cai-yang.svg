@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">天 · 地 · 人</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">庶人章第六　·　三才备，则养可成</text>
+
+  <!-- 天 -->
+  <text x="150" y="172" text-anchor="end" font-size="15" letter-spacing="3" fill="#25211D">用天之道</text>
+  <text x="150" y="192" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#3C6E71">天</text>
+  <rect x="176" y="152" width="44" height="36" fill="#F2EBDD" stroke="#25211D" stroke-width="0.8"/>
+  <text x="198" y="176" text-anchor="middle" font-size="12" fill="#25211D">春</text>
+  <rect x="228" y="152" width="44" height="36" fill="#F2EBDD" stroke="#25211D" stroke-width="0.8"/>
+  <text x="250" y="176" text-anchor="middle" font-size="12" fill="#25211D">夏</text>
+  <rect x="280" y="152" width="44" height="36" fill="#F2EBDD" stroke="#25211D" stroke-width="0.8"/>
+  <text x="302" y="176" text-anchor="middle" font-size="12" fill="#25211D">秋</text>
+  <rect x="332" y="152" width="44" height="36" fill="#F2EBDD" stroke="#25211D" stroke-width="0.8"/>
+  <text x="354" y="176" text-anchor="middle" font-size="12" fill="#25211D">冬</text>
+
+  <!-- 地 -->
+  <text x="150" y="300" text-anchor="end" font-size="15" letter-spacing="3" fill="#25211D">分地之利</text>
+  <text x="150" y="320" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#3C6E71">地</text>
+  <path d="M176,296 L 264,296" stroke="#B98A2E" stroke-width="1.6" fill="none"/>
+  <path d="M176,312 L 236,312" stroke="#B98A2E" stroke-width="1.6" fill="none"/>
+  <path d="M176,328 L 288,328" stroke="#B98A2E" stroke-width="1.6" fill="none"/>
+  <text x="300" y="300" font-size="9.5" fill="#7C6D5C">高</text>
+  <text x="300" y="316" font-size="9.5" fill="#7C6D5C">下</text>
+  <text x="300" y="332" font-size="9.5" fill="#7C6D5C">燥</text>
+
+  <!-- 人 -->
+  <text x="150" y="430" text-anchor="end" font-size="15" letter-spacing="3" fill="#25211D">谨身节用</text>
+  <text x="150" y="450" text-anchor="end" font-size="9.5" letter-spacing="1" fill="#3C6E71">人</text>
+  <rect x="176" y="408" width="84" height="34" fill="none" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="218" y="430" text-anchor="middle" font-size="12" letter-spacing="2" fill="#C0492E">谨 身</text>
+  <rect x="272" y="408" width="84" height="34" fill="none" stroke="#C0492E" stroke-width="0.9"/>
+  <text x="314" y="430" text-anchor="middle" font-size="12" letter-spacing="2" fill="#C0492E">节 用</text>
+
+  <!-- 汇于养 -->
+  <path d="M384,170 Q 466,228 506,266" stroke="#7C6D5C" stroke-width="0.8" fill="none"/>
+  <path d="M502,262 L 510,270 L 500,272" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <path d="M334,312 L 496,312" stroke="#7C6D5C" stroke-width="0.8" fill="none"/>
+  <path d="M490,308 L 498,312 L 490,316" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <path d="M362,425 Q 462,372 506,342" stroke="#7C6D5C" stroke-width="0.8" fill="none"/>
+  <path d="M500,338 L 510,336 L 504,346" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <rect x="512" y="258" width="176" height="108" fill="#F2EBDD" stroke="#994433" stroke-width="1.1"/>
+  <text x="600" y="300" text-anchor="middle" font-size="18" letter-spacing="4" fill="#25211D">以 养 父 母</text>
+  <text x="600" y="330" text-anchor="middle" font-size="10" letter-spacing="1" fill="#994433">孝之落地处</text>
+
+  <text x="512" y="396" font-size="9.5" letter-spacing="1" fill="#7C6D5C">用，非听天由命；分，非坐等好地</text>
+
+  <path d="M60,470 L 700,470" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="496" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">天子至于庶人　孝无终始　患不及者　未之有也</text>
+</svg>
