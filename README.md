@@ -49,3 +49,13 @@ python3 scripts/build_book.py   # 卷首 book.html 与目录 index.html
 ## 版本
 
 版本号见 `VERSION`；改动记于 `CHANGELOG.md`。被否决的稿撤出正式文档，移入 `archive/` 另存并标存疑。
+
+## 安卓安装包
+
+`dist/daokedao-xiaojing-v0.1.5.apk`：零权限 WebView 阅读器，十八章与十八图全部内嵌，字体内置，断网可读。工程在 `dist/apk-xiaojing/`（资产不入库，可重跑）：
+
+```
+python3 scripts/build_apk_assets.py && cd dist/apk-xiaojing && ./build_apk.sh
+```
+
+图标由 `scripts/make_icon.py` 以纸底、朱框、墨字「孝」生成五档 mipmap 与前景层；`scripts/check_apk_links.py` 解包核断链（须 0）。
