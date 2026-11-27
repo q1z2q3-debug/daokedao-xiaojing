@@ -1,0 +1,59 @@
+{
+  "slug": "xiaojing",
+  "out": "daokedao-xiaojing",
+  "package": "com.runze.daokedaoxiaojing",
+  "app_name": "道可道之孝经",
+  "version_code": 1015,
+  "version_name": "0.1.5",
+  "docs": "docs",
+  "entry": "index.html",
+  "copy_files": [
+    "index.html",
+    "book.html"
+  ],
+  "copy_dirs": [
+    [
+      "ch",
+      [
+        "_shots",
+        "_history"
+      ]
+    ],
+    [
+      "assets",
+      []
+    ]
+  ],
+  "site_prefixes": [
+    "https://q1z2q3-debug.github.io/daokedao-xiaojing/",
+    "https://q1z2q3-debug.github.io/daokedao-xiaojing",
+    "/daokedao-xiaojing/"
+  ],
+  "bare_index_fix": true,
+  "strip_blocks": [
+    [
+      "<!-- apk-dl:start -->",
+      "<!-- apk-dl:end -->"
+    ]
+  ],
+  "strip_hrefs": [
+    "sitemap.xml",
+    "dl/"
+  ],
+  "strip_link_regex": [
+    "fonts/css2"
+  ],
+  "font": {
+    "family": "Noto Serif SC",
+    "weights": {
+      "400": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+        2
+      ],
+      "700": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
+        2
+      ]
+    }
+  }
+}

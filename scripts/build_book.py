@@ -15,6 +15,14 @@ import daokedao_book as kit  # noqa: E402
 SITE = "https://q1z2q3-debug.github.io/daokedao-xiaojing"
 REPO = "https://github.com/q1z2q3-debug/daokedao-xiaojing"
 VER = open(os.path.join(ROOT, "VERSION"), encoding="utf-8").read().strip()
+def _apk_size():
+    apk = os.path.join(ROOT, "dist", "daokedao-xiaojing-v" + VER + ".apk")
+    if not os.path.isfile(apk):
+        return "待出包"
+    return str(round(os.path.getsize(apk) / 1048576.0, 1)) + " MB"
+
+
+APKSIZE = _apk_size()
 DATE = "2026-11-27"
 CSS = open(os.path.join(ROOT, "scripts/_style.css"), encoding="utf-8").read()
 CSS += "\n.wrap table.t{width:100%;table-layout:fixed}\n.wrap table.t td,.wrap table.t th{word-break:break-word}\n"
@@ -95,7 +103,8 @@ INDEX = """<!DOCTYPE html>
 <h1 class="ch">润泽说 道可道之孝经</h1>
 <p>十八章，一千七百九十九字。今文《孝经》全书不足两千字，却是十三经里争议最深的一本：谁作的、什么时代作的、孔子到底有没有说过这些话，两千年来没有定论。此本不替它定案，只把每一章摆开——经文、今译、字义句读、注家、分寸、义理、时代之问，一页一章。</p>
 <p><a href="book.html">▸ 进入卷首（封面 · 扉页 · 前言 · 序 · 体例 · 章表）</a></p>
-<p><a href="dl/xiaojing-quanben-v@@VER@@.html">▸ 全本离线单文件（一章一屏，零外链，可存可传）</a></p>
+<!-- apk-dl:start --><p><a href="dl/xiaojing-quanben-v@@VER@@.html">▸ 全本离线单文件（一章一屏，零外链，可存可传）</a></p><!-- apk-dl:end -->
+<!-- apk-dl:start --><p><a href="dl/daokedao-xiaojing-v@@VER@@.apk">▸ 安卓安装包 APK（v@@VER@@　@@APKSIZE@@　零权限 · 断网可读）</a></p><!-- apk-dl:end -->
 <p class="t">已成 %d 章 / 共 %d 章　·　v%s</p>
 <h2>十八章</h2>
 <ul class="list">%s</ul>
@@ -112,7 +121,7 @@ INDEX = """<!DOCTYPE html>
            c["id"], c["章题"], "已成" if c.get("state") == "已成" else "待成") for c in d["chapters"]),
        VER, DATE, SITE)
 
-open(os.path.join(docs, "index.html"), "w", encoding="utf-8").write(INDEX.replace("@@VER@@", VER))
+open(os.path.join(docs, "index.html"), "w", encoding="utf-8").write(INDEX.replace("@@VER@@", VER).replace("@@APKSIZE@@", APKSIZE))
 open(os.path.join(docs, "robots.txt"), "w", encoding="utf-8").write(
     "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % SITE)
 print("book.html / index.html 已出，已成 %d/%d 章" % (done, total))
