@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">三 对 同 构</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">广扬名章第十四　·　行成于内，而名立于后世</text>
+
+  <text x="196" y="112" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#3C6E71">内　行</text>
+  <text x="540" y="112" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#994433">外　移</text>
+  <path d="M368,96 L 368,392" stroke="#DCD5C8" stroke-width="0.7" fill="none"/>
+
+  <text x="196" y="152" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">事亲孝</text>
+  <text x="540" y="152" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">忠可移于君</text>
+  
+  <path d="M252,146 L 466,146 M458,141 L468,146 L458,151" stroke="#B98A2E" stroke-width="0.8" fill="none"/>
+
+  <text x="196" y="206" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">事兄弟</text>
+  <text x="540" y="206" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">顺可移于长</text>
+  
+  <path d="M252,200 L 466,200 M458,195 L468,200 L458,205" stroke="#B98A2E" stroke-width="0.8" fill="none"/>
+
+  <text x="196" y="260" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">居家理</text>
+  <text x="540" y="260" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">治可移于官</text>
+  
+  <path d="M252,254 L 466,254 M458,249 L468,254 L458,259" stroke="#B98A2E" stroke-width="0.8" fill="none"/>
+
+  <text x="368" y="298" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">同的是法</text>
+  <text x="368" y="318" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">异的是人</text>
+
+  <text x="380" y="366" text-anchor="middle" font-size="12.5" letter-spacing="3" fill="#25211D">行 成 于 内　名 立 于 后 世</text>
+
+  <path d="M60,392 L 700,392" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="418" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">名是影子　人是站着的那个</text>
+  <text x="380" y="442" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">情不可移　法可移</text>
+
+  <text x="380" y="482" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#994433">行在先，名在后；倒过来，即以名换行</text>
+</svg>

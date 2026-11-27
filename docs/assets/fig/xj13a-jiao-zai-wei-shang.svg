@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">教 在 位 上</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">广至德章第十三　·　非家至而日见之也</text>
+
+  <!-- 左：家至日见 -->
+  <text x="176" y="120" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#7C6D5C">家至而日见之</text>
+  <g>
+    <rect x="106" y="140" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="146" y="140" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="186" y="140" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="226" y="140" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="106" y="182" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="146" y="182" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="186" y="182" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+    <rect x="226" y="182" width="30" height="24" fill="none" stroke="#B5AA98" stroke-width="0.7"/>
+  </g>
+  <path d="M96,136 L136,130 L176,136 L216,130 L266,138" stroke="#B5AA98" stroke-width="0.7" stroke-dasharray="3 3" fill="none"/>
+  <path d="M104,130 L 262,200" stroke="#C0492E" stroke-width="1.3" fill="none"/>
+  <path d="M262,130 L 104,200" stroke="#C0492E" stroke-width="1.3" fill="none"/>
+  <text x="176" y="228" text-anchor="middle" font-size="10" letter-spacing="1" fill="#C0492E">逐户走不完</text>
+
+  <!-- 右：立三 位 -->
+  <text x="556" y="120" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#3C6E71">教以孝悌臣</text>
+  <circle cx="470" cy="170" r="26" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="556" cy="170" r="26" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="642" cy="170" r="26" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="470" y="176" text-anchor="middle" font-size="13" fill="#25211D">父</text>
+  <text x="556" y="176" text-anchor="middle" font-size="13" fill="#25211D">兄</text>
+  <text x="642" y="176" text-anchor="middle" font-size="13" fill="#25211D">君</text>
+
+  <text x="470" y="214" text-anchor="middle" font-size="9.5" fill="#994433">敬</text>
+  <text x="556" y="214" text-anchor="middle" font-size="9.5" fill="#994433">敬</text>
+  <text x="642" y="214" text-anchor="middle" font-size="9.5" fill="#994433">敬</text>
+
+  <path d="M462,226 L462,262 M470,254 L462,264 L454,254" stroke="#B5AA98" stroke-width="0.7" fill="none"/>
+  <path d="M548,226 L548,262 M556,254 L548,264 L540,254" stroke="#B5AA98" stroke-width="0.7" fill="none"/>
+  <path d="M634,226 L634,262 M642,254 L634,264 L626,254" stroke="#B5AA98" stroke-width="0.7" fill="none"/>
+
+  <g fill="#B5AA98">
+    <circle cx="440" cy="286" r="2.5"/><circle cx="456" cy="286" r="2.5"/><circle cx="472" cy="286" r="2.5"/><circle cx="488" cy="286" r="2.5"/><circle cx="504" cy="286" r="2.5"/>
+    <circle cx="526" cy="286" r="2.5"/><circle cx="542" cy="286" r="2.5"/><circle cx="558" cy="286" r="2.5"/><circle cx="574" cy="286" r="2.5"/><circle cx="590" cy="286" r="2.5"/>
+    <circle cx="612" cy="286" r="2.5"/><circle cx="628" cy="286" r="2.5"/><circle cx="644" cy="286" r="2.5"/><circle cx="660" cy="286" r="2.5"/><circle cx="676" cy="286" r="2.5"/>
+  </g>
+  <text x="556" y="312" text-anchor="middle" font-size="9.5" letter-spacing="2" fill="#7C6D5C">天下之为父兄君者</text>
+
+  <path d="M380,110 L 380,326" stroke="#DCD5C8" stroke-width="0.7" fill="none"/>
+
+  <text x="380" y="366" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">恺悌君子　民之父母</text>
+  <text x="380" y="396" text-anchor="middle" font-size="11.5" letter-spacing="1.5" fill="#25211D">非至德，其孰能顺民如此其大者乎</text>
+
+  <path d="M60,420 L 700,420" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="446" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">教一个人，敬一片位</text>
+  <text x="380" y="470" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">顺，是自愿；服，是压出来</text>
+</svg>

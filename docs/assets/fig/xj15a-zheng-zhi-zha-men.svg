@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">争 之 闸 门</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">谏诤章第十五　·　当不义则争之</text>
+
+  <!-- 五级 -->
+  <text x="150" y="112" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">其位</text>
+  <text x="262" y="112" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">争者</text>
+  <text x="404" y="112" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">虽无道</text>
+
+  <text x="150" y="140" text-anchor="middle" font-size="11" fill="#25211D">天子</text>
+  <text x="262" y="140" text-anchor="middle" font-size="11" fill="#994433">七人</text>
+  <text x="404" y="140" text-anchor="middle" font-size="11" fill="#3C6E71">不失其天下</text>
+
+  <text x="150" y="166" text-anchor="middle" font-size="11" fill="#25211D">诸侯</text>
+  <text x="262" y="166" text-anchor="middle" font-size="11" fill="#994433">五人</text>
+  <text x="404" y="166" text-anchor="middle" font-size="11" fill="#3C6E71">不失其国</text>
+
+  <text x="150" y="192" text-anchor="middle" font-size="11" fill="#25211D">大夫</text>
+  <text x="262" y="192" text-anchor="middle" font-size="11" fill="#994433">三人</text>
+  <text x="404" y="192" text-anchor="middle" font-size="11" fill="#3C6E71">不失其家</text>
+
+  <text x="150" y="218" text-anchor="middle" font-size="11" fill="#25211D">士</text>
+  <text x="262" y="218" text-anchor="middle" font-size="11" fill="#994433">争友</text>
+  <text x="404" y="218" text-anchor="middle" font-size="11" fill="#3C6E71">不离于令名</text>
+
+  <text x="150" y="244" text-anchor="middle" font-size="11" fill="#25211D">父</text>
+  <text x="262" y="244" text-anchor="middle" font-size="11" fill="#994433">争子</text>
+  <text x="404" y="244" text-anchor="middle" font-size="11" fill="#3C6E71">不陷于不义</text>
+
+  <path d="M96,262 L 470,262" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+
+  <!-- 闸门 -->
+  <path d="M556,152 L 556,330 M676,152 L 676,330" stroke="#25211D" stroke-width="1.4" fill="none"/>
+  <path d="M540,152 L 692,152" stroke="#25211D" stroke-width="1.6" fill="none"/>
+  <text x="616" y="140" text-anchor="middle" font-size="12" letter-spacing="4" fill="#994433">义</text>
+  <text x="616" y="176" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C6D5C">合于位 · 合于分 · 合于序</text>
+  <rect x="566" y="204" width="100" height="72" fill="#F2EBDD" stroke="#994433" stroke-width="1.1"/>
+  <text x="616" y="236" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#25211D">不义</text>
+  <text x="616" y="258" text-anchor="middle" font-size="9.5" letter-spacing="1" fill="#994433">闸 落</text>
+
+  <path d="M492,240 L 548,240 M540,234 L 552,240 L540,246" stroke="#3C6E71" stroke-width="1" fill="none"/>
+  <text x="486" y="244" text-anchor="end" font-size="11" letter-spacing="2" fill="#3C6E71">顺</text>
+
+  <path d="M558,302 Q 572,330 626,340" stroke="#C0492E" stroke-width="1" fill="none"/>
+  <path d="M616,332 L 628,340 L 617,344" stroke="#C0492E" stroke-width="1" fill="none"/>
+  <text x="646" y="350" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">争</text>
+
+  <text x="380" y="352" text-anchor="middle" font-size="13" letter-spacing="3" fill="#C0492E">是 何 言 与　是 何 言 与</text>
+  <text x="380" y="382" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#25211D">从父之令，又焉得为孝乎</text>
+
+  <path d="M60,406 L 700,406" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="432" text-anchor="middle" font-size="11" letter-spacing="2" fill="#25211D">顺其义，不顺其不义</text>
+  <text x="380" y="456" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">顺而无拦是谄　拦而无顺是乱</text>
+  <text x="380" y="486" text-anchor="middle" font-size="10" letter-spacing="2" fill="#994433">位越高，越须有人拦</text>
+</svg>
