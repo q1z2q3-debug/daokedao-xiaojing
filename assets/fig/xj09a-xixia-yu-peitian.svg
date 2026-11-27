@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">膝 下 与 配 天</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">圣治章第九　·　其所因者本也</text>
+
+  <!-- 配天 -->
+  <rect x="300" y="112" width="160" height="70" fill="#F2EBDD" stroke="#994433" stroke-width="1.1"/>
+  <text x="380" y="142" text-anchor="middle" font-size="18" letter-spacing="6" fill="#25211D">配 天</text>
+  <text x="380" y="166" text-anchor="middle" font-size="9" letter-spacing="1" fill="#994433">郊祀后稷　　宗祀文王</text>
+
+  <!-- 两枝 -->
+  <path d="M350,272 L 322,190" stroke="#3C6E71" stroke-width="0.9" fill="none"/>
+  <path d="M332,196 L 322,186 L 320,198" stroke="#3C6E71" stroke-width="0.9" fill="none"/>
+  <path d="M410,272 L 438,190" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M428,196 L 438,186 L 440,198" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+
+  <text x="286" y="252" text-anchor="end" font-size="11" letter-spacing="1" fill="#3C6E71">因亲以教爱</text>
+  <text x="474" y="252" font-size="11" letter-spacing="1" fill="#B98A2E">因严以教敬</text>
+
+  <!-- 源 -->
+  <circle cx="380" cy="310" r="34" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="380" y="316" text-anchor="middle" font-size="13" letter-spacing="2" fill="#25211D">膝下</text>
+
+  <path d="M380,346 L 380,394" stroke="#25211D" stroke-width="0.9" fill="none"/>
+  <path d="M374,386 L 380,396 L 386,386" stroke="#25211D" stroke-width="0.9" fill="none"/>
+
+  <rect x="298" y="398" width="164" height="62" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+  <text x="380" y="422" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#7C6D5C">亲生之膝下</text>
+  <text x="380" y="446" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#7C6D5C">以养父母日严</text>
+
+  <text x="380" y="494" text-anchor="middle" font-size="11" letter-spacing="2" fill="#25211D">圣人之教不肃而成　其所因者本也</text>
+
+  <path d="M60,510 L 700,510" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="530" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#25211D">因者，顺也</text>
+</svg>

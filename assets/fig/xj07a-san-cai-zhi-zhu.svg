@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">三 才 为 柱</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">三才章第七　·　其教不肃而成，其政不严而治</text>
+
+  <text x="74" y="112" font-size="10.5" letter-spacing="1" fill="#3C6E71">夫孝，天之经也</text>
+  <text x="74" y="132" font-size="10.5" letter-spacing="1" fill="#3C6E71">地之义也，民之行也</text>
+
+  <!-- 先王与梁 -->
+  <text x="380" y="162" text-anchor="middle" font-size="13" letter-spacing="6" fill="#25211D">先 王</text>
+  <path d="M134,182 L 626,182" stroke="#25211D" stroke-width="1.8" fill="none"/>
+  <path d="M374,168 L 380,180 L 386,168" stroke="#3C6E71" stroke-width="0.8" fill="none"/>
+
+  <!-- 三柱 -->
+  <path d="M220,182 L 220,406" stroke="#994433" stroke-width="1.2" fill="none"/>
+  <path d="M380,182 L 380,406" stroke="#B98A2E" stroke-width="1.2" fill="none"/>
+  <path d="M540,182 L 540,406" stroke="#3C6E71" stroke-width="1.2" fill="none"/>
+
+  <text x="240" y="240" font-size="11.5" letter-spacing="2" fill="#994433">天</text>
+  <text x="240" y="264" font-size="11.5" letter-spacing="2" fill="#994433">之</text>
+  <text x="240" y="288" font-size="11.5" letter-spacing="2" fill="#994433">经</text>
+
+  <text x="400" y="240" font-size="11.5" letter-spacing="2" fill="#B98A2E">地</text>
+  <text x="400" y="264" font-size="11.5" letter-spacing="2" fill="#B98A2E">之</text>
+  <text x="400" y="288" font-size="11.5" letter-spacing="2" fill="#B98A2E">义</text>
+
+  <text x="560" y="240" font-size="11.5" letter-spacing="2" fill="#3C6E71">民</text>
+  <text x="560" y="264" font-size="11.5" letter-spacing="2" fill="#3C6E71">之</text>
+  <text x="560" y="288" font-size="11.5" letter-spacing="2" fill="#3C6E71">行</text>
+
+  <!-- 地 -->
+  <path d="M154,406 L 606,406" stroke="#25211D" stroke-width="1.4" fill="none"/>
+  <text x="380" y="430" text-anchor="middle" font-size="11" letter-spacing="3" fill="#7C6D5C">天地之经，而民是则之</text>
+
+  <text x="380" y="468" text-anchor="middle" font-size="12" letter-spacing="2" fill="#25211D">其教不肃而成　其政不严而治</text>
+
+  <path d="M60,492 L 700,492" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="516" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">不肃者，去威吓；不严者，去峻厉</text>
+</svg>
