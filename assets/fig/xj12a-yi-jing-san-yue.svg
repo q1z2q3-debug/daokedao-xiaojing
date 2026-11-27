@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">一 敬 三 悦</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">广要道章第十二　·　所敬者寡，而悦者众</text>
+
+  <text x="380" y="100" text-anchor="middle" font-size="10" letter-spacing="4" fill="#3C6E71">孝　悌　乐　礼　四药</text>
+
+  <!-- 中心 -->
+  <circle cx="380" cy="330" r="42" fill="#F2EBDD" stroke="#994433" stroke-width="1.1"/>
+  <text x="380" y="338" text-anchor="middle" font-size="20" letter-spacing="2" fill="#25211D">敬</text>
+  <text x="380" y="392" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">礼者，敬而已矣</text>
+
+  <!-- 三位 -->
+  <circle cx="170" cy="186" r="32" fill="none" stroke="#3C6E71" stroke-width="1"/>
+  <text x="170" y="193" text-anchor="middle" font-size="14" letter-spacing="2" fill="#25211D">父</text>
+  <circle cx="380" cy="150" r="32" fill="none" stroke="#3C6E71" stroke-width="1"/>
+  <text x="380" y="157" text-anchor="middle" font-size="14" letter-spacing="2" fill="#25211D">兄</text>
+  <circle cx="590" cy="186" r="32" fill="none" stroke="#3C6E71" stroke-width="1"/>
+  <text x="590" y="193" text-anchor="middle" font-size="14" letter-spacing="2" fill="#25211D">君</text>
+
+  <path d="M340,306 L 200,214" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M212,222 L 199,212 L 196,226" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M380,288 L 380,184" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M374,196 L 380,184 L 386,196" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M420,306 L 560,214" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+  <path d="M548,222 L 561,212 L 564,226" stroke="#B98A2E" stroke-width="0.9" fill="none"/>
+
+  <text x="170" y="240" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">子悦</text>
+  <text x="380" y="224" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">弟悦</text>
+  <text x="590" y="240" text-anchor="middle" font-size="11" letter-spacing="2" fill="#C0492E">臣悦</text>
+
+  <text x="380" y="440" text-anchor="middle" font-size="12" letter-spacing="3" fill="#25211D">敬一人而千万人悦</text>
+
+  <path d="M60,464 L 700,464" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="488" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#25211D">敬的是位，不是权　悦是结果，不是目的</text>
+  <text x="380" y="510" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">为悦而敬，则为谄</text>
+</svg>

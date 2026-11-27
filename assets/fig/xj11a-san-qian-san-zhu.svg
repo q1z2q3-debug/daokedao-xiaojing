@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">三 千 与 三 柱</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">五刑章第十一　·　罪莫大于不孝　此大乱之道也</text>
+
+  <!-- 三千之网 -->
+  <text x="70" y="112" font-size="10.5" letter-spacing="1" fill="#7C6D5C">五刑之属三千</text>
+  <path d="M196,100 L196,148" stroke="#25211D" stroke-width="1.4" fill="none"/>
+  
+  <g stroke="#C9C0B0" stroke-width="0.6">
+    <path d="M230,100 L230,148"/><path d="M238,100 L238,148"/><path d="M246,100 L246,148"/><path d="M254,100 L254,148"/>
+    <path d="M262,100 L262,148"/><path d="M270,100 L270,148"/><path d="M278,100 L278,148"/><path d="M286,100 L286,148"/>
+    <path d="M294,100 L294,148"/><path d="M302,100 L302,148"/><path d="M310,100 L310,148"/><path d="M318,100 L318,148"/>
+    <path d="M326,100 L326,148"/><path d="M334,100 L334,148"/><path d="M342,100 L342,148"/><path d="M350,100 L350,148"/>
+    <path d="M358,100 L358,148"/><path d="M366,100 L366,148"/><path d="M374,100 L374,148"/><path d="M382,100 L382,148"/>
+    <path d="M390,100 L390,148"/><path d="M398,100 L398,148"/><path d="M406,100 L406,148"/><path d="M414,100 L414,148"/>
+    <path d="M422,100 L422,148"/><path d="M430,100 L430,148"/><path d="M438,100 L438,148"/><path d="M446,100 L446,148"/>
+    <path d="M454,100 L454,148"/><path d="M462,100 L462,148"/><path d="M470,100 L470,148"/><path d="M478,100 L478,148"/>
+    <path d="M486,100 L486,148"/><path d="M494,100 L494,148"/><path d="M502,100 L502,148"/><path d="M510,100 L510,148"/>
+    <path d="M518,100 L518,148"/><path d="M526,100 L526,148"/><path d="M534,100 L534,148"/><path d="M542,100 L542,148"/>
+    <path d="M550,100 L550,148"/><path d="M558,100 L558,148"/><path d="M566,100 L566,148"/><path d="M574,100 L574,148"/>
+    <path d="M582,100 L582,148"/><path d="M590,100 L590,148"/><path d="M598,100 L598,148"/><path d="M606,100 L606,148"/>
+    <path d="M614,100 L614,148"/><path d="M622,100 L622,148"/><path d="M630,100 L630,148"/><path d="M638,100 L638,148"/>
+    <path d="M646,100 L646,148"/><path d="M654,100 L654,148"/><path d="M662,100 L662,148"/><path d="M670,100 L670,148"/>
+  </g>
+  <text x="690" y="112" font-size="9.5" fill="#7C6D5C">……</text>
+
+  <!-- 三柱 -->
+  <rect x="163" y="196" width="54" height="184" fill="#F2EBDD" stroke="#25211D" stroke-width="1.1"/>
+  <rect x="353" y="196" width="54" height="184" fill="#F2EBDD" stroke="#25211D" stroke-width="1.1"/>
+  <rect x="543" y="196" width="54" height="184" fill="#F2EBDD" stroke="#25211D" stroke-width="1.1"/>
+
+  <path d="M171,236 L 209,332" stroke="#C0492E" stroke-width="1.6" fill="none"/>
+  <path d="M361,236 L 399,332" stroke="#C0492E" stroke-width="1.6" fill="none"/>
+  <path d="M551,236 L 589,332" stroke="#C0492E" stroke-width="1.6" fill="none"/>
+
+  <text x="190" y="180" text-anchor="middle" font-size="13" letter-spacing="3" fill="#994433">无上</text>
+  <text x="380" y="180" text-anchor="middle" font-size="13" letter-spacing="3" fill="#994433">无法</text>
+  <text x="570" y="180" text-anchor="middle" font-size="13" letter-spacing="3" fill="#994433">无亲</text>
+
+  <text x="190" y="404" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#25211D">要君者</text>
+  <text x="380" y="404" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#25211D">非圣人者</text>
+  <text x="570" y="404" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#25211D">非孝者</text>
+
+  <text x="380" y="444" text-anchor="middle" font-size="13" letter-spacing="4" fill="#C0492E">此 大 乱 之 道 也</text>
+
+  <path d="M60,466 L 700,466" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="490" text-anchor="middle" font-size="10.5" letter-spacing="2" fill="#25211D">经言罪大，论其害之深　非论其刑之重</text>
+  <text x="380" y="512" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">三柱不可拆　不孝不入刑</text>
+</svg>

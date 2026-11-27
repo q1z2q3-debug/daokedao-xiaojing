@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="'Noto Serif SC','Songti SC','Source Han Serif SC',serif">
+  <rect x="0" y="0" width="760" height="540" fill="#F7F4EE"/>
+  <rect x="10" y="10" width="740" height="520" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+  <rect x="16" y="16" width="728" height="508" fill="none" stroke="#DCD5C8" stroke-width="0.6"/>
+  <text x="380" y="50" text-anchor="middle" font-size="20" letter-spacing="8" fill="#25211D" font-weight="700">五 致 与 三 不</text>
+  <text x="380" y="72" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">纪孝行章第十　·　五者备矣，然后能事亲</text>
+  <text x="110" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致敬</text>
+  <text x="245" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致乐</text>
+  <text x="380" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致忧</text>
+  <text x="515" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致哀</text>
+  <text x="650" y="150" text-anchor="middle" font-size="10.5" letter-spacing="1" fill="#994433">致严</text>
+  <circle cx="110" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="245" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="380" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="515" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <circle cx="650" cy="196" r="24" fill="#F2EBDD" stroke="#25211D" stroke-width="0.9"/>
+  <text x="110" y="202" text-anchor="middle" font-size="13" fill="#25211D">居</text>
+  <text x="245" y="202" text-anchor="middle" font-size="13" fill="#25211D">养</text>
+  <text x="380" y="202" text-anchor="middle" font-size="13" fill="#25211D">病</text>
+  <text x="515" y="202" text-anchor="middle" font-size="13" fill="#25211D">丧</text>
+  <text x="650" y="202" text-anchor="middle" font-size="13" fill="#25211D">祭</text>
+  <path d="M70,196 L 690,196" stroke="#B5AA98" stroke-width="0.6" fill="none"/>
+  <text x="380" y="242" text-anchor="middle" font-size="10.5" letter-spacing="3" fill="#7C6D5C">遇则致之　五者备矣</text>
+  <rect x="70" y="272" width="620" height="52" fill="#F2EBDD" stroke="#7C6D5C" stroke-width="0.8"/>
+  <path d="M276.7,272 L276.7,324" stroke="#C9BFA9" stroke-width="0.8" fill="none"/>
+  <path d="M483.3,272 L483.3,324" stroke="#C9BFA9" stroke-width="0.8" fill="none"/>
+  <text x="173" y="292" text-anchor="middle" font-size="12" letter-spacing="2" fill="#3C6E71">居上不骄</text>
+  <text x="173" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">骄则亡</text>
+  <text x="380" y="292" text-anchor="middle" font-size="12" letter-spacing="2" fill="#3C6E71">为下不乱</text>
+  <text x="380" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">乱则刑</text>
+  <text x="586" y="292" text-anchor="middle" font-size="12" letter-spacing="2" fill="#3C6E71">在丑不争</text>
+  <text x="586" y="312" text-anchor="middle" font-size="9.5" fill="#7C6D5C">争则兵</text>
+  <text x="380" y="366" text-anchor="middle" font-size="11.5" letter-spacing="2" fill="#25211D">三者不除　虽日用三牲之养　犹为不孝</text>
+  <path d="M60,398 L 700,398" stroke="#DCD5C8" stroke-width="0.8" fill="none"/>
+  <text x="380" y="426" text-anchor="middle" font-size="11" letter-spacing="3" fill="#25211D">养是给东西　孝是不添事</text>
+  <text x="380" y="452" text-anchor="middle" font-size="10" letter-spacing="2" fill="#7C6D5C">孝不看账单</text>
+</svg>
